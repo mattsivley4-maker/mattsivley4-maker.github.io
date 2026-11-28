@@ -1,5 +1,15 @@
 # Texas GMR Air Medical Map
 
+## Map-only North Carolina expansion — November 28, 2026
+
+North Carolina adds all 100 counties and four publicly supported Med-Trans rotor-wing sites: Cape Fear LifeLink Air 1 in Laurinburg, Air 2 in Dunn, Air 3 in Elizabethtown, and Erlanger LIFE FORCE 6 in Andrews. Totals are 22 reviewed states, 1,827 counties/parishes and 217 site records (216 rendered markers because the San Antonio pair shares one marker).
+
+`north-carolina-public-evidence.json` records public operator, hospital, program-inventory, registration and geographic evidence. Laurinburg replaces an old Fayetteville directory position; its newer registered office is not treated as a flight pad. Its pin uses the FAA estimated Scotland Memorial Heliport reference, with exact current staging explicitly unresolved. Dunn uses the visible hospital pad rather than the operator's city-center point. Bladen County Hospital's report corroborates the additional Elizabethtown base. Andrews remains a qualified airport facility reference because public street numbers differ and the exact current hangar is not independently established.
+
+Salisbury's former Novant Med Flight operation is excluded using public evidence that Apollo's AirLink 4 replaced it. Ground-only records and non-GMR hospital aviation partners are excluded. A generic legacy Murphy ambulance registration does not establish another current air base. No closure date is asserted for that unresolved record.
+
+All 75 NM rings remain 138,900-meter WGS84 geodesic constructions. County coverage is rebuilt for every base and county. The independent distance test supports optional base shards; the local verification runner checks that all 217 bases appear exactly once across four shards, covering all 396,459 pairs. The default test still checks every pair without sharding. Existing base objects, county geometry, Facebook links and Texas exclusions remain unchanged. County selections include rotor/mixed operations and exclude fixed-wing-only operations. No phone numbers, personnel or private-source content are published. Qualified facility coordinates and generalized boundaries are not surveys, and geographic overlap does not guarantee service.
+
 ## Map-only South Carolina expansion — November 28, 2026
 
 South Carolina adds all 46 counties and nine publicly supported Med-Trans rotor-wing sites: AnMed LifeFlight, C.A.R.E. Flight, McLeod Air Reach, Med-Trans One / SRH Advanced Air Transport, MEDUCARE Air 1 through 4, and Regional One. There are now 21 reviewed states, 1,727 counties/parishes and 213 site records (212 rendered markers because the existing San Antonio pair shares a marker).

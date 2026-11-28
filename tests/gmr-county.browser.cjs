@@ -37,6 +37,15 @@ const root=path.resolve(__dirname,'..');
       assert.equal(await page.locator('.radius.active').evaluateAll(nodes=>nodes.filter(el=>/fixed/i.test(el.__data__.mode)&&!/rotor/i.test(el.__data__.mode)).length),0);
       if(!row.matches.length)assert((await page.locator('#selection').innerText()).includes('No eligible mapped base radius'));
     }
+    // North Carolina: four program facilities are inside their independently identified home counties.
+    for(const [county,base] of [['37165','mt-nc-lifelink1'],['37085','mt-nc-lifelink2'],['37017','mt-nc-lifelink3'],['37039','mt-nc-lf6']]){
+      await page.locator(`[data-geoid="${county}"]`).dispatchEvent('click');
+      assert((await page.locator(`.county-base-list [data-base-id="${base}"]`).innerText()).includes('0 NM'));
+    }
+    await page.locator('[data-geoid="13291"]').dispatchEvent('click');
+    assert.equal(await page.locator('.county-base-list [data-base-id="mt-nc-lf6"]').count(),1);
+    await page.locator('[data-geoid="45033"]').dispatchEvent('click');
+    assert.equal(await page.locator('.county-base-list [data-base-id="mt-nc-lifelink1"]').count(),1);
     // South Carolina: each new rotor site is inside its independently identified home county.
     for(const [county,base] of [['45007','mt-sc-anmed'],['45029','mt-sc-care'],['45067','mt-sc-airreach'],['45047','mt-sc-mtone'],['45019','mt-sc-meducare1'],['45085','mt-sc-meducare2'],['45057','mt-sc-meducare3'],['45075','mt-sc-meducare4'],['45083','mt-sc-regional1']]){
       await page.locator(`[data-geoid="${county}"]`).dispatchEvent('click');

@@ -1,0 +1,301 @@
+{
+  "checked": "2026-11-28",
+  "state": "NC",
+  "mappedSites": 4,
+  "operators": {
+    "medtrans": 4
+  },
+  "bases": [
+    {
+      "id": "mt-nc-lifelink1",
+      "name": "Cape Fear LifeLink Air 1 - Laurinburg, NC",
+      "mode": "Rotor-wing",
+      "lat": 34.7527846,
+      "lng": -79.4684954,
+      "locationNote": "FAA estimated Scotland Memorial Heliport (2NC9) reference, checked against public aerial imagery. The hospital documents the Laurinburg-based program; the older Fayetteville directory point is not used. A newer public registration gives a nearby Lauchwood Drive office address, which is not treated as a helipad. Exact current routine staging and aircraft parking remain unresolved.",
+      "sources": [
+        {
+          "url": "https://www.med-trans.net/affiliates",
+          "purpose": "Current operator identifies its Cape Fear Valley and Erlanger helicopter partnerships."
+        },
+        {
+          "url": "https://www.med-trans.net/locations/cape-fear-lifelink-air-1-%E2%80%93-laurenburg,-nc",
+          "purpose": "Operator title identifies Laurinburg, but its older Fayetteville address and coordinate are not used."
+        },
+        {
+          "url": "https://www.scotlandhealth.org/-/media/scotlandhealth/documents/healthy-perspectives/october-2019-hp.pdf",
+          "purpose": "Hospital announced the aircraft was stationed at Scotland Memorial in May 2019."
+        },
+        {
+          "url": "https://www.airnav.com/airport/2NC9",
+          "purpose": "FAA estimated Scotland Memorial Heliport reference effective November 26, 2026. Current routine aircraft parking is not established by this reference."
+        },
+        {
+          "url": "https://npiregistry.cms.hhs.gov/provider-view/1699284182",
+          "purpose": "Public facility-address corroboration; registration alone does not prove current flight operations."
+        },
+        {
+          "url": "https://info.proservice.com/hubfs/AirMed/AMCN%20Base%20List%2009.21.2026%20-%20AMCN.pdf",
+          "purpose": "Public September 2026 inventory corroborates all four programs and cities."
+        },
+        {
+          "url": "https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer/findAddressCandidates?SingleLine=705A+Lauchwood+Drive%2C+Laurinburg%2C+NC&outFields=Match_addr%2CAddr_type&f=json&maxLocations=1",
+          "purpose": "Public registered-address setting check; not automatically treated as an aircraft launch point."
+        },
+        {
+          "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=-79.4714954%2C34.7503846%2C-79.4654954%2C34.7551846&bboxSR=4326&imageSR=4326&size=1000%2C800&format=jpg&f=image",
+          "purpose": "Public georeferenced aerial imagery checked for facility setting; imagery alone does not establish current operations."
+        },
+        {
+          "url": "https://www.capefearvalley.com/services/mobile-integrated-healthcare",
+          "purpose": "Current hospital page describes three LifeLink helicopters."
+        }
+      ]
+    },
+    {
+      "id": "mt-nc-lifelink2",
+      "name": "Cape Fear LifeLink Air 2 - Dunn, NC",
+      "mode": "Rotor-wing",
+      "lat": 35.307459,
+      "lng": -78.6361453,
+      "locationNote": "Approximate publicly mapped helipad center at Betsy Johnson Hospital, checked against aerial imagery near the registered Tilghman Drive facility. The operator directory city-center point is not used. Exact routine aircraft parking is not independently established; this is not a surveyed launch position.",
+      "sources": [
+        {
+          "url": "https://www.med-trans.net/affiliates",
+          "purpose": "Current operator identifies its Cape Fear Valley and Erlanger helicopter partnerships."
+        },
+        {
+          "url": "https://www.med-trans.net/locations/cape-fear-lifelink-air-2-%E2%80%93-dunn,-nc",
+          "purpose": "Current operator identifies Dunn. Its city-center point is not used; the registered hospital facility and visible pad are checked instead."
+        },
+        {
+          "url": "https://npiregistry.cms.hhs.gov/provider-view/1053873620",
+          "purpose": "Public facility-address corroboration; registration alone does not prove current flight operations."
+        },
+        {
+          "url": "https://info.proservice.com/hubfs/AirMed/AMCN%20Base%20List%2009.21.2026%20-%20AMCN.pdf",
+          "purpose": "Public September 2026 inventory corroborates all four programs and cities."
+        },
+        {
+          "url": "https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer/findAddressCandidates?SingleLine=716+Tilghman+Drive%2C+Dunn%2C+NC&outFields=Match_addr%2CAddr_type&f=json&maxLocations=1",
+          "purpose": "Public registered-address setting check; not automatically treated as an aircraft launch point."
+        },
+        {
+          "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=-78.637805110579%2C35.306171912025995%2C-78.631805110579%2C35.310971912026&bboxSR=4326&imageSR=4326&size=1000%2C800&format=jpg&f=image",
+          "purpose": "Public georeferenced aerial imagery checked for facility setting; imagery alone does not establish current operations."
+        },
+        {
+          "url": "https://www.capefearvalley.com/services/mobile-integrated-healthcare",
+          "purpose": "Current hospital page describes three LifeLink helicopters."
+        },
+        {
+          "url": "https://api.openstreetmap.org/api/0.6/way/429782371/full.json",
+          "purpose": "Public hospital helipad footprint checked against aerial imagery."
+        }
+      ]
+    },
+    {
+      "id": "mt-nc-lifelink3",
+      "name": "Cape Fear LifeLink Air 3 - Elizabethtown, NC",
+      "mode": "Rotor-wing",
+      "lat": 34.6226864,
+      "lng": -78.6087381,
+      "locationNote": "Approximate publicly mapped helipad center at Bladen County Hospital, checked against aerial imagery. Hospital and public registration identify the program at this campus. Not a surveyed aircraft parking position.",
+      "sources": [
+        {
+          "url": "https://www.med-trans.net/affiliates",
+          "purpose": "Current operator identifies its Cape Fear Valley and Erlanger helicopter partnerships."
+        },
+        {
+          "url": "https://www.capefearvalley.com/sites/default/files/2025-09/Health%20ENC%202024%20CHNA%20Report_Bladen.pdf",
+          "purpose": "Hospital community-needs report confirms LifeLink Air stationed at Bladen County Hospital since May 2023."
+        },
+        {
+          "url": "https://www.capefearvalley.com/news/rotate",
+          "purpose": "Hospital describes the Bladen County flight-base launch and dedicated crew."
+        },
+        {
+          "url": "https://npiregistry.cms.hhs.gov/provider-view/1609575661",
+          "purpose": "Public facility-address corroboration; registration alone does not prove current flight operations."
+        },
+        {
+          "url": "https://info.proservice.com/hubfs/AirMed/AMCN%20Base%20List%2009.21.2026%20-%20AMCN.pdf",
+          "purpose": "Public September 2026 inventory corroborates all four programs and cities."
+        },
+        {
+          "url": "https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer/findAddressCandidates?SingleLine=501+S+Poplar+Street%2C+Elizabethtown%2C+NC&outFields=Match_addr%2CAddr_type&f=json&maxLocations=1",
+          "purpose": "Public registered-address setting check; not automatically treated as an aircraft launch point."
+        },
+        {
+          "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=-78.611027947418%2C34.620325911727996%2C-78.605027947418%2C34.625125911728&bboxSR=4326&imageSR=4326&size=1000%2C800&format=jpg&f=image",
+          "purpose": "Public georeferenced aerial imagery checked for facility setting; imagery alone does not establish current operations."
+        },
+        {
+          "url": "https://www.capefearvalley.com/services/mobile-integrated-healthcare",
+          "purpose": "Current hospital page describes three LifeLink helicopters."
+        },
+        {
+          "url": "https://api.openstreetmap.org/api/0.6/way/466525883/full.json",
+          "purpose": "Public hospital helipad footprint checked against aerial imagery."
+        }
+      ]
+    },
+    {
+      "id": "mt-nc-lf6",
+      "name": "Erlanger LIFE FORCE 6 - Andrews, NC",
+      "mode": "Rotor-wing",
+      "lat": 35.1981312,
+      "lng": -83.8597976,
+      "locationNote": "Approximate public-address facility reference at Western Carolina Regional Airport. Public registration uses 5990 Airport Road; the hospital flight-program and operator pages retain 5840. Airport identity is corroborated, but the exact current hangar and aircraft parking position are not independently established.",
+      "sources": [
+        {
+          "url": "https://www.med-trans.net/affiliates",
+          "purpose": "Current operator identifies its Cape Fear Valley and Erlanger helicopter partnerships."
+        },
+        {
+          "url": "https://www.lifeforceairmed.com/lf-6-murphy/andrews",
+          "purpose": "Hospital flight program identifies LIFE FORCE 6 at Western Carolina Regional Airport in Andrews; older address is 5840 Airport Road."
+        },
+        {
+          "url": "https://www.med-trans.net/locations/erlanger-life-force-vi-%E2%80%93-murphy,-nc",
+          "purpose": "Operator independently lists the Andrews/Murphy program."
+        },
+        {
+          "url": "https://www.ncairmedical.org/510-2/",
+          "purpose": "State air medical association corroborates Andrews as the LIFE FORCE 6 base."
+        },
+        {
+          "url": "https://npiregistry.cms.hhs.gov/provider-view/1952824344",
+          "purpose": "Public facility-address corroboration; registration alone does not prove current flight operations."
+        },
+        {
+          "url": "https://info.proservice.com/hubfs/AirMed/AMCN%20Base%20List%2009.21.2026%20-%20AMCN.pdf",
+          "purpose": "Public September 2026 inventory corroborates all four programs and cities."
+        },
+        {
+          "url": "https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer/findAddressCandidates?SingleLine=5990+Airport+Road%2C+Andrews%2C+NC&outFields=Match_addr%2CAddr_type&f=json&maxLocations=1",
+          "purpose": "Public registered-address setting check; not automatically treated as an aircraft launch point."
+        },
+        {
+          "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=-83.862797559613%2C35.195731243325%2C-83.856797559613%2C35.200531243325&bboxSR=4326&imageSR=4326&size=1000%2C800&format=jpg&f=image",
+          "purpose": "Public georeferenced aerial imagery checked for facility setting; imagery alone does not establish current operations."
+        }
+      ]
+    }
+  ],
+  "finding": "Four publicly supported Med-Trans rotor-wing sites: Cape Fear LifeLink Air 1, 2 and 3 in Laurinburg, Dunn and Elizabethtown, plus Erlanger LIFE FORCE 6 in Andrews. This is an aviation-operator inventory, not a statement of membership benefits.",
+  "inventoryChecks": [
+    {
+      "url": "https://www.med-trans.net/services/service-area",
+      "purpose": "Three North Carolina directory entries reviewed. Elizabethtown is additionally corroborated by hospital, public program inventory and CMS evidence."
+    },
+    {
+      "url": "https://www.med-trans.net/affiliates",
+      "purpose": "Hospital partnership inventory cross-check."
+    },
+    {
+      "url": "https://www.lifeteam.net/services/service-area",
+      "purpose": "No North Carolina entry in the November 28 locator snapshot."
+    },
+    {
+      "url": "https://www.guardianflight.com/services/service-area",
+      "purpose": "No North Carolina entry in the November 28 locator snapshot."
+    },
+    {
+      "url": "https://www.reachair.com/services/service-areas/",
+      "purpose": "No North Carolina entry in the November 28 locator snapshot."
+    },
+    {
+      "url": "https://airmed.com/about-us/our-bases",
+      "purpose": "No permanent North Carolina AirMed International base established."
+    },
+    {
+      "url": "https://www.ncairmedical.org/members/",
+      "purpose": "State association programs cross-checked for aviation operator; non-GMR programs are not added."
+    }
+  ],
+  "unplottedUnresolved": [
+    {
+      "program": "Legacy Med-Trans of Tennessee registration in Murphy",
+      "reason": "Generic ambulance registration last updated in 2008 does not establish an additional current air base at 5465 W US Highway 64. Public operator and hospital evidence place LIFE FORCE 6 at Andrews airport; no extra Murphy pin or closure date asserted.",
+      "sources": [
+        "https://npiregistry.cms.hhs.gov/provider-view/1760466627",
+        "https://www.lifeforceairmed.com/lf-6-murphy/andrews"
+      ]
+    }
+  ],
+  "exclusions": [
+    {
+      "program": "Former Fayetteville LifeLink Air 1 point",
+      "reason": "Current public program identity and registration establish Laurinburg. The directory combines a Laurinburg title with an old Fayetteville address; no duplicate Fayetteville flight base is plotted.",
+      "sources": [
+        "https://www.med-trans.net/locations/cape-fear-lifelink-air-1-%E2%80%93-laurenburg,-nc",
+        "https://www.scotlandhealth.org/-/media/scotlandhealth/documents/healthy-perspectives/october-2019-hp.pdf",
+        "https://info.proservice.com/hubfs/AirMed/AMCN%20Base%20List%2009.21.2026%20-%20AMCN.pdf"
+      ]
+    },
+    {
+      "program": "Former Novant Health Med Flight - Salisbury",
+      "reason": "Public successor-operator announcement documents replacement by AirLink 4 using Apollo MedFlight. Older Med-Trans registrations do not establish a current GMR site.",
+      "sources": [
+        "https://www.apollomedflight.com/post/novant-expanding-lifesaving-care-options-with-airlink-helicopter",
+        "https://npiregistry.cms.hhs.gov/provider-view/1437669249"
+      ]
+    },
+    {
+      "program": "Med Flight Ground - Salisbury",
+      "reason": "Public registration is land transport, not a separate air base.",
+      "sources": [
+        "https://npiregistry.cms.hhs.gov/provider-view/1386125250"
+      ]
+    },
+    {
+      "program": "Novant AirLink",
+      "reason": "Public aviation-provider evidence identifies Apollo MedFlight.",
+      "sources": [
+        "https://www.apollomedflight.com/post/novant-expanding-lifesaving-care-options-with-airlink-helicopter"
+      ]
+    },
+    {
+      "program": "Duke Life Flight, Wake Forest Baptist AirCare, EastCare and MAMA",
+      "reason": "Public hospital or aviation-operator pages identify Metro Aviation, not GMR.",
+      "sources": [
+        "https://lifeflight.duhs.duke.edu/join-our-team",
+        "https://www.metroaviation.com/project/wake-forest-baptist/",
+        "https://www.metroaviation.com/operations-customers/",
+        "https://www.metroaviation.com/2017/02/08/metro-aviation-welcomes-mountain-area-medical-airlift/"
+      ]
+    },
+    {
+      "program": "MedCenter Air",
+      "reason": "Current hospital page identifies Intermountain Health for rotor operations and Airshare for fixed-wing operations. Older Metro references are not treated as current; none establish GMR operation.",
+      "sources": [
+        "https://atriumhealth.org/medical-services/specialty-care/other-specialty-care-services/medcenter-air"
+      ]
+    },
+    {
+      "program": "UNC Carolina Air Care / AirLife North Carolina",
+      "reason": "Public hospital/operator evidence identifies Air Methods.",
+      "sources": [
+        "https://news.unchealthcare.org/2018/04/unc-helicopter-nash-unc-health-care/",
+        "https://www.airmethods.com/press-releases/air-methods-teammates-and-partners-named-among-aams-40-under-40-rising-leaders-in-medical-transport/",
+        "https://www.ncairmedical.org/members/"
+      ]
+    }
+  ],
+  "geometry": {
+    "sourceUrl": "https://tigerweb.geo.census.gov/arcgis/rest/services/Generalized_ACS2024/State_County/MapServer",
+    "countyCount": 100,
+    "source": "US Census Generalized ACS 2024, 500K county geometry",
+    "radiusMeters": 138900,
+    "method": "WGS84 geodesic rings and minimum geodesic county-edge distance."
+  },
+  "limitations": [
+    "Facility references and publicly mapped pad centers are approximate, not surveyed aircraft parking positions.",
+    "Laurinburg uses a qualified hospital heliport reference; its registered office is not treated as a pad, and exact current routine staging remains unresolved.",
+    "Andrews has differing public airport street numbers; exact current hangar or parking is unresolved.",
+    "Generalized county boundaries are not cadastral surveys. Adjacent-state inventories remain incomplete.",
+    "Uniform 75 NM geographic rings do not guarantee aircraft availability, operational range or membership benefits."
+  ],
+  "geographicAttribution": "OpenStreetMap contributors, ODbL; https://www.openstreetmap.org/copyright"
+}
