@@ -1,0 +1,380 @@
+{
+  "checked": "2026-11-28",
+  "state": "SC",
+  "mappedSites": 9,
+  "operators": {
+    "medtrans": 9
+  },
+  "bases": [
+    {
+      "id": "mt-sc-anmed",
+      "name": "AnMed LifeFlight - Anderson, SC",
+      "mode": "Rotor-wing",
+      "lat": 34.5121746,
+      "lng": -82.6481106,
+      "locationNote": "Approximate helicopter-pad reference beside the AnMed hospital campus, visually identified in public aerial imagery. Operator lists 800 N Fant Street and the older public registration uses 600 N Fant Street. Exact routine aircraft parking position is not independently established.",
+      "sources": [
+        {
+          "url": "https://www.med-trans.net/locations/anmed",
+          "purpose": "Current public operator program and facility listing."
+        },
+        {
+          "url": "https://www.med-trans.net/affiliates",
+          "purpose": "Operator identifies AnMed as a hospital helicopter partnership."
+        },
+        {
+          "url": "https://npiregistry.cms.hhs.gov/provider-view/1154505667",
+          "purpose": "Public facility-address registration; registration alone is not proof of current operations."
+        },
+        {
+          "url": "https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer/findAddressCandidates?SingleLine=800+N+Fant+St%2C+Anderson%2C+SC&outFields=Match_addr%2CAddr_type&f=json&maxLocations=1",
+          "purpose": "Public address geocode used as a qualified facility reference or facility-setting check."
+        },
+        {
+          "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=-82.650228614729%2C34.509534628017%2C-82.644228614729%2C34.514334628017004&bboxSR=4326&imageSR=4326&size=1000%2C800&format=jpg&f=image",
+          "purpose": "Public georeferenced aerial imagery inspected for facility setting and visible landing pads; imagery does not establish current operations."
+        }
+      ]
+    },
+    {
+      "id": "mt-sc-care",
+      "name": "C.A.R.E. Flight - Walterboro, SC",
+      "mode": "Rotor-wing",
+      "lat": 32.9229105,
+      "lng": -80.6689101,
+      "locationNote": "Approximate helicopter-pad center at Colleton Medical Center, visually checked against public aerial imagery and the county flight-base description. Not a surveyed aircraft parking position.",
+      "sources": [
+        {
+          "url": "https://www.med-trans.net/locations/c-a-r-e-flight",
+          "purpose": "Current public operator program and facility listing."
+        },
+        {
+          "url": "https://colletonfire.com/careflight.htm",
+          "purpose": "County fire-rescue program identifies the Med-Trans partnership."
+        },
+        {
+          "url": "https://www.colletonfire.com/20171109.htm",
+          "purpose": "County identifies the flight base at Colleton Medical Center; temporary maintenance visits to the airport are not separate bases."
+        },
+        {
+          "url": "https://npiregistry.cms.hhs.gov/provider-view/1982130019",
+          "purpose": "Public facility-address registration; registration alone is not proof of current operations."
+        },
+        {
+          "url": "https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer/findAddressCandidates?SingleLine=148+Medical+Park+Dr%2C+Walterboro%2C+SC&outFields=Match_addr%2CAddr_type&f=json&maxLocations=1",
+          "purpose": "Public address geocode used as a qualified facility reference or facility-setting check."
+        },
+        {
+          "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=-80.672888118594%2C32.921434502196%2C-80.666888118594%2C32.926234502196&bboxSR=4326&imageSR=4326&size=1000%2C800&format=jpg&f=image",
+          "purpose": "Public georeferenced aerial imagery inspected for facility setting and visible landing pads; imagery does not establish current operations."
+        }
+      ]
+    },
+    {
+      "id": "mt-sc-airreach",
+      "name": "McLeod Air Reach - Mullins, SC",
+      "mode": "Rotor-wing",
+      "lat": 34.1847816,
+      "lng": -79.3362367,
+      "locationNote": "Approximate public-address facility reference at Marion County Airport. Operator, hospital and public registration corroborate the program and airport setting. Exact current hangar or aircraft parking position is not independently established.",
+      "sources": [
+        {
+          "url": "https://www.med-trans.net/locations/mcleod-air-reach",
+          "purpose": "Current public operator program and facility listing."
+        },
+        {
+          "url": "https://www.mcleodhealth.org/services/care/emergency-trauma-overview/critical-care-transport/",
+          "purpose": "Hospital identifies a Bell 407 operated by Med-Trans from its Marion County station."
+        },
+        {
+          "url": "https://npiregistry.cms.hhs.gov/provider-view/1629332325",
+          "purpose": "Public facility-address registration; registration alone is not proof of current operations."
+        },
+        {
+          "url": "https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer/findAddressCandidates?SingleLine=212+Airport+Court%2C+Mullins%2C+SC&outFields=Match_addr%2CAddr_type&f=json&maxLocations=1",
+          "purpose": "Public address geocode used as a qualified facility reference or facility-setting check."
+        },
+        {
+          "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=-79.339236727668%2C34.182381594188%2C-79.333236727668%2C34.187181594188004&bboxSR=4326&imageSR=4326&size=1000%2C800&format=jpg&f=image",
+          "purpose": "Public georeferenced aerial imagery inspected for facility setting and visible landing pads; imagery does not establish current operations."
+        }
+      ]
+    },
+    {
+      "id": "mt-sc-mtone",
+      "name": "Med-Trans One / SRH Advanced Air Transport - Greenwood, SC",
+      "mode": "Rotor-wing",
+      "lat": 34.1770081,
+      "lng": -82.1571247,
+      "locationNote": "Approximate hospital rooftop helipad reference at Self Regional Healthcare, checked against public aerial imagery. Current hospital, operator and public registration support Greenwood. The operator directory coordinate is misplaced west of the hospital and is not used. Not a surveyed aircraft parking position.",
+      "sources": [
+        {
+          "url": "https://www.med-trans.net/locations/med-trans-%E2%80%93-greenville-fw",
+          "purpose": "Current public operator program and facility listing."
+        },
+        {
+          "url": "https://selfregionalfoundation.org/wp-content/uploads/2024/11/24.SRHF_Summer_Campaign_Update.pdf",
+          "purpose": "Hospital foundation reports June 20, 2024 launch of SRH Advanced Air Transport with Med-Trans."
+        },
+        {
+          "url": "https://www.med-trans.net/affiliates",
+          "purpose": "Current operator identifies its Self Regional partnership in Greenwood. Current title/address establish rotor program despite legacy fixed-wing URL slug."
+        },
+        {
+          "url": "https://npiregistry.cms.hhs.gov/provider-view/1841216017",
+          "purpose": "Public facility-address registration; registration alone is not proof of current operations."
+        },
+        {
+          "url": "https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer/findAddressCandidates?SingleLine=1325+Spring+Street%2C+Greenwood%2C+SC&outFields=Match_addr%2CAddr_type&f=json&maxLocations=1",
+          "purpose": "Public address geocode used as a qualified facility reference or facility-setting check."
+        },
+        {
+          "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=-82.159710672265%2C34.172844138658%2C-82.153710672265%2C34.177644138658&bboxSR=4326&imageSR=4326&size=1000%2C800&format=jpg&f=image",
+          "purpose": "Public georeferenced aerial imagery inspected for facility setting and visible landing pads; imagery does not establish current operations."
+        }
+      ]
+    },
+    {
+      "id": "mt-sc-meducare1",
+      "name": "MEDUCARE Air 1 - North Charleston, SC",
+      "mode": "Rotor-wing",
+      "lat": 32.8980181,
+      "lng": -80.0302064,
+      "locationNote": "Approximate publicly registered Aviation Avenue facility reference at Charleston International Airport. Hospital and operator corroborate the program. Exact current hangar or aircraft parking position is not independently established.",
+      "sources": [
+        {
+          "url": "https://www.med-trans.net/locations/meducare-air-%28musc-health%29",
+          "purpose": "Current public operator program and facility listing."
+        },
+        {
+          "url": "https://muschealth.org/health-professionals/referrals/meducare",
+          "purpose": "Hospital corroborates the MEDUCARE helicopter program."
+        },
+        {
+          "url": "https://www.med-trans.net/affiliates",
+          "purpose": "Operator identifies MEDUCARE Air 1, 2 and 3 partnership."
+        },
+        {
+          "url": "https://npiregistry.cms.hhs.gov/provider-view/1689969644",
+          "purpose": "Public facility-address registration; registration alone is not proof of current operations."
+        },
+        {
+          "url": "https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer/findAddressCandidates?SingleLine=5875+S+Aviation+Ave%2C+North+Charleston%2C+SC&outFields=Match_addr%2CAddr_type&f=json&maxLocations=1",
+          "purpose": "Public address geocode used as a qualified facility reference or facility-setting check."
+        },
+        {
+          "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=-80.033206413954%2C32.895618114687%2C-80.027206413954%2C32.900418114687&bboxSR=4326&imageSR=4326&size=1000%2C800&format=jpg&f=image",
+          "purpose": "Public georeferenced aerial imagery inspected for facility setting and visible landing pads; imagery does not establish current operations."
+        }
+      ]
+    },
+    {
+      "id": "mt-sc-meducare2",
+      "name": "MEDUCARE Air 2 / South Carolina Air Care - Sumter, SC",
+      "mode": "Rotor-wing",
+      "lat": 33.991953,
+      "lng": -80.362208,
+      "locationNote": "Approximate public-address facility reference at Sumter Airport. Current operator calls this MEDUCARE Air 2; older registration uses AirCare and street number 2956 instead of 2945. Airport identity is corroborated, but exact hangar or aircraft parking position is not independently established.",
+      "sources": [
+        {
+          "url": "https://www.med-trans.net/locations/south-carolina-air-care",
+          "purpose": "Current public operator program and facility listing."
+        },
+        {
+          "url": "https://www.musc.edu/-/sm/enterprise/about/leadership/trustees/f/for-the-board/president-bot-reports/2021/president_report_102021.pdf",
+          "purpose": "Hospital board report describes a second branded helicopter in Sumter under its GMR agreement."
+        },
+        {
+          "url": "https://www.med-trans.net/affiliates",
+          "purpose": "Current operator identifies MEDUCARE Air 2 partnership."
+        },
+        {
+          "url": "https://npiregistry.cms.hhs.gov/provider-view/1588025076",
+          "purpose": "Public facility-address registration; registration alone is not proof of current operations."
+        },
+        {
+          "url": "https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer/findAddressCandidates?SingleLine=2945+Airport+Rd%2C+Sumter%2C+SC&outFields=Match_addr%2CAddr_type&f=json&maxLocations=1",
+          "purpose": "Public address geocode used as a qualified facility reference or facility-setting check."
+        },
+        {
+          "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=-80.365207982858%2C33.989552996697%2C-80.359207982858%2C33.994352996697&bboxSR=4326&imageSR=4326&size=1000%2C800&format=jpg&f=image",
+          "purpose": "Public georeferenced aerial imagery inspected for facility setting and visible landing pads; imagery does not establish current operations."
+        }
+      ]
+    },
+    {
+      "id": "mt-sc-meducare3",
+      "name": "MEDUCARE Air 3 - Lancaster, SC",
+      "mode": "Rotor-wing",
+      "lat": 34.7169079,
+      "lng": -80.7891386,
+      "locationNote": "Approximate publicly mapped hospital helipad center at MUSC Health Lancaster Medical Center, checked against public aerial imagery. The program is publicly listed at this campus; exact routine aircraft parking position is not independently established.",
+      "sources": [
+        {
+          "url": "https://www.med-trans.net/locations/meducare-air-3",
+          "purpose": "Current public operator program and facility listing."
+        },
+        {
+          "url": "https://www.med-trans.net/affiliates",
+          "purpose": "Current operator explicitly identifies MEDUCARE Air 3 and MUSC partnership."
+        },
+        {
+          "url": "https://muschealth.org/health-professionals/referrals/meducare",
+          "purpose": "Hospital corroborates the MEDUCARE helicopter service."
+        },
+        {
+          "url": "https://npiregistry.cms.hhs.gov/provider-view/1043919095",
+          "purpose": "Public facility-address registration; registration alone is not proof of current operations."
+        },
+        {
+          "url": "https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer/findAddressCandidates?SingleLine=800+W+Meeting+St%2C+Lancaster%2C+SC&outFields=Match_addr%2CAddr_type&f=json&maxLocations=1",
+          "purpose": "Public address geocode used as a qualified facility reference or facility-setting check."
+        },
+        {
+          "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=-80.790714291731%2C34.715070335176996%2C-80.784714291731%2C34.719870335177&bboxSR=4326&imageSR=4326&size=1000%2C800&format=jpg&f=image",
+          "purpose": "Public georeferenced aerial imagery inspected for facility setting and visible landing pads; imagery does not establish current operations."
+        },
+        {
+          "url": "https://api.openstreetmap.org/api/0.6/way/468180133/full.json",
+          "purpose": "Public helipad footprint checked against aerial imagery."
+        }
+      ]
+    },
+    {
+      "id": "mt-sc-meducare4",
+      "name": "MEDUCARE Air 4 - Orangeburg, SC",
+      "mode": "Rotor-wing",
+      "lat": 33.54027,
+      "lng": -80.83046,
+      "locationNote": "Approximate public-address campus reference at MUSC Health Orangeburg. Hospital and operator confirm this home base. Multiple hospital pads exist; the exact routinely used pad and aircraft parking position are not independently established.",
+      "sources": [
+        {
+          "url": "https://www.med-trans.net/locations/meducare-air-4",
+          "purpose": "Current public operator program and facility listing."
+        },
+        {
+          "url": "https://www.musc.edu/content-hub/News/2024/06/18/musc-health-orangeburg-partners-with-med-trans-corporation-to-launch-meducare-four-flight-services",
+          "purpose": "Hospital announces MEDUCARE 4 with home base at MUSC Health Orangeburg in June 2024. Current operator directory independently corroborates the site."
+        },
+        {
+          "url": "https://www.musc.edu/-/sm/enterprise/about/leadership/trustees/f/for-the-board/president-bot-reports/2024/president_report_08_2024.pdf",
+          "purpose": "Hospital August 2024 board report, page 22, confirms that the fourth branded helicopter became operational in Orangeburg in June/July 2024."
+        },
+        {
+          "url": "https://npiregistry.cms.hhs.gov/provider-view/1619737137",
+          "purpose": "Public facility-address registration; registration alone is not proof of current operations."
+        },
+        {
+          "url": "https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer/findAddressCandidates?SingleLine=3000+Saint+Matthews+Rd%2C+Orangeburg%2C+SC&outFields=Match_addr%2CAddr_type&f=json&maxLocations=1",
+          "purpose": "Public address geocode used as a qualified facility reference or facility-setting check."
+        },
+        {
+          "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=-80.833459986269%2C33.537870004207%2C-80.827459986269%2C33.542670004207004&bboxSR=4326&imageSR=4326&size=1000%2C800&format=jpg&f=image",
+          "purpose": "Public georeferenced aerial imagery inspected for facility setting and visible landing pads; imagery does not establish current operations."
+        }
+      ]
+    },
+    {
+      "id": "mt-sc-regional1",
+      "name": "Regional One - Spartanburg, SC",
+      "mode": "Rotor-wing",
+      "lat": 34.96973,
+      "lng": -81.93626,
+      "locationNote": "Approximate visually identified helicopter-pad center beside Pinewood Resource Center, which the hospital campus map associates with Regional One. The main hospital receiving pad is not substituted for this base reference. Not a surveyed aircraft parking position.",
+      "sources": [
+        {
+          "url": "https://www.med-trans.net/locations/regional-one",
+          "purpose": "Current public operator program and facility listing."
+        },
+        {
+          "url": "https://www.spartanburgregional.com/sites/default/files/2019-06/Spartanburg-Medical-Center_Entrance-Numbers_0.pdf",
+          "purpose": "Hospital campus map identifies Regional One at Pinewood Resource Center, distinct from the main hospital receiving pad."
+        },
+        {
+          "url": "https://www.med-trans.net/affiliates",
+          "purpose": "Current operator corroborates the Spartanburg Regional helicopter partnership."
+        },
+        {
+          "url": "https://npiregistry.cms.hhs.gov/provider-view/1972529154",
+          "purpose": "Public facility-address registration; registration alone is not proof of current operations."
+        },
+        {
+          "url": "https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer/findAddressCandidates?SingleLine=101+E+Wood+St%2C+Spartanburg%2C+SC&outFields=Match_addr%2CAddr_type&f=json&maxLocations=1",
+          "purpose": "Public address geocode used as a qualified facility reference or facility-setting check."
+        },
+        {
+          "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=-81.93905%2C34.96715%2C-81.93305%2C34.97195&bboxSR=4326&imageSR=4326&size=1000%2C800&format=jpg&f=image",
+          "purpose": "Public georeferenced aerial imagery inspected for facility setting and visible landing pads; imagery does not establish current operations."
+        }
+      ]
+    }
+  ],
+  "finding": "Nine publicly supported Med-Trans rotor-wing sites: AnMed LifeFlight, C.A.R.E. Flight, McLeod Air Reach, Med-Trans One / SRH Advanced Air Transport, MEDUCARE Air 1 through 4 and Regional One. This is an aviation-operator inventory, not a determination of membership benefits.",
+  "inventoryChecks": [
+    {
+      "url": "https://www.med-trans.net/services/service-area",
+      "purpose": "Ten South Carolina directory records reviewed. Nine supported flight sites; the additional Greenville hangar is not counted as another active flight base."
+    },
+    {
+      "url": "https://www.med-trans.net/affiliates",
+      "purpose": "Hospital helicopter partnerships cross-checked."
+    },
+    {
+      "url": "https://www.lifeteam.net/services/service-area",
+      "purpose": "No South Carolina base entry in refreshed locator."
+    },
+    {
+      "url": "https://www.guardianflight.com/services/service-area",
+      "purpose": "No South Carolina base entry in refreshed locator."
+    },
+    {
+      "url": "https://www.reachair.com/services/service-areas/",
+      "purpose": "No South Carolina base entry in refreshed locator."
+    },
+    {
+      "url": "https://airmed.com/about-us/our-bases",
+      "purpose": "No permanent South Carolina AirMed International base established."
+    },
+    {
+      "url": "https://www.camts.org/accreditedservices",
+      "purpose": "Regional accreditation cross-check, not evidence of individual base operations."
+    }
+  ],
+  "unplottedUnresolved": [
+    {
+      "program": "Greenville AirMed Regional / EagleMed fixed-wing",
+      "reason": "EagleMed retains a city-level listing. An AirMed Regional registration updated in 2023 gives 1 Aviation Lane, while an older EagleMed registration gives 552 Perimeter Road. The Med-Trans URL formerly associated with Greenville fixed-wing now describes Greenwood rotor operations. A current staffed fixed-wing operation and its exact facility have not been independently reconciled. Unplotted without asserting a closure date.",
+      "sources": [
+        "https://www.flyeaglemed.com/locations/airmed-regional-%28fixed-wing%29-%E2%80%93-greenville%2C-sc",
+        "https://npiregistry.cms.hhs.gov/provider-view/1205286895",
+        "https://npiregistry.cms.hhs.gov/provider-view/1871861211",
+        "https://www.med-trans.net/locations/med-trans-%E2%80%93-greenville-fw"
+      ]
+    },
+    {
+      "program": "Greenville Med-Trans hangar / former GHS Med-Trans location",
+      "reason": "Operator retains a hangar listing at 9A D Asbury Drive. Current hospital and operator evidence identify Med-Trans One in Greenwood. The hangar listing alone does not establish an additional staffed flight base; no extra Greenville rotor pin is added.",
+      "sources": [
+        "https://www.med-trans.net/locations/ghs-med-trans",
+        "https://www.med-trans.net/locations/med-trans-%E2%80%93-greenville-fw",
+        "https://selfregionalfoundation.org/wp-content/uploads/2024/11/24.SRHF_Summer_Campaign_Update.pdf"
+      ]
+    }
+  ],
+  "geometry": {
+    "sourceUrl": "https://tigerweb.geo.census.gov/arcgis/rest/services/Generalized_ACS2024/State_County/MapServer",
+    "countyCount": 46,
+    "source": "US Census Generalized ACS 2024, 500K county geometry",
+    "radiusMeters": 138900,
+    "method": "WGS84 geodesic rings and minimum geodesic county-edge distance."
+  },
+  "limitations": [
+    "Approximate facility references and visually checked pad centers are not surveyed aircraft parking positions.",
+    "Orangeburg has multiple pads; its exact routine pad remains unresolved.",
+    "Charleston, Sumter and Marion County airport references do not establish exact current hangar or parking positions.",
+    "Greenville legacy fixed-wing and hangar records remain unresolved and unplotted.",
+    "Generalized county boundaries are not cadastral surveys. Adjacent-state inventories remain incomplete.",
+    "Uniform 75 NM geographic rings do not guarantee aircraft availability, operational range or membership benefits."
+  ],
+  "geographicAttribution": "OpenStreetMap contributors, ODbL; https://www.openstreetmap.org/copyright"
+}

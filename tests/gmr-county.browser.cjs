@@ -37,6 +37,14 @@ const root=path.resolve(__dirname,'..');
       assert.equal(await page.locator('.radius.active').evaluateAll(nodes=>nodes.filter(el=>/fixed/i.test(el.__data__.mode)&&!/rotor/i.test(el.__data__.mode)).length),0);
       if(!row.matches.length)assert((await page.locator('#selection').innerText()).includes('No eligible mapped base radius'));
     }
+    // South Carolina: each new rotor site is inside its independently identified home county.
+    for(const [county,base] of [['45007','mt-sc-anmed'],['45029','mt-sc-care'],['45067','mt-sc-airreach'],['45047','mt-sc-mtone'],['45019','mt-sc-meducare1'],['45085','mt-sc-meducare2'],['45057','mt-sc-meducare3'],['45075','mt-sc-meducare4'],['45083','mt-sc-regional1']]){
+      await page.locator(`[data-geoid="${county}"]`).dispatchEvent('click');
+      assert((await page.locator(`.county-base-list [data-base-id="${base}"]`).innerText()).includes('0 NM'));
+    }
+    // South Carolina bases also qualify across the state boundary in Georgia.
+    await page.locator('[data-geoid="13147"]').dispatchEvent('click');
+    assert.equal(await page.locator('.county-base-list [data-base-id="mt-sc-anmed"]').count(),1);
     // Florida: newly reviewed rotor-wing bases have zero distance in their home county.
     for(const [county,base] of [['12001','mt-fl-sc1'],['12127','mt-fl-sc3'],['12113','mt-fl-sc6'],['12103','mt-fl-lifeline1'],['12105','mt-fl-airstar1'],['12089','mt-fl-trauma-n'],['12023','mt-fl-trauma-lc'],['12053','mt-fl-mtc']]){
       await page.locator(`[data-geoid="${county}"]`).dispatchEvent('click');

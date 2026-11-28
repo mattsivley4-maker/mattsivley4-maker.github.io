@@ -1,5 +1,15 @@
 # Texas GMR Air Medical Map
 
+## Map-only South Carolina expansion — November 28, 2026
+
+South Carolina adds all 46 counties and nine publicly supported Med-Trans rotor-wing sites: AnMed LifeFlight, C.A.R.E. Flight, McLeod Air Reach, Med-Trans One / SRH Advanced Air Transport, MEDUCARE Air 1 through 4, and Regional One. There are now 21 reviewed states, 1,727 counties/parishes and 213 site records (212 rendered markers because the existing San Antonio pair shares a marker).
+
+`south-carolina-public-evidence.json` records public operator, hospital, registration and geographic evidence. MEDUCARE Air 4 in Orangeburg is corroborated by the hospital's 2024 launch announcement and current operator listing. Current Greenwood evidence supersedes the old Greenville rotor location. The Greenwood directory coordinate is misplaced west of the hospital and has been replaced with an approximate hospital helipad reference. Regional One uses the visible pad beside Pinewood Resource Center, identified in the hospital campus map, rather than the main hospital receiving pad.
+
+Coordinate precision remains explicit. Airport address references in Charleston, Sumter and Marion County do not establish exact hangars or aircraft parking positions. Orangeburg's exact routine pad remains unresolved, so its pin is a qualified hospital-campus reference. Other visible or publicly mapped pad centers are approximate and not surveyed. Conflicting Greenville fixed-wing registrations and a separate hangar listing remain unplotted; no closure date is asserted. Sumter is labeled MEDUCARE Air 2 / South Carolina Air Care to connect the current public identity with its older name.
+
+All rings use 138,900-meter WGS84 geodesic construction. Coverage is rebuilt across all counties and bases, including cross-border gains. County selection includes rotor or mixed sites and excludes exclusively fixed-wing operations. All existing base objects, radius polygons, county geometry, Facebook links and excluded Texas bases are preserved. No base phone numbers, personnel or private-source content are published. State review completion does not imply surveyed coordinates, guaranteed service or a complete neighboring-state inventory.
+
 ## Map-only Florida expansion — November 27, 2026
 
 Florida adds all 67 counties and 10 publicly supported Med-Trans rotor-wing sites: AirStar 1, Johns Hopkins All Children's LifeLine 1, Med-Trans Florida (formerly Bayflite 4), ShandsCair in Gainesville, The Villages, Pierson and Milton, and TraumaOne in Lake City, Yulee and St. Augustine. There are now 20 reviewed states, 1,681 counties/parishes and 204 site records (203 rendered markers because the existing San Antonio pair shares a marker).
