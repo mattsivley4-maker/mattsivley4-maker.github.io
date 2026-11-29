@@ -1,5 +1,13 @@
 # Texas GMR Air Medical Map
 
+## Map-only Virginia expansion — November 29, 2026
+
+Virginia adds nine publicly supported Med-Trans rotor-wing sites: VCU LifeEvac 1, 3, 4 and 5; Carilion Life-Guard 10, 11 and 12; and HEART / Highlands 3 and 4. All 95 counties and 38 independent cities are included. City labels and selections are distinct from county namesakes. Totals: 23 reviewed states, 1,960 county-equivalent areas and 226 site records (225 rendered markers).
+
+`virginia-public-evidence.json` records public hospital, operator, registration and geographic cross-checks. LifeEvac 5 in South Hill is corroborated by the hospital's February 2026 opening announcement. Updated public registration and operator recruiting support HEART's Rural Retreat airport location instead of the old Marion reference. Norton is corroborated separately; no extra Jenkins site is inferred. LifeEvac 3 uses the hospital-listed Middle Peninsula airport facility, not the stale West Point directory point; LifeEvac 4 uses the hospital campus rather than the former Dinwiddie airport. The legacy Richmond Air Care Eagle registration remains unplotted without an asserted closure date.
+
+Airport facility points and hospital pad centers are approximate. Exact hangars and several routine staging positions remain unresolved and are labeled. All 75 NM rings remain WGS84 geodesic constructions of 138,900 meters. Coverage is rebuilt across every existing and new area; numerical checks cover all 442,960 county/base combinations. Prior bases and boundary geometries are preserved. Rotor/mixed eligibility, fixed-wing-only exclusions, Facebook links and the Texas exclusions remain. No phones, personnel or private-source content are published. Geographic overlap does not guarantee availability or membership benefits.
+
 ## Map-only North Carolina expansion — November 28, 2026
 
 North Carolina adds all 100 counties and four publicly supported Med-Trans rotor-wing sites: Cape Fear LifeLink Air 1 in Laurinburg, Air 2 in Dunn, Air 3 in Elizabethtown, and Erlanger LIFE FORCE 6 in Andrews. Totals are 22 reviewed states, 1,827 counties/parishes and 217 site records (216 rendered markers because the San Antonio pair shares one marker).

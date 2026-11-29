@@ -9,7 +9,14 @@ const readData=(file,key)=>{const context={window:{}};vm.runInNewContext(fs.read
 const full=readData('data.js','GMR_MAP_DATA'),clean=readData('map-only-data.js','GMR_MAP_ONLY_DATA');
 const social=new Map(readData('facebook-data.js','GMR_FACEBOOK_DATA').rows.map(r=>[r.id,r]));
 const fields=['id','operator','name','city','state','mode','lat','lng','circle','siteGroup','locationNote'];
-assert.equal(clean.bases.length,217);
+assert.equal(clean.bases.length,226);
+assert.equal(clean.bases.filter(b=>b.state==='VA').length,9);
+assert(clean.bases.filter(b=>b.state==='VA').every(b=>b.mode==='Rotor-wing'&&b.operator==='medtrans'));
+assert.equal(clean.counties.features.filter(f=>f.properties.geoid.startsWith('51')).length,133);
+assert.equal(clean.counties.features.filter(f=>f.properties.geoid.startsWith('51')&&Number(f.properties.geoid.slice(2))>=500).length,38);
+assert(clean.bases.find(b=>b.id==='mt-va-lifeevac3').lng>-76.77);
+assert(clean.bases.find(b=>b.id==='mt-va-heart4').lng>-81.35);
+assert(!clean.bases.some(b=>b.state==='VA'&&/Marion|Dinwiddie|Richmond/.test(b.city)));
 assert.equal(clean.bases.filter(b=>b.state==='NC').length,4);
 assert(clean.bases.filter(b=>b.state==='NC').every(b=>b.mode==='Rotor-wing'&&b.operator==='medtrans'));
 assert.equal(clean.counties.features.filter(f=>f.properties.geoid.startsWith('37')).length,100);
@@ -125,7 +132,7 @@ assert.deepEqual(clean.texas,full.texas);
 for(const b of clean.bases){
   assert(Object.keys(b).every(k=>fields.includes(k)));
   const original=full.bases.find(x=>x.id===b.id);
-  if(!['OK','NM','AR','KS','LA','TN','MS','AL','CO','WY','MN','WI','MI','OH','GA','FL','SC','NC'].includes(b.state)){
+  if(!['OK','NM','AR','KS','LA','TN','MS','AL','CO','WY','MN','WI','MI','OH','GA','FL','SC','NC','VA'].includes(b.state)){
     assert.equal(original.status,'Publicly supported');
     for(const [k,v] of Object.entries(b))assert.deepEqual(v,original[k]);
   }
@@ -258,9 +265,10 @@ assert(!/phone|roster|sources|confirmation|reviewItems|note"/.test(JSON.stringif
       if(output)await page.screenshot({path:path.join(output,`map-only-tooltip-${width}.png`)});
       await page.locator('#search').fill('');
     }
-    for(const state of ['NC','SC','FL','GA','PA','OH','MI','WI','MN','ND','SD','WY','CO','AL','MS','TN','LA','KS','AR','NM','OK','TX','all']){
+    for(const state of ['VA','NC','SC','FL','GA','PA','OH','MI','WI','MN','ND','SD','WY','CO','AL','MS','TN','LA','KS','AR','NM','OK','TX','all']){
       await page.locator('#state-view').selectOption(state);
-      assert.equal(await page.locator('#state-note').isVisible(),['SD','ND','PA','GA','FL','SC','NC'].includes(state));
+      assert.equal(await page.locator('#state-note').isVisible(),['SD','ND','PA','GA','FL','SC','NC','VA'].includes(state));
+      if(state==='VA')assert((await page.locator('#state-note').innerText()).includes('hangars'));
       if(state==='NC')assert((await page.locator('#state-note').innerText()).includes('Laurinburg'));
       if(state==='SC')assert((await page.locator('#state-note').innerText()).includes('Greenville'));
       if(state==='FL')assert((await page.locator('#state-note').innerText()).includes('Pierson hangar'));

@@ -28,7 +28,7 @@ const root=path.resolve(__dirname,'..');
     for(const row of rows){
       await page.locator(`[data-geoid="${row.id}"]`).dispatchEvent('click');
       assert.equal(await page.locator('.county-selected').getAttribute('data-geoid'),row.id);
-      assert.equal(await page.locator('#selection h2').innerText(),`${row.name} ${row.state==='LA'?'Parish':'County'}, ${row.state}`);
+      assert.equal(await page.locator('#selection h2').innerText(),`${row.name} ${row.state==='VA'&&Number(row.id.slice(2))>=500?'City':row.state==='LA'?'Parish':'County'}, ${row.state}`);
       assert.equal(await page.locator('.radius.active').count(),row.matches.length,row.name);
       assert.equal(await page.locator('.radius.county-muted').count(),bases.length-row.matches.length);
       const list=await page.locator('.county-base-list li').evaluateAll(items=>items.map(el=>el.dataset.baseId));
@@ -37,6 +37,19 @@ const root=path.resolve(__dirname,'..');
       assert.equal(await page.locator('.radius.active').evaluateAll(nodes=>nodes.filter(el=>/fixed/i.test(el.__data__.mode)&&!/rotor/i.test(el.__data__.mode)).length),0);
       if(!row.matches.length)assert((await page.locator('#selection').innerText()).includes('No eligible mapped base radius'));
     }
+    // Virginia: all nine facility references lie in their independently identified county or city.
+    for(const [locality,base] of [["51085", "mt-va-lifeevac1"], ["51097", "mt-va-lifeevac3"], ["51730", "mt-va-lifeevac4"], ["51117", "mt-va-lifeevac5"], ["51067", "mt-va-lifeguard10"], ["51121", "mt-va-lifeguard11"], ["51678", "mt-va-lifeguard12"], ["51720", "mt-va-heart3"], ["51173", "mt-va-heart4"]]){
+      await page.locator(`[data-geoid="${locality}"]`).dispatchEvent('click');
+      assert((await page.locator(`.county-base-list [data-base-id="${base}"]`).innerText()).includes('0 NM'));
+    }
+    // Independent cities stay distinct from surrounding counties and namesakes.
+    for(const [id,title] of [['51678','Lexington City, VA'],['51720','Norton City, VA'],['51620','Franklin City, VA'],['51067','Franklin County, VA']]){
+      await page.locator(`[data-geoid="${id}"]`).dispatchEvent('click');
+      assert.equal(await page.locator('#selection h2').innerText(),title);
+      assert((await page.locator(`[data-geoid="${id}"]`).getAttribute('aria-label')).startsWith(title));
+    }
+    await page.locator('[data-geoid="37185"]').dispatchEvent('click');
+    assert.equal(await page.locator('.county-base-list [data-base-id="mt-va-lifeevac5"]').count(),1);
     // North Carolina: four program facilities are inside their independently identified home counties.
     for(const [county,base] of [['37165','mt-nc-lifelink1'],['37085','mt-nc-lifelink2'],['37017','mt-nc-lifelink3'],['37039','mt-nc-lf6']]){
       await page.locator(`[data-geoid="${county}"]`).dispatchEvent('click');

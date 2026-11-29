@@ -1,0 +1,423 @@
+{
+  "checked": "2026-11-29",
+  "state": "VA",
+  "mappedSites": 9,
+  "operators": {
+    "medtrans": 9
+  },
+  "bases": [
+    {
+      "id": "mt-va-lifeevac1",
+      "name": "VCU Health LifeEvac 1 - Ashland, VA",
+      "mode": "Rotor-wing",
+      "lat": 37.7057283,
+      "lng": -77.4308806,
+      "locationNote": "Approximate public-address facility reference at Hanover County Airport, checked against aerial imagery. Hospital and public registration agree on the airport address; the exact current hangar and routine aircraft parking remain unresolved.",
+      "sources": [
+        {
+          "url": "https://www.med-trans.net/affiliates",
+          "purpose": "Operator identifies its Virginia hospital partnerships."
+        },
+        {
+          "url": "https://npiregistry.cms.hhs.gov/provider-view/1255922506",
+          "purpose": "Public facility-address corroboration; registration alone does not establish current operations."
+        },
+        {
+          "url": "https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer/findAddressCandidates?SingleLine=9504+Sliding+Hill+Road%2C+Ashland%2C+VA&outFields=Match_addr%2CAddr_type&f=json&maxLocations=1",
+          "purpose": "Public address cross-check, not automatic proof of a launch point."
+        },
+        {
+          "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=-77.433880590077%2C37.703328284878%2C-77.427880590077%2C37.708128284878&bboxSR=4326&imageSR=4326&size=1000%2C800&format=jpg&f=image",
+          "purpose": "Public georeferenced aerial imagery checked for facility setting; not proof of current operations."
+        },
+        {
+          "url": "https://www.vcuhealth.org/explore-vcu-health/for-health-professionals/lifeevac/",
+          "purpose": "Current hospital lists four bases, facilities and Med-Trans aviation services."
+        }
+      ]
+    },
+    {
+      "id": "mt-va-lifeevac3",
+      "name": "VCU Health LifeEvac 3 - Mattaponi, VA",
+      "mode": "Rotor-wing",
+      "lat": 37.5237228,
+      "lng": -76.7616666,
+      "locationNote": "Approximate hospital-published 345 Tailwind Lane facility reference at Middle Peninsula Regional Airport, checked against aerial imagery. Public registration uses 1000 Airport Road, Hangar E-1. The operator directory point in West Point is not used. Exact current hangar and parking remain unresolved.",
+      "sources": [
+        {
+          "url": "https://www.med-trans.net/affiliates",
+          "purpose": "Operator identifies its Virginia hospital partnerships."
+        },
+        {
+          "url": "https://npiregistry.cms.hhs.gov/provider-view/1851984298",
+          "purpose": "Public facility-address corroboration; registration alone does not establish current operations."
+        },
+        {
+          "url": "https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer/findAddressCandidates?SingleLine=345+Tailwind+Lane%2C+Mattaponi%2C+VA&outFields=Match_addr%2CAddr_type&f=json&maxLocations=1",
+          "purpose": "Public address cross-check, not automatic proof of a launch point."
+        },
+        {
+          "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=-76.764666590703%2C37.521322759225995%2C-76.758666590703%2C37.526122759226&bboxSR=4326&imageSR=4326&size=1000%2C800&format=jpg&f=image",
+          "purpose": "Public georeferenced aerial imagery checked for facility setting; not proof of current operations."
+        },
+        {
+          "url": "https://www.vcuhealth.org/explore-vcu-health/for-health-professionals/lifeevac/",
+          "purpose": "Current hospital lists four bases, facilities and Med-Trans aviation services."
+        }
+      ]
+    },
+    {
+      "id": "mt-va-lifeevac4",
+      "name": "VCU Health LifeEvac 4 - Petersburg, VA",
+      "mode": "Rotor-wing",
+      "lat": 37.1821741,
+      "lng": -77.3607285,
+      "locationNote": "Approximate publicly mapped hospital helipad at Bon Secours Southside Medical Center, checked against aerial imagery and the current hospital program address. The former Dinwiddie airport location is not plotted. Exact routine parking is not independently established.",
+      "sources": [
+        {
+          "url": "https://www.med-trans.net/affiliates",
+          "purpose": "Operator identifies its Virginia hospital partnerships."
+        },
+        {
+          "url": "https://npiregistry.cms.hhs.gov/provider-view/1013593417",
+          "purpose": "Public facility-address corroboration; registration alone does not establish current operations."
+        },
+        {
+          "url": "https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer/findAddressCandidates?SingleLine=200+Medical+Park+Boulevard%2C+Petersburg%2C+VA&outFields=Match_addr%2CAddr_type&f=json&maxLocations=1",
+          "purpose": "Public address cross-check, not automatic proof of a launch point."
+        },
+        {
+          "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=-77.361784991018%2C37.180383734604%2C-77.355784991018%2C37.185183734604&bboxSR=4326&imageSR=4326&size=1000%2C800&format=jpg&f=image",
+          "purpose": "Public georeferenced aerial imagery checked for facility setting; not proof of current operations."
+        },
+        {
+          "url": "https://api.openstreetmap.org/api/0.6/way/308675723/full.json",
+          "purpose": "Mapped helipad footprint cross-checked against public aerial imagery."
+        },
+        {
+          "url": "https://www.vcuhealth.org/explore-vcu-health/for-health-professionals/lifeevac/",
+          "purpose": "Current hospital lists four bases, facilities and Med-Trans aviation services."
+        }
+      ]
+    },
+    {
+      "id": "mt-va-lifeevac5",
+      "name": "VCU Health LifeEvac 5 - South Hill, VA",
+      "mode": "Rotor-wing",
+      "lat": 36.7512737,
+      "lng": -78.1048137,
+      "locationNote": "Approximate visible hospital helipad reference at VCU Health Community Memorial Hospital, estimated from public georeferenced aerial imagery. Hospital evidence establishes the South Hill base; public registration uses 1761 N Mecklenburg Avenue while the hospital lists 1755. Exact current base staging and parking remain unresolved.",
+      "sources": [
+        {
+          "url": "https://www.med-trans.net/affiliates",
+          "purpose": "Operator identifies its Virginia hospital partnerships."
+        },
+        {
+          "url": "https://npiregistry.cms.hhs.gov/provider-view/1124998174",
+          "purpose": "Public facility-address corroboration; registration alone does not establish current operations."
+        },
+        {
+          "url": "https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer/findAddressCandidates?SingleLine=1761+N+Mecklenburg+Avenue%2C+South+Hill%2C+VA&outFields=Match_addr%2CAddr_type&f=json&maxLocations=1",
+          "purpose": "Public address cross-check, not automatic proof of a launch point."
+        },
+        {
+          "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=-78.106055748205%2C36.747631731441%2C-78.100055748205%2C36.752431731441&bboxSR=4326&imageSR=4326&size=1000%2C800&format=jpg&f=image",
+          "purpose": "Public georeferenced aerial imagery checked for facility setting; not proof of current operations."
+        },
+        {
+          "url": "https://www.vcuhealth.org/explore-vcu-health/for-health-professionals/lifeevac/",
+          "purpose": "Current hospital lists four bases, facilities and Med-Trans aviation services."
+        },
+        {
+          "url": "https://www.vcuhealth.org/news/new-lifeevac-base-opens-at-vcu-health-community-memorial-hospital/",
+          "purpose": "Hospital documents LifeEvac 5 opening at Community Memorial Hospital on February 4, 2026."
+        }
+      ]
+    },
+    {
+      "id": "mt-va-lifeguard10",
+      "name": "Carilion Clinic Life-Guard 10 - Hardy, VA",
+      "mode": "Rotor-wing",
+      "lat": 37.1159635,
+      "lng": -79.7179845,
+      "locationNote": "Approximate publicly mapped helipad by the Westlake facility hangar, checked against aerial imagery and matching operator/public registration addresses. Not a surveyed aircraft position.",
+      "sources": [
+        {
+          "url": "https://www.med-trans.net/affiliates",
+          "purpose": "Operator identifies its Virginia hospital partnerships."
+        },
+        {
+          "url": "https://npiregistry.cms.hhs.gov/provider-view/1669745915",
+          "purpose": "Public facility-address corroboration; registration alone does not establish current operations."
+        },
+        {
+          "url": "https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer/findAddressCandidates?SingleLine=345+Westlake+Road%2C+Hardy%2C+VA&outFields=Match_addr%2CAddr_type&f=json&maxLocations=1",
+          "purpose": "Public address cross-check, not automatic proof of a launch point."
+        },
+        {
+          "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=-79.72153272045%2C37.113866292108%2C-79.71553272045%2C37.118666292108&bboxSR=4326&imageSR=4326&size=1000%2C800&format=jpg&f=image",
+          "purpose": "Public georeferenced aerial imagery checked for facility setting; not proof of current operations."
+        },
+        {
+          "url": "https://api.openstreetmap.org/api/0.6/way/1345301216/full.json",
+          "purpose": "Mapped helipad footprint cross-checked against public aerial imagery."
+        },
+        {
+          "url": "https://www.carilionclinic.org/health-and-wellness/article/behind-scenes-look-life-guard",
+          "purpose": "Hospital describes its three-helicopter program and regional hangars."
+        },
+        {
+          "url": "https://info.proservice.com/hubfs/AirMed/AMCN%20Base%20List%2009.21.2026%20-%20AMCN.pdf",
+          "purpose": "Public September 2026 program inventory corroborates this program and city."
+        },
+        {
+          "url": "https://www.med-trans.net/locations/lifeguard-10-%E2%80%93-hardy,-va",
+          "purpose": "Operator base-directory corroboration; imagery and facility evidence refine the point."
+        }
+      ]
+    },
+    {
+      "id": "mt-va-lifeguard11",
+      "name": "Carilion Clinic Life-Guard 11 - Christiansburg, VA",
+      "mode": "Rotor-wing",
+      "lat": 37.0868231,
+      "lng": -80.5062401,
+      "locationNote": "Approximate publicly mapped southern helipad beside the hangar at Carilion New River Valley Medical Center, checked against aerial imagery. The hospital also has a separate receiving pad. Exact routine parking is not independently established.",
+      "sources": [
+        {
+          "url": "https://www.med-trans.net/affiliates",
+          "purpose": "Operator identifies its Virginia hospital partnerships."
+        },
+        {
+          "url": "https://npiregistry.cms.hhs.gov/provider-view/1295008548",
+          "purpose": "Public facility-address corroboration; registration alone does not establish current operations."
+        },
+        {
+          "url": "https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer/findAddressCandidates?SingleLine=2900+Lamb+Circle%2C+Christiansburg%2C+VA&outFields=Match_addr%2CAddr_type&f=json&maxLocations=1",
+          "purpose": "Public address cross-check, not automatic proof of a launch point."
+        },
+        {
+          "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=-80.507783233863%2C37.086467191732%2C-80.501783233863%2C37.091267191732&bboxSR=4326&imageSR=4326&size=1000%2C800&format=jpg&f=image",
+          "purpose": "Public georeferenced aerial imagery checked for facility setting; not proof of current operations."
+        },
+        {
+          "url": "https://api.openstreetmap.org/api/0.6/way/518149746/full.json",
+          "purpose": "Mapped helipad footprint cross-checked against public aerial imagery."
+        },
+        {
+          "url": "https://www.carilionclinic.org/health-and-wellness/article/behind-scenes-look-life-guard",
+          "purpose": "Hospital describes its three-helicopter program and regional hangars."
+        },
+        {
+          "url": "https://info.proservice.com/hubfs/AirMed/AMCN%20Base%20List%2009.21.2026%20-%20AMCN.pdf",
+          "purpose": "Public September 2026 program inventory corroborates this program and city."
+        },
+        {
+          "url": "https://www.med-trans.net/locations/lifeguard-11-%E2%80%93-christiansburg,-va",
+          "purpose": "Operator base-directory corroboration; imagery and facility evidence refine the point."
+        }
+      ]
+    },
+    {
+      "id": "mt-va-lifeguard12",
+      "name": "Carilion Clinic Life-Guard 12 - Lexington, VA",
+      "mode": "Rotor-wing",
+      "lat": 37.7793518,
+      "lng": -79.4411612,
+      "locationNote": "Approximate publicly mapped helipad beside the hangar at Carilion Rockbridge Community Hospital, checked against aerial imagery and the public 3 Health Circle base address. Not a surveyed aircraft position.",
+      "sources": [
+        {
+          "url": "https://www.med-trans.net/affiliates",
+          "purpose": "Operator identifies its Virginia hospital partnerships."
+        },
+        {
+          "url": "https://npiregistry.cms.hhs.gov/provider-view/1750649125",
+          "purpose": "Public facility-address corroboration; registration alone does not establish current operations."
+        },
+        {
+          "url": "https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer/findAddressCandidates?SingleLine=3+Health+Circle%2C+Lexington%2C+VA&outFields=Match_addr%2CAddr_type&f=json&maxLocations=1",
+          "purpose": "Public address cross-check, not automatic proof of a launch point."
+        },
+        {
+          "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=-79.443618483089%2C37.776759917393%2C-79.437618483089%2C37.781559917393004&bboxSR=4326&imageSR=4326&size=1000%2C800&format=jpg&f=image",
+          "purpose": "Public georeferenced aerial imagery checked for facility setting; not proof of current operations."
+        },
+        {
+          "url": "https://api.openstreetmap.org/api/0.6/way/517967840/full.json",
+          "purpose": "Mapped helipad footprint cross-checked against public aerial imagery."
+        },
+        {
+          "url": "https://www.carilionclinic.org/health-and-wellness/article/behind-scenes-look-life-guard",
+          "purpose": "Hospital describes its three-helicopter program and regional hangars."
+        },
+        {
+          "url": "https://info.proservice.com/hubfs/AirMed/AMCN%20Base%20List%2009.21.2026%20-%20AMCN.pdf",
+          "purpose": "Public September 2026 program inventory corroborates this program and city."
+        },
+        {
+          "url": "https://www.med-trans.net/locations/lifeguard-12-%E2%80%93-lexington,-va",
+          "purpose": "Operator base-directory corroboration; imagery and facility evidence refine the point."
+        },
+        {
+          "url": "https://www.carilionclinic.org/locations/carilion-rockbridge-community-hospital",
+          "purpose": "Hospital identifies Life-Guard air transportation at this campus."
+        }
+      ]
+    },
+    {
+      "id": "mt-va-heart3",
+      "name": "HEART / Highlands 3 - Norton, VA",
+      "mode": "Rotor-wing",
+      "lat": 36.9346495,
+      "lng": -82.6414838,
+      "locationNote": "Approximate publicly mapped northern helipad at Norton Community Hospital, checked against aerial imagery. Public registration and current operator recruiting corroborate Norton; the hospital has multiple pads, and exact routine staging remains unresolved. No separate Jenkins base is inferred.",
+      "sources": [
+        {
+          "url": "https://www.med-trans.net/affiliates",
+          "purpose": "Operator identifies its Virginia hospital partnerships."
+        },
+        {
+          "url": "https://npiregistry.cms.hhs.gov/provider-view/1972688372",
+          "purpose": "Public facility-address corroboration; registration alone does not establish current operations."
+        },
+        {
+          "url": "https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer/findAddressCandidates?SingleLine=385+14th+Street+NW%2C+Norton%2C+VA&outFields=Match_addr%2CAddr_type&f=json&maxLocations=1",
+          "purpose": "Public address cross-check, not automatic proof of a launch point."
+        },
+        {
+          "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=-82.644158105173%2C36.932705788026%2C-82.638158105173%2C36.937505788026&bboxSR=4326&imageSR=4326&size=1000%2C800&format=jpg&f=image",
+          "purpose": "Public georeferenced aerial imagery checked for facility setting; not proof of current operations."
+        },
+        {
+          "url": "https://api.openstreetmap.org/api/0.6/way/303406002/full.json",
+          "purpose": "Mapped helipad footprint cross-checked against public aerial imagery."
+        },
+        {
+          "url": "https://www.balladhealth.org/news/new-appalachian-highlands-heart-air-service",
+          "purpose": "Hospital identifies the four-base HEART partnership with Med-Trans, replacing Wings branding."
+        },
+        {
+          "url": "https://careers.gmr.net/gmr/jobs/58399?lang=en-us",
+          "purpose": "Current operator helicopter-pilot recruiting corroborates the city; it does not establish an exact hangar."
+        },
+        {
+          "url": "https://info.proservice.com/hubfs/AirMed/AMCN%20Base%20List%2009.21.2026%20-%20AMCN.pdf",
+          "purpose": "Public September 2026 inventory lists HEART at Norton."
+        }
+      ]
+    },
+    {
+      "id": "mt-va-heart4",
+      "name": "HEART / Highlands 4 - Rural Retreat, VA",
+      "mode": "Rotor-wing",
+      "lat": 36.8947371,
+      "lng": -81.3436054,
+      "locationNote": "Approximate public-address facility reference at Mountain Empire Airport in Rural Retreat, checked against aerial imagery. Updated public registration and current operator recruiting support Rural Retreat; the old Marion address is not plotted. Exact current hangar and parking remain unresolved.",
+      "sources": [
+        {
+          "url": "https://www.med-trans.net/affiliates",
+          "purpose": "Operator identifies its Virginia hospital partnerships."
+        },
+        {
+          "url": "https://npiregistry.cms.hhs.gov/provider-view/1972788438",
+          "purpose": "Public facility-address corroboration; registration alone does not establish current operations."
+        },
+        {
+          "url": "https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer/findAddressCandidates?SingleLine=8221+Lee+Highway%2C+Rural+Retreat%2C+VA&outFields=Match_addr%2CAddr_type&f=json&maxLocations=1",
+          "purpose": "Public address cross-check, not automatic proof of a launch point."
+        },
+        {
+          "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=-81.346605379268%2C36.892337117409%2C-81.340605379268%2C36.897137117409&bboxSR=4326&imageSR=4326&size=1000%2C800&format=jpg&f=image",
+          "purpose": "Public georeferenced aerial imagery checked for facility setting; not proof of current operations."
+        },
+        {
+          "url": "https://www.balladhealth.org/news/new-appalachian-highlands-heart-air-service",
+          "purpose": "Hospital identifies the four-base HEART partnership with Med-Trans, replacing Wings branding."
+        },
+        {
+          "url": "https://careers.gmr.net/gmr/jobs/60049?lang=en-us",
+          "purpose": "Current operator helicopter-pilot recruiting corroborates the city; it does not establish an exact hangar."
+        }
+      ]
+    }
+  ],
+  "finding": "Nine publicly supported Med-Trans rotor-wing sites: four VCU LifeEvac, three Carilion Life-Guard and two HEART sites. Public directories contain stale addresses; current hospital and registration evidence is used with location qualifications.",
+  "inventoryChecks": [
+    {
+      "url": "https://www.med-trans.net/services/service-area",
+      "purpose": "Six Virginia directory entries reviewed; current hospital and public registration evidence add missing sites and resolve outdated references."
+    },
+    {
+      "url": "https://www.lifeteam.net/services/service-area",
+      "purpose": "No Virginia base in the November 29 locator snapshot."
+    },
+    {
+      "url": "https://www.guardianflight.com/services/service-area",
+      "purpose": "No Virginia base in the November 29 locator snapshot."
+    },
+    {
+      "url": "https://www.reachair.com/services/service-area",
+      "purpose": "No Virginia base in the November 29 locator snapshot."
+    },
+    {
+      "url": "https://airmed.com/about-us/our-bases",
+      "purpose": "No permanent Virginia AirMed International base established."
+    },
+    {
+      "url": "https://www.vdh.virginia.gov/emergency-medical-services/other-ems-programs-and-links/medevac-system/",
+      "purpose": "State air-medical program cross-check."
+    }
+  ],
+  "unplottedUnresolved": [
+    {
+      "program": "Legacy HCA Air Care Eagle Med-Trans registration, Richmond",
+      "reason": "The 2020 Med-Trans registration does not establish a current GMR flight base. No current GMR operator listing corroborates this site; no closure date is asserted.",
+      "sources": [
+        "https://npiregistry.cms.hhs.gov/provider-view/1780205591",
+        "https://www.med-trans.net/services/service-area"
+      ]
+    }
+  ],
+  "exclusions": [
+    {
+      "program": "Former Marion HEART/Wings IV point",
+      "reason": "Updated September 2026 public registration and current operator recruiting identify Rural Retreat. No duplicate Marion base is plotted.",
+      "sources": [
+        "https://npiregistry.cms.hhs.gov/provider-view/1972788438",
+        "https://careers.gmr.net/gmr/jobs/60049?lang=en-us"
+      ]
+    },
+    {
+      "program": "Former Dinwiddie LifeEvac 4 point / West Point directory point",
+      "reason": "Current hospital identifies Southside Medical Center for LifeEvac 4 and Middle Peninsula Regional Airport for LifeEvac 3. Outdated points are not duplicated.",
+      "sources": [
+        "https://www.vcuhealth.org/explore-vcu-health/for-health-professionals/lifeevac/"
+      ]
+    },
+    {
+      "program": "AirLife Virginia and Sentara Nightingale",
+      "reason": "Public operator/hospital evidence identifies Air Methods and Metro Aviation respectively, not GMR.",
+      "sources": [
+        "https://www.airmethods.com/air-medical/program/airlife-virginia/",
+        "https://www.sentara.com/en/about-sentara/news/articles/sentara-nightingale-flight-nurse-and-pilot-reach-3000-flight-milestone"
+      ]
+    }
+  ],
+  "geometry": {
+    "sourceUrl": "https://tigerweb.geo.census.gov/arcgis/rest/services/Generalized_ACS2024/State_County/MapServer",
+    "countyCount": 95,
+    "independentCityCount": 38,
+    "countyEquivalentCount": 133,
+    "source": "US Census Generalized ACS 2024, 500K county-equivalent geometry",
+    "radiusMeters": 138900,
+    "method": "WGS84 geodesic rings and minimum geodesic distance to county/city area."
+  },
+  "limitations": [
+    "Public facility references and mapped/aerial pad estimates are approximate, not surveyed aircraft parking positions.",
+    "Exact airport hangars and several routine hospital staging positions remain unresolved, as labeled individually.",
+    "Public registrations and recruitment corroborate program identity and city, not real-time staffing or readiness.",
+    "Generalized county and independent-city boundaries are not cadastral surveys. Adjacent-state inventories remain incomplete.",
+    "Uniform 75 NM geographic rings do not guarantee aircraft availability, operational range or membership benefits."
+  ],
+  "geographicAttribution": "OpenStreetMap contributors, ODbL; https://www.openstreetmap.org/copyright"
+}
