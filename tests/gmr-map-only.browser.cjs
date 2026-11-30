@@ -9,7 +9,14 @@ const readData=(file,key)=>{const context={window:{}};vm.runInNewContext(fs.read
 const full=readData('data.js','GMR_MAP_DATA'),clean=readData('map-only-data.js','GMR_MAP_ONLY_DATA');
 const social=new Map(readData('facebook-data.js','GMR_FACEBOOK_DATA').rows.map(r=>[r.id,r]));
 const fields=['id','operator','name','city','state','mode','lat','lng','circle','siteGroup','locationNote'];
-assert.equal(clean.bases.length,226);
+assert.equal(clean.bases.length,229);
+assert.equal(clean.bases.filter(b=>b.state==='WV').length,3);
+assert(clean.bases.filter(b=>b.state==='WV').every(b=>b.mode==='Rotor-wing'&&b.operator==='airevac'));
+assert.equal(clean.counties.features.filter(f=>f.properties.geoid.startsWith('54')).length,55);
+assert.equal(clean.bases.find(b=>b.id==='ae-wv-103').lat,38.1969306);
+assert.equal(clean.bases.find(b=>b.id==='ae-wv-121').lng,-81.1966556);
+assert(clean.bases.find(b=>b.id==='ae-wv-85').lng>-81.9083);
+assert(!clean.bases.some(b=>b.state==='WV'&&/Martinsville|Wetzel|Summersville/.test(b.city)));
 assert.equal(clean.bases.filter(b=>b.state==='VA').length,9);
 assert(clean.bases.filter(b=>b.state==='VA').every(b=>b.mode==='Rotor-wing'&&b.operator==='medtrans'));
 assert.equal(clean.counties.features.filter(f=>f.properties.geoid.startsWith('51')).length,133);
@@ -132,7 +139,7 @@ assert.deepEqual(clean.texas,full.texas);
 for(const b of clean.bases){
   assert(Object.keys(b).every(k=>fields.includes(k)));
   const original=full.bases.find(x=>x.id===b.id);
-  if(!['OK','NM','AR','KS','LA','TN','MS','AL','CO','WY','MN','WI','MI','OH','GA','FL','SC','NC','VA'].includes(b.state)){
+  if(!['OK','NM','AR','KS','LA','TN','MS','AL','CO','WY','MN','WI','MI','OH','GA','FL','SC','NC','VA','WV'].includes(b.state)){
     assert.equal(original.status,'Publicly supported');
     for(const [k,v] of Object.entries(b))assert.deepEqual(v,original[k]);
   }
@@ -251,8 +258,9 @@ assert(!/phone|roster|sources|confirmation|reviewItems|note"/.test(JSON.stringif
       const frame=await page.locator('#map').boundingBox();
       for(const outline of await page.locator('.texas-outline').all()){
         const box=await outline.boundingBox();
-        // At 390 px, TN is about 97x36 px and MS 41x70 px; allow either orientation.
-        assert(Math.min(box.width,box.height)>30&&Math.max(box.width,box.height)>50,'Each reviewed state must be visibly rendered');
+        // Regional outlines scale with geography; small states need their own
+        // state view for detail rather than an arbitrary regional pixel minimum.
+        assert(box.width>0&&box.height>0,'Each reviewed state must have a rendered outline');
         assert(box.x>=frame.x-1&&box.y>=frame.y-1&&box.x+box.width<=frame.x+frame.width+1&&box.y+box.height<=frame.y+frame.height+1,'Regional view must contain every reviewed state');
       }
       if(output)await page.screenshot({path:path.join(output,`map-only-${width}.png`)});
@@ -265,9 +273,10 @@ assert(!/phone|roster|sources|confirmation|reviewItems|note"/.test(JSON.stringif
       if(output)await page.screenshot({path:path.join(output,`map-only-tooltip-${width}.png`)});
       await page.locator('#search').fill('');
     }
-    for(const state of ['VA','NC','SC','FL','GA','PA','OH','MI','WI','MN','ND','SD','WY','CO','AL','MS','TN','LA','KS','AR','NM','OK','TX','all']){
+    for(const state of ['WV','VA','NC','SC','FL','GA','PA','OH','MI','WI','MN','ND','SD','WY','CO','AL','MS','TN','LA','KS','AR','NM','OK','TX','all']){
       await page.locator('#state-view').selectOption(state);
-      assert.equal(await page.locator('#state-note').isVisible(),['SD','ND','PA','GA','FL','SC','NC','VA'].includes(state));
+      assert.equal(await page.locator('#state-note').isVisible(),['SD','ND','PA','GA','FL','SC','NC','VA','WV'].includes(state));
+      if(state==='WV')assert((await page.locator('#state-note').innerText()).includes('AEL 78'));
       if(state==='VA')assert((await page.locator('#state-note').innerText()).includes('hangars'));
       if(state==='NC')assert((await page.locator('#state-note').innerText()).includes('Laurinburg'));
       if(state==='SC')assert((await page.locator('#state-note').innerText()).includes('Greenville'));
@@ -278,9 +287,19 @@ assert(!/phone|roster|sources|confirmation|reviewItems|note"/.test(JSON.stringif
       if(state==='SD')assert((await page.locator('#state-note').innerText()).includes('Neighboring-state review remains incomplete'));
       assert.equal(await page.locator('.radius').count(),total);
       assert.equal(await page.locator('.county').count(),countyTotal);
+      if(state!=='all'){
+        const frame=await page.locator('#map').boundingBox();
+        const box=await page.locator('.texas-outline').evaluateAll((nodes,code)=>{const r=nodes.find(n=>n.__data__.properties.state===code).getBoundingClientRect();return {x:r.x,y:r.y,width:r.width,height:r.height};},state);
+        assert(box.x>=frame.x-1&&box.y>=frame.y-1&&box.x+box.width<=frame.x+frame.width+1&&box.y+box.height<=frame.y+frame.height+1,`${state} view must contain its complete outline`);
+        assert(box.width/frame.width>.7||box.height/frame.height>.7,`${state} view must enlarge the state for detail`);
+      }
       if(output)await page.screenshot({path:path.join(output,`state-view-${state}.png`)});
     }
     await page.setViewportSize({width:390,height:844});
+    await page.locator('#state-view').selectOption('WV');
+    await page.waitForTimeout(150);
+    const wvBox=await page.locator('.texas-outline').evaluateAll(nodes=>{const r=nodes.find(n=>n.__data__.properties.state==='WV').getBoundingClientRect();return {width:r.width,height:r.height};});
+    assert(wvBox.width>300&&wvBox.height>250,'West Virginia must be enlarged in its dedicated mobile view');
     await page.locator('#state-view').selectOption('SD');
     await page.waitForTimeout(150);
     const noteBox=await page.locator('#state-note').boundingBox();

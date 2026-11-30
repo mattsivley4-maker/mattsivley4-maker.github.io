@@ -37,6 +37,14 @@ const root=path.resolve(__dirname,'..');
       assert.equal(await page.locator('.radius.active').evaluateAll(nodes=>nodes.filter(el=>/fixed/i.test(el.__data__.mode)&&!/rotor/i.test(el.__data__.mode)).length),0);
       if(!row.matches.length)assert((await page.locator('#selection').innerText()).includes('No eligible mapped base radius'));
     }
+    // West Virginia: the three independently identified home counties and a cross-border overlap.
+    for(const [county,base] of [["54045", "ae-wv-85"], ["54067", "ae-wv-103"], ["54081", "ae-wv-121"]]){
+      await page.locator(`[data-geoid="${county}"]`).dispatchEvent('click');
+      assert((await page.locator(`.county-base-list [data-base-id="${base}"]`).innerText()).includes('0 NM'));
+    }
+    await page.locator('[data-geoid="51027"]').dispatchEvent('click');
+    assert.equal(await page.locator('.county-base-list [data-base-id="ae-wv-85"]').count(),1);
+    assert(!bases.some(b=>b.id==='ae-wv-78'));
     // Virginia: all nine facility references lie in their independently identified county or city.
     for(const [locality,base] of [["51085", "mt-va-lifeevac1"], ["51097", "mt-va-lifeevac3"], ["51730", "mt-va-lifeevac4"], ["51117", "mt-va-lifeevac5"], ["51067", "mt-va-lifeguard10"], ["51121", "mt-va-lifeguard11"], ["51678", "mt-va-lifeguard12"], ["51720", "mt-va-heart3"], ["51173", "mt-va-heart4"]]){
       await page.locator(`[data-geoid="${locality}"]`).dispatchEvent('click');

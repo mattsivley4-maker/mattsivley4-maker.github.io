@@ -1,5 +1,15 @@
 # Texas GMR Air Medical Map
 
+## Map-only West Virginia expansion — November 29, 2026
+
+West Virginia adds all 55 counties and three publicly corroborated Air Evac rotor-wing sites: AEL 85 Logan, AEL 103 Mount Nebo and AEL 121 Beckley / Mount Hope. Totals: 24 reviewed states, 2,015 county-equivalent areas and 229 site records (228 rendered markers).
+
+`west-virginia-public-evidence.json` records public operator, program-inventory, CMS, FAA and imagery checks. AEL 103 and 121 use FAA estimated heliport references effective November 26, 2026, checked against visible pad imagery. AEL 85 uses an approximate visible pad center at Logan County Airport; a public NTSB docket diagram corroborates the facility location. Beckley, Mount Hope and the geocoder's Prosperity label refer to one AEL 121 site. No older Summersville location is duplicated.
+
+AEL 78 / New Martinsville is still in the operator locator but absent from the newer public program inventory, with only a legacy public registration. Current operations are not independently corroborated, so it remains unplotted; no closure date is asserted. HealthNet identifies Air Methods as its aviation partner and is not added as GMR. Other GMR directories and public registrations do not establish additional West Virginia sites.
+
+Rings remain 138,900-meter WGS84 constructions. All 461,435 county/base combinations are covered by the independent numerical check; home-county and cross-border browser regressions are added. Prior 226 bases and 1,960 boundaries are preserved, including Virginia's independent-city handling, Facebook links and Texas exclusions. County selections still include rotor/mixed operations and exclude fixed-wing-only operations. No phones, personnel or private-source content are published. Estimated positions and generalized boundaries are not surveys; geographic overlap does not guarantee availability.
+
 ## Map-only Virginia expansion — November 29, 2026
 
 Virginia adds nine publicly supported Med-Trans rotor-wing sites: VCU LifeEvac 1, 3, 4 and 5; Carilion Life-Guard 10, 11 and 12; and HEART / Highlands 3 and 4. All 95 counties and 38 independent cities are included. City labels and selections are distinct from county namesakes. Totals: 23 reviewed states, 1,960 county-equivalent areas and 226 site records (225 rendered markers).

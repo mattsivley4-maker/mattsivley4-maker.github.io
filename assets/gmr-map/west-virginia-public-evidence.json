@@ -1,0 +1,191 @@
+{
+  "checked": "2026-11-29",
+  "state": "WV",
+  "mappedSites": 3,
+  "operators": {
+    "airevac": 3
+  },
+  "bases": [
+    {
+      "id": "ae-wv-85",
+      "name": "Air Evac Lifeteam 85 - Logan, WV",
+      "mode": "Rotor-wing",
+      "lat": 37.8570189,
+      "lng": -81.9081512,
+      "locationNote": "Approximate visible helipad center at the Air Evac facility beside Logan County Airport, estimated from public georeferenced aerial imagery. An NTSB airport diagram identifies Air Evac 85 at this facility. Public operator and registration addresses agree. Not a surveyed aircraft parking position.",
+      "sources": [
+        {
+          "url": "https://www.lifeteam.net/locations/air-evac-lifeteam-85-%E2%80%93-logan,-wv",
+          "purpose": "Current operator identifies the numbered base and facility address."
+        },
+        {
+          "url": "https://npiregistry.cms.hhs.gov/provider-view/1093959587",
+          "purpose": "Public air-transport registration corroborates the facility address; not proof of real-time readiness."
+        },
+        {
+          "url": "https://info.proservice.com/hubfs/AirMed/AMCN%20Base%20List%2009.21.2026%20-%20AMCN.pdf",
+          "purpose": "Public September 2026 inventory lists the three supported West Virginia programs."
+        },
+        {
+          "url": "https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer/findAddressCandidates?SingleLine=3047+Band+Mill+Hollow+Road%2C+Logan%2C+WV&outFields=Match_addr%2CAddr_type&f=json&maxLocations=1",
+          "purpose": "Public street-address cross-check; not automatically treated as a helicopter launch point."
+        },
+        {
+          "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=-81.911703233073%2C37.855008923031%2C-81.905703233073%2C37.859808923031004&bboxSR=4326&imageSR=4326&size=1000%2C800&format=jpg&f=image",
+          "purpose": "Public georeferenced aerial imagery checked for visible pad and facility setting."
+        },
+        {
+          "url": "https://data.ntsb.gov/Docket/Document/docBLOB?FileExtension=pdf&FileName=Approx+track-Rel.pdf&ID=14982562",
+          "purpose": "Public NTSB docket airport diagram identifies Air Evac 85 at the northeastern airport facility; corroborates location, not present staffing."
+        },
+        {
+          "url": "https://careers.gmr.net/air-evac-lifeteam/jobs/59446?lang=en-us",
+          "purpose": "Current operator pilot recruiting corroborates the base city."
+        }
+      ]
+    },
+    {
+      "id": "ae-wv-103",
+      "name": "Air Evac Lifeteam 103 - Mount Nebo, WV",
+      "mode": "Rotor-wing",
+      "lat": 38.1969306,
+      "lng": -80.8644389,
+      "locationNote": "FAA estimated Emergency Air Lift Pad (WV47) reference at 139 Summersville Lake Road, cross-checked against visible pad imagery and current operator/public registration addresses. The older Summersville address is not plotted. Not a surveyed aircraft position.",
+      "sources": [
+        {
+          "url": "https://www.lifeteam.net/locations/air-evac-lifeteam-103-%E2%80%93-mount-nebo,-wv",
+          "purpose": "Current operator identifies the numbered base and facility address."
+        },
+        {
+          "url": "https://npiregistry.cms.hhs.gov/provider-view/1417235896",
+          "purpose": "Public air-transport registration corroborates the facility address; not proof of real-time readiness."
+        },
+        {
+          "url": "https://info.proservice.com/hubfs/AirMed/AMCN%20Base%20List%2009.21.2026%20-%20AMCN.pdf",
+          "purpose": "Public September 2026 inventory lists the three supported West Virginia programs."
+        },
+        {
+          "url": "https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer/findAddressCandidates?SingleLine=139+Summersville+Lake+Road%2C+Mount+Nebo%2C+WV&outFields=Match_addr%2CAddr_type&f=json&maxLocations=1",
+          "purpose": "Public street-address cross-check; not automatically treated as a helicopter launch point."
+        },
+        {
+          "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=-80.86775085507401%2C38.194540751838%2C-80.861750855074%2C38.199340751838&bboxSR=4326&imageSR=4326&size=1000%2C800&format=jpg&f=image",
+          "purpose": "Public georeferenced aerial imagery checked for visible pad and facility setting."
+        },
+        {
+          "url": "https://www.airnav.com/airport/WV47",
+          "purpose": "FAA estimated heliport reference effective November 26, 2026, checked against imagery."
+        }
+      ]
+    },
+    {
+      "id": "ae-wv-121",
+      "name": "Air Evac Lifeteam 121 - Beckley / Mount Hope, WV",
+      "mode": "Rotor-wing",
+      "lat": 37.8341556,
+      "lng": -81.1966556,
+      "locationNote": "FAA estimated Air Evac 121 Heliport (3WV6) reference at 163 Care Drive, cross-checked against visible pad imagery and public registration. The operator calls the program Beckley; FAA and CMS use Mount Hope, and the geocoder uses Prosperity. These refer to the same facility, not separate bases. Not a surveyed aircraft position.",
+      "sources": [
+        {
+          "url": "https://www.lifeteam.net/locations/air-evac-lifeteam-121-%E2%80%93-beckley,-wv",
+          "purpose": "Current operator identifies the numbered base and facility address."
+        },
+        {
+          "url": "https://npiregistry.cms.hhs.gov/provider-view/1710385315",
+          "purpose": "Public air-transport registration corroborates the facility address; not proof of real-time readiness."
+        },
+        {
+          "url": "https://info.proservice.com/hubfs/AirMed/AMCN%20Base%20List%2009.21.2026%20-%20AMCN.pdf",
+          "purpose": "Public September 2026 inventory lists the three supported West Virginia programs."
+        },
+        {
+          "url": "https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer/findAddressCandidates?SingleLine=163+Care+Drive%2C+Mount+Hope%2C+WV&outFields=Match_addr%2CAddr_type&f=json&maxLocations=1",
+          "purpose": "Public street-address cross-check; not automatically treated as a helicopter launch point."
+        },
+        {
+          "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=-81.200066577709%2C37.832020044829%2C-81.194066577709%2C37.836820044829004&bboxSR=4326&imageSR=4326&size=1000%2C800&format=jpg&f=image",
+          "purpose": "Public georeferenced aerial imagery checked for visible pad and facility setting."
+        },
+        {
+          "url": "https://www.airnav.com/airport/3WV6",
+          "purpose": "FAA estimated heliport reference effective November 26, 2026, checked against imagery."
+        },
+        {
+          "url": "https://careers.gmr.net/gmr/jobs/60407?lang=en-us",
+          "purpose": "Current operator pilot recruiting corroborates the base city."
+        }
+      ]
+    }
+  ],
+  "finding": "Three publicly corroborated Air Evac rotor-wing sites: AEL 85 Logan, AEL 103 Mount Nebo, and AEL 121 Beckley / Mount Hope. Conflicting New Martinsville listing remains unplotted pending independent evidence of current operations.",
+  "inventoryChecks": [
+    {
+      "url": "https://www.lifeteam.net/services/service-area",
+      "purpose": "Four West Virginia directory entries reviewed. AEL 78 conflicts with the newer public program inventory and remains unplotted."
+    },
+    {
+      "url": "https://www.med-trans.net/services/service-area",
+      "purpose": "No West Virginia entry in the November 29 directory snapshot; nearby Virginia partners are already mapped."
+    },
+    {
+      "url": "https://www.guardianflight.com/services/service-area",
+      "purpose": "No West Virginia entry in the November 29 directory snapshot."
+    },
+    {
+      "url": "https://www.reachair.com/services/service-area",
+      "purpose": "No West Virginia entry in the November 29 directory snapshot."
+    },
+    {
+      "url": "https://airmed.com/about-us/our-bases",
+      "purpose": "No permanent West Virginia AirMed International base established."
+    },
+    {
+      "url": "https://info.proservice.com/hubfs/AirMed/AMCN%20Base%20List%2009.21.2026%20-%20AMCN.pdf",
+      "purpose": "Public inventory corroborates AEL 85, 103 and 121; it does not list AEL 78."
+    }
+  ],
+  "unplottedUnresolved": [
+    {
+      "program": "Air Evac Lifeteam 78 - Wetzel County / New Martinsville",
+      "reason": "Conflicting public listings: the operator locator still includes AEL 78, while the September 2026 public program inventory lists the other three West Virginia bases without it. The public registration was last updated in 2018 and does not establish current operations. Kept unplotted pending independent current corroboration; no closure date asserted.",
+      "sources": [
+        "https://www.lifeteam.net/locations/air-evac-lifeteam-78-%E2%80%93-wetzel-county,-wv",
+        "https://npiregistry.cms.hhs.gov/provider-view/1194973347",
+        "https://info.proservice.com/hubfs/AirMed/AMCN%20Base%20List%2009.21.2026%20-%20AMCN.pdf"
+      ]
+    }
+  ],
+  "exclusions": [
+    {
+      "program": "HealthNet Aeromedical Services",
+      "reason": "The program identifies Air Methods as its aviation hiring partner; it is not treated as a GMR operation.",
+      "sources": [
+        "https://hnmed.org/join-the-mission/careers-roles/",
+        "https://hnmed.org/where-we-serve/base-locations-service-area-map/"
+      ]
+    },
+    {
+      "program": "Older AEL 103 Summersville point / duplicate Beckley and Mount Hope listings",
+      "reason": "Current public addresses and FAA facility references identify one Mount Nebo site and one AEL 121 site. Older or alternate city labels are not separate bases.",
+      "sources": [
+        "https://npiregistry.cms.hhs.gov/provider-view/1417235896",
+        "https://www.airnav.com/airport/WV47",
+        "https://www.airnav.com/airport/3WV6"
+      ]
+    }
+  ],
+  "geometry": {
+    "sourceUrl": "https://tigerweb.geo.census.gov/arcgis/rest/services/Generalized_ACS2024/State_County/MapServer",
+    "countyCount": 55,
+    "source": "US Census Generalized ACS 2024, 500K county geometry",
+    "radiusMeters": 138900,
+    "method": "WGS84 geodesic rings and minimum geodesic distance to county area."
+  },
+  "limitations": [
+    "FAA coordinates are explicitly estimated; the Logan pad is estimated from georeferenced aerial imagery. None is a surveyed aircraft parking position.",
+    "The New Martinsville directory conflict remains unresolved and unplotted.",
+    "Public records establish identified facilities, not real-time aircraft staffing or availability.",
+    "Generalized county boundaries are not cadastral surveys. Adjacent-state inventory remains incomplete.",
+    "Uniform 75 NM geographic rings do not guarantee availability, operational range or membership benefits."
+  ]
+}
