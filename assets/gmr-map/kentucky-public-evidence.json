@@ -1,0 +1,730 @@
+{
+  "checked": "2026-11-30",
+  "state": "KY",
+  "mappedSites": 19,
+  "operators": {
+    "airevac": 19
+  },
+  "bases": [
+    {
+      "id": "ae-ky-10",
+      "name": "Air Evac Lifeteam 10 - Hopkinsville, KY",
+      "mode": "Rotor-wing",
+      "lat": 36.8608083,
+      "lng": -87.4976806,
+      "locationNote": "FAA estimated heliport reference, cross-checked against visible pad imagery. Jennie Stuart Medical Center pad beside the listed Air Evac facility. Not a surveyed aircraft position.",
+      "sources": [
+        {
+          "url": "https://www.lifeteam.net/locations/air-evac-lifeteam-10-%E2%80%93-hopkinsville,-ky",
+          "purpose": "Current operator identifies the numbered base and public facility address."
+        },
+        {
+          "url": "https://npiregistry.cms.hhs.gov/provider-view/1801879606",
+          "purpose": "Public air-transport facility registration corroborates address; not proof of real-time availability."
+        },
+        {
+          "url": "https://info.proservice.com/hubfs/AirMed/AMCN%20Base%20List%2009.21.2026%20-%20AMCN.pdf",
+          "purpose": "Public September 2026 inventory independently corroborates this Kentucky program."
+        },
+        {
+          "url": "https://www.airnav.com/airport/4KY6",
+          "purpose": "FAA estimated heliport coordinates effective November 26, 2026."
+        },
+        {
+          "url": "https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer/findAddressCandidates?SingleLine=426+W+19th+Street%2C+Hopkinsville%2C+KY&outFields=Match_addr%2CAddr_type&f=json&maxLocations=1",
+          "purpose": "Address cross-check only; address points are not automatically treated as launch pads."
+        },
+        {
+          "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=-87.500693322365%2C36.858065149796%2C-87.494693322365%2C36.862865149796&bboxSR=4326&imageSR=4326&size=1000%2C800&format=jpg&f=image",
+          "purpose": "Facility and nearby pad/hangar setting reviewed in public imagery."
+        }
+      ]
+    },
+    {
+      "id": "ae-ky-108",
+      "name": "Air Evac Lifeteam 108 - Mayfield, KY",
+      "mode": "Rotor-wing",
+      "lat": 36.760428,
+      "lng": -88.650667,
+      "locationNote": "Approximate visible pad center estimated from public georeferenced aerial imagery. Visible pad beside the Air Evac hangar north of Jackson Purchase Medical Center, distinct from the hospital receiving pad. The address geocoder points farther south and is not used as the launch point. Not a surveyed aircraft position.",
+      "sources": [
+        {
+          "url": "https://www.lifeteam.net/locations/air-evac-lifeteam-108-%E2%80%93-mayfield,-ky",
+          "purpose": "Current operator identifies the numbered base and public facility address."
+        },
+        {
+          "url": "https://npiregistry.cms.hhs.gov/provider-view/1598021644",
+          "purpose": "Public air-transport facility registration corroborates address; not proof of real-time availability."
+        },
+        {
+          "url": "https://info.proservice.com/hubfs/AirMed/AMCN%20Base%20List%2009.21.2026%20-%20AMCN.pdf",
+          "purpose": "Public September 2026 inventory independently corroborates this Kentucky program."
+        },
+        {
+          "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=-88.653553%2C36.758328%2C-88.647553%2C36.763128&bboxSR=4326&imageSR=4326&size=1000%2C800&format=jpg&f=image",
+          "purpose": "Visible pad reviewed; imagery is not real-time or survey-grade."
+        },
+        {
+          "url": "https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer/findAddressCandidates?SingleLine=1113+Medical+Center+Drive%2C+Mayfield%2C+KY&outFields=Match_addr%2CAddr_type&f=json&maxLocations=1",
+          "purpose": "Address cross-check only; address points are not automatically treated as launch pads."
+        },
+        {
+          "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=-88.654029528898%2C36.754973322219996%2C-88.648029528898%2C36.75977332222&bboxSR=4326&imageSR=4326&size=1000%2C800&format=jpg&f=image",
+          "purpose": "Facility and nearby pad/hangar setting reviewed in public imagery."
+        }
+      ]
+    },
+    {
+      "id": "ae-ky-109",
+      "name": "Air Evac Lifeteam 109 - Manchester, KY",
+      "mode": "Rotor-wing",
+      "lat": 37.1337639,
+      "lng": -83.7582889,
+      "locationNote": "FAA estimated heliport reference, cross-checked against visible pad imagery. AE109 pad at 200 Old Timers Road. The operator directory map point farther north does not match this FAA/address/imagery location. Not a surveyed aircraft position.",
+      "sources": [
+        {
+          "url": "https://www.lifeteam.net/locations/air-evac-lifeteam-109-%E2%80%93-manchester,-ky",
+          "purpose": "Current operator identifies the numbered base and public facility address."
+        },
+        {
+          "url": "https://npiregistry.cms.hhs.gov/provider-view/1265795728",
+          "purpose": "Public air-transport facility registration corroborates address; not proof of real-time availability."
+        },
+        {
+          "url": "https://info.proservice.com/hubfs/AirMed/AMCN%20Base%20List%2009.21.2026%20-%20AMCN.pdf",
+          "purpose": "Public September 2026 inventory independently corroborates this Kentucky program."
+        },
+        {
+          "url": "https://www.airnav.com/airport/15KT",
+          "purpose": "FAA estimated heliport coordinates effective November 26, 2026."
+        },
+        {
+          "url": "https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer/findAddressCandidates?SingleLine=200+Old+Timers+Road%2C+Manchester%2C+KY&outFields=Match_addr%2CAddr_type&f=json&maxLocations=1",
+          "purpose": "Address cross-check only; address points are not automatically treated as launch pads."
+        },
+        {
+          "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=-83.761822616077%2C37.131432120865%2C-83.755822616077%2C37.136232120865&bboxSR=4326&imageSR=4326&size=1000%2C800&format=jpg&f=image",
+          "purpose": "Facility and nearby pad/hangar setting reviewed in public imagery."
+        }
+      ]
+    },
+    {
+      "id": "ae-ky-116",
+      "name": "Air Evac Lifeteam 116 - Prestonsburg, KY",
+      "mode": "Rotor-wing",
+      "lat": 37.7005531,
+      "lng": -82.7503626,
+      "locationNote": "Approximate visible pad center estimated from public georeferenced aerial imagery. Visible pad beside the publicly mapped Air Evac 116 building on Sugarcamp Mountain Road, matching the published facility address. Both the operator directory coordinate and the street-address geocoder disagree with the mapped facility and are not used. The old Inez heliport is not duplicated. Not a surveyed aircraft position.",
+      "sources": [
+        {
+          "url": "https://www.lifeteam.net/locations/air-evac-lifeteam-116-%E2%80%93-prestonsburg,-ky",
+          "purpose": "Current operator identifies the numbered base and public facility address."
+        },
+        {
+          "url": "https://npiregistry.cms.hhs.gov/provider-view/1770911901",
+          "purpose": "Public air-transport facility registration corroborates address; not proof of real-time availability."
+        },
+        {
+          "url": "https://info.proservice.com/hubfs/AirMed/AMCN%20Base%20List%2009.21.2026%20-%20AMCN.pdf",
+          "purpose": "Public September 2026 inventory independently corroborates this Kentucky program."
+        },
+        {
+          "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=-82.75350658333333%2C37.698573124999996%2C-82.74750658333333%2C37.703373125&bboxSR=4326&imageSR=4326&size=1000%2C800&format=jpg&f=image",
+          "purpose": "Visible pad reviewed; imagery is not real-time or survey-grade."
+        },
+        {
+          "url": "https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer/findAddressCandidates?SingleLine=1167+Sugarcamp+Mountain+Road%2C+Prestonsburg%2C+KY&outFields=Match_addr%2CAddr_type&f=json&maxLocations=1",
+          "purpose": "Address cross-check only; address points are not automatically treated as launch pads."
+        },
+        {
+          "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=-82.810499991175%2C37.685800007048%2C-82.804499991175%2C37.690600007048005&bboxSR=4326&imageSR=4326&size=1000%2C800&format=jpg&f=image",
+          "purpose": "Facility and nearby pad/hangar setting reviewed in public imagery."
+        },
+        {
+          "url": "https://www.openstreetmap.org/way/1430132027",
+          "purpose": "Publicly mapped Air Evac 116 building carries the same street address; visible adjacent pad is used."
+        },
+        {
+          "url": "https://careers.gmr.net/event-37975/jobs/61243",
+          "purpose": "Current operator flight-paramedic recruiting corroborates Prestonsburg."
+        }
+      ]
+    },
+    {
+      "id": "ae-ky-118",
+      "name": "Air Evac Lifeteam 118 - Morgan County / West Liberty, KY",
+      "mode": "Rotor-wing",
+      "lat": 37.9205613,
+      "lng": -83.2649311,
+      "locationNote": "Approximate publicly mapped pad center, cross-checked against georeferenced aerial imagery. Visible pad and hangar at Morgan County ARH Hospital. Not a surveyed aircraft position.",
+      "sources": [
+        {
+          "url": "https://www.lifeteam.net/locations/air-evac-lifeteam-118-%E2%80%93-morgan-county,-ky",
+          "purpose": "Current operator identifies the numbered base and public facility address."
+        },
+        {
+          "url": "https://npiregistry.cms.hhs.gov/provider-view/1740608033",
+          "purpose": "Public air-transport facility registration corroborates address; not proof of real-time availability."
+        },
+        {
+          "url": "https://info.proservice.com/hubfs/AirMed/AMCN%20Base%20List%2009.21.2026%20-%20AMCN.pdf",
+          "purpose": "Public September 2026 inventory independently corroborates this Kentucky program."
+        },
+        {
+          "url": "https://www.openstreetmap.org/way/879653781",
+          "purpose": "Mapped pad geometry agrees with the visible facility setting."
+        },
+        {
+          "url": "https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer/findAddressCandidates?SingleLine=118+Medical+Circle%2C+West+Liberty%2C+KY&outFields=Match_addr%2CAddr_type&f=json&maxLocations=1",
+          "purpose": "Address cross-check only; address points are not automatically treated as launch pads."
+        },
+        {
+          "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=-83.268500004993%2C37.917100008188%2C-83.262500004993%2C37.921900008188004&bboxSR=4326&imageSR=4326&size=1000%2C800&format=jpg&f=image",
+          "purpose": "Facility and nearby pad/hangar setting reviewed in public imagery."
+        }
+      ]
+    },
+    {
+      "id": "ae-ky-120",
+      "name": "Air Evac Lifeteam 120 - Crittenden County / Marion, KY",
+      "mode": "Rotor-wing",
+      "lat": 37.3282336,
+      "lng": -88.0927329,
+      "locationNote": "Approximate publicly mapped pad center, cross-checked against georeferenced aerial imagery. Visible southern pad beside the Crittenden hospital campus hangar; not the street-address point. Not a surveyed aircraft position.",
+      "sources": [
+        {
+          "url": "https://www.lifeteam.net/locations/air-evac-lifeteam-120-%E2%80%93-crittenden-county,-ky",
+          "purpose": "Current operator identifies the numbered base and public facility address."
+        },
+        {
+          "url": "https://npiregistry.cms.hhs.gov/provider-view/1952715997",
+          "purpose": "Public air-transport facility registration corroborates address; not proof of real-time availability."
+        },
+        {
+          "url": "https://info.proservice.com/hubfs/AirMed/AMCN%20Base%20List%2009.21.2026%20-%20AMCN.pdf",
+          "purpose": "Public September 2026 inventory independently corroborates this Kentucky program."
+        },
+        {
+          "url": "https://www.openstreetmap.org/way/589107362",
+          "purpose": "Mapped pad geometry agrees with the visible facility setting."
+        },
+        {
+          "url": "https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer/findAddressCandidates?SingleLine=110+Country+Club+Drive%2C+Marion%2C+KY&outFields=Match_addr%2CAddr_type&f=json&maxLocations=1",
+          "purpose": "Address cross-check only; address points are not automatically treated as launch pads."
+        },
+        {
+          "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=-88.097049946394%2C37.326109219443%2C-88.091049946394%2C37.330909219443&bboxSR=4326&imageSR=4326&size=1000%2C800&format=jpg&f=image",
+          "purpose": "Facility and nearby pad/hangar setting reviewed in public imagery."
+        }
+      ]
+    },
+    {
+      "id": "ae-ky-133",
+      "name": "Air Evac Lifeteam 133 - Grant County / Williamstown, KY",
+      "mode": "Rotor-wing",
+      "lat": 38.6455556,
+      "lng": -84.5823056,
+      "locationNote": "FAA estimated heliport reference, cross-checked against visible pad imagery. Air Evac 133 pad at 110 Mercedes Drive. FAA and address imagery agree; the operator directory map point is not used. Not a surveyed aircraft position.",
+      "sources": [
+        {
+          "url": "https://www.lifeteam.net/locations/air-evac-lifeteam-133-%E2%80%93-grant-county,-ky",
+          "purpose": "Current operator identifies the numbered base and public facility address."
+        },
+        {
+          "url": "https://npiregistry.cms.hhs.gov/provider-view/1215121272",
+          "purpose": "Public air-transport facility registration corroborates address; not proof of real-time availability."
+        },
+        {
+          "url": "https://info.proservice.com/hubfs/AirMed/AMCN%20Base%20List%2009.21.2026%20-%20AMCN.pdf",
+          "purpose": "Public September 2026 inventory independently corroborates this Kentucky program."
+        },
+        {
+          "url": "https://www.airnav.com/airport/06KY",
+          "purpose": "FAA estimated heliport coordinates effective November 26, 2026."
+        },
+        {
+          "url": "https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer/findAddressCandidates?SingleLine=110+Mercedes+Drive%2C+Williamstown%2C+KY&outFields=Match_addr%2CAddr_type&f=json&maxLocations=1",
+          "purpose": "Address cross-check only; address points are not automatically treated as launch pads."
+        },
+        {
+          "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=-84.585259945843%2C38.643375825086%2C-84.579259945843%2C38.648175825086&bboxSR=4326&imageSR=4326&size=1000%2C800&format=jpg&f=image",
+          "purpose": "Facility and nearby pad/hangar setting reviewed in public imagery."
+        }
+      ]
+    },
+    {
+      "id": "ae-ky-14",
+      "name": "Air Evac Lifeteam 14 - Albany, KY",
+      "mode": "Rotor-wing",
+      "lat": 36.7092762,
+      "lng": -85.1353679,
+      "locationNote": "Approximate publicly mapped pad center, cross-checked against georeferenced aerial imagery. Visible pad beside the emergency-services facility; not the separate Medical Center Albany hospital pad. Not a surveyed aircraft position.",
+      "sources": [
+        {
+          "url": "https://www.lifeteam.net/locations/air-evac-lifeteam-14-%E2%80%93-albany,-ky",
+          "purpose": "Current operator identifies the numbered base and public facility address."
+        },
+        {
+          "url": "https://npiregistry.cms.hhs.gov/provider-view/1417930223",
+          "purpose": "Public air-transport facility registration corroborates address; not proof of real-time availability."
+        },
+        {
+          "url": "https://info.proservice.com/hubfs/AirMed/AMCN%20Base%20List%2009.21.2026%20-%20AMCN.pdf",
+          "purpose": "Public September 2026 inventory independently corroborates this Kentucky program."
+        },
+        {
+          "url": "https://www.openstreetmap.org/way/1018294748",
+          "purpose": "Mapped pad geometry agrees with the visible facility setting."
+        },
+        {
+          "url": "https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer/findAddressCandidates?SingleLine=106+Emergency+Service+Drive%2C+Albany%2C+KY&outFields=Match_addr%2CAddr_type&f=json&maxLocations=1",
+          "purpose": "Address cross-check only; address points are not automatically treated as launch pads."
+        },
+        {
+          "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=-85.137795422263%2C36.706688146085%2C-85.131795422263%2C36.711488146085&bboxSR=4326&imageSR=4326&size=1000%2C800&format=jpg&f=image",
+          "purpose": "Facility and nearby pad/hangar setting reviewed in public imagery."
+        }
+      ]
+    },
+    {
+      "id": "ae-ky-157",
+      "name": "Air Evac Lifeteam 157 - Paducah, KY",
+      "mode": "Rotor-wing",
+      "lat": 37.0888675,
+      "lng": -88.6778692,
+      "locationNote": "Approximate visible pad center estimated from public georeferenced aerial imagery. Visible hangar-side pad at the public Coleman Road emergency-services facility. Not a surveyed aircraft position.",
+      "sources": [
+        {
+          "url": "https://www.lifeteam.net/locations/air-evac-lifeteam-157-%E2%80%93-paducah,-ky",
+          "purpose": "Current operator identifies the numbered base and public facility address."
+        },
+        {
+          "url": "https://npiregistry.cms.hhs.gov/provider-view/1710450051",
+          "purpose": "Public air-transport facility registration corroborates address; not proof of real-time availability."
+        },
+        {
+          "url": "https://info.proservice.com/hubfs/AirMed/AMCN%20Base%20List%2009.21.2026%20-%20AMCN.pdf",
+          "purpose": "Public September 2026 inventory independently corroborates this Kentucky program."
+        },
+        {
+          "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=-88.679969180199%2C37.086713493957%2C-88.673969180199%2C37.091513493957&bboxSR=4326&imageSR=4326&size=1000%2C800&format=jpg&f=image",
+          "purpose": "Visible pad reviewed; imagery is not real-time or survey-grade."
+        },
+        {
+          "url": "https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer/findAddressCandidates?SingleLine=3551+Coleman+Road%2C+Paducah%2C+KY&outFields=Match_addr%2CAddr_type&f=json&maxLocations=1",
+          "purpose": "Address cross-check only; address points are not automatically treated as launch pads."
+        },
+        {
+          "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=-88.679969180199%2C37.086713493957%2C-88.673969180199%2C37.091513493957&bboxSR=4326&imageSR=4326&size=1000%2C800&format=jpg&f=image",
+          "purpose": "Facility and nearby pad/hangar setting reviewed in public imagery."
+        }
+      ]
+    },
+    {
+      "id": "ae-ky-173",
+      "name": "Air Evac Lifeteam 173 - Lebanon, KY",
+      "mode": "Rotor-wing",
+      "lat": 37.5691088,
+      "lng": -85.2624263,
+      "locationNote": "Approximate publicly mapped pad center, cross-checked against georeferenced aerial imagery. Visible Spring View Hospital campus pad beside the base hangar. Not a surveyed aircraft position.",
+      "sources": [
+        {
+          "url": "https://www.lifeteam.net/locations/air-evac-lifeteam-173-%E2%80%93-lebanon,-ky",
+          "purpose": "Current operator identifies the numbered base and public facility address."
+        },
+        {
+          "url": "https://npiregistry.cms.hhs.gov/provider-view/1417628595",
+          "purpose": "Public air-transport facility registration corroborates address; not proof of real-time availability."
+        },
+        {
+          "url": "https://info.proservice.com/hubfs/AirMed/AMCN%20Base%20List%2009.21.2026%20-%20AMCN.pdf",
+          "purpose": "Public September 2026 inventory independently corroborates this Kentucky program."
+        },
+        {
+          "url": "https://www.openstreetmap.org/way/1303161436",
+          "purpose": "Mapped pad geometry agrees with the visible facility setting."
+        },
+        {
+          "url": "https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer/findAddressCandidates?SingleLine=425+West+Walnut+Street%2C+Lebanon%2C+KY&outFields=Match_addr%2CAddr_type&f=json&maxLocations=1",
+          "purpose": "Address cross-check only; address points are not automatically treated as launch pads."
+        },
+        {
+          "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=-85.263693619615%2C37.56675673966%2C-85.257693619615%2C37.571556739660004&bboxSR=4326&imageSR=4326&size=1000%2C800&format=jpg&f=image",
+          "purpose": "Facility and nearby pad/hangar setting reviewed in public imagery."
+        }
+      ]
+    },
+    {
+      "id": "ae-ky-178",
+      "name": "Air Evac Lifeteam 178 / ARH - Hazard / Chavies, KY",
+      "mode": "Rotor-wing",
+      "lat": 37.3797584,
+      "lng": -83.2576124,
+      "locationNote": "Approximate public 1348 Wendell Ford Terminal Road facility reference at Wendell H. Ford Regional Airport. ARH identifies this airport-based partnership. Exact assigned hangar and routine aircraft staging remain unresolved. Not a surveyed aircraft position.",
+      "sources": [
+        {
+          "url": "https://www.lifeteam.net/locations/air-evac-lifeteam-178-hazard,-ky",
+          "purpose": "Current operator identifies the numbered base and public facility address."
+        },
+        {
+          "url": "https://npiregistry.cms.hhs.gov/provider-view/1548971856",
+          "purpose": "Public air-transport facility registration corroborates address; not proof of real-time availability."
+        },
+        {
+          "url": "https://info.proservice.com/hubfs/AirMed/AMCN%20Base%20List%2009.21.2026%20-%20AMCN.pdf",
+          "purpose": "Public September 2026 inventory independently corroborates this Kentucky program."
+        },
+        {
+          "url": "https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer/findAddressCandidates?SingleLine=1348+Wendell+Ford+Terminal+Road%2C+Chavies%2C+KY&outFields=Match_addr%2CAddr_type&f=json&maxLocations=1",
+          "purpose": "Address cross-check only; address points are not automatically treated as launch pads."
+        },
+        {
+          "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=-83.260612362294%2C37.377358369681%2C-83.254612362294%2C37.382158369681&bboxSR=4326&imageSR=4326&size=1000%2C800&format=jpg&f=image",
+          "purpose": "Facility and nearby pad/hangar setting reviewed in public imagery."
+        },
+        {
+          "url": "https://www.arh.org/newsfeed/arh-and-airevac-lifeteam-are-ready-for-lift-off-with-customized-helicopter",
+          "purpose": "Hospital identifies Air Evac partnership at Hazard Airport."
+        }
+      ]
+    },
+    {
+      "id": "ae-ky-179",
+      "name": "Air Evac Lifeteam 179 - London, KY",
+      "mode": "Rotor-wing",
+      "lat": 37.0862329,
+      "lng": -84.0696549,
+      "locationNote": "Approximate public 275 Air Park Drive facility reference at London-Corbin Airport. GMR announced the replacement aircraft and return to service in June 2025 after storm damage. Exact current hangar and routine aircraft staging remain unresolved. Not a surveyed aircraft position.",
+      "sources": [
+        {
+          "url": "https://www.lifeteam.net/locations/air-evac-lifeteam-179",
+          "purpose": "Current operator identifies the numbered base and public facility address."
+        },
+        {
+          "url": "https://npiregistry.cms.hhs.gov/provider-view/1629770128",
+          "purpose": "Public air-transport facility registration corroborates address; not proof of real-time availability."
+        },
+        {
+          "url": "https://info.proservice.com/hubfs/AirMed/AMCN%20Base%20List%2009.21.2026%20-%20AMCN.pdf",
+          "purpose": "Public September 2026 inventory independently corroborates this Kentucky program."
+        },
+        {
+          "url": "https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer/findAddressCandidates?SingleLine=275+Air+Park+Drive%2C+London%2C+KY&outFields=Match_addr%2CAddr_type&f=json&maxLocations=1",
+          "purpose": "Address cross-check only; address points are not automatically treated as launch pads."
+        },
+        {
+          "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=-84.072654934141%2C37.083832885293%2C-84.066654934141%2C37.088632885293&bboxSR=4326&imageSR=4326&size=1000%2C800&format=jpg&f=image",
+          "purpose": "Facility and nearby pad/hangar setting reviewed in public imagery."
+        },
+        {
+          "url": "https://www.globalmedicalresponse.com/news/local-air-ambulance-company-replaces-helicopter-destroyed-by-storm",
+          "purpose": "Operator announced London-Corbin return to service June 13, 2025."
+        }
+      ]
+    },
+    {
+      "id": "ae-ky-33",
+      "name": "Air Evac Lifeteam 33 - Middlesboro, KY",
+      "mode": "Rotor-wing",
+      "lat": 36.606782,
+      "lng": -83.739555,
+      "locationNote": "FAA estimated heliport reference, cross-checked against visible pad imagery. Air Evac 33 pad north of the Middlesboro ARH hospital, distinct from the hospital receiving pad. Not a surveyed aircraft position.",
+      "sources": [
+        {
+          "url": "https://www.lifeteam.net/locations/air-evac-lifeteam-33-%E2%80%93-middlesboro,-ky",
+          "purpose": "Current operator identifies the numbered base and public facility address."
+        },
+        {
+          "url": "https://npiregistry.cms.hhs.gov/provider-view/1245213065",
+          "purpose": "Public air-transport facility registration corroborates address; not proof of real-time availability."
+        },
+        {
+          "url": "https://info.proservice.com/hubfs/AirMed/AMCN%20Base%20List%2009.21.2026%20-%20AMCN.pdf",
+          "purpose": "Public September 2026 inventory independently corroborates this Kentucky program."
+        },
+        {
+          "url": "https://www.airnav.com/airport/9KY6",
+          "purpose": "FAA estimated heliport coordinates effective November 26, 2026."
+        },
+        {
+          "url": "https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer/findAddressCandidates?SingleLine=3600+A+West+Cumberland+Avenue%2C+Middlesboro%2C+KY&outFields=Match_addr%2CAddr_type&f=json&maxLocations=1",
+          "purpose": "Address cross-check only; address points are not automatically treated as launch pads."
+        },
+        {
+          "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=-83.743189980595%2C36.603430014034%2C-83.737189980595%2C36.608230014034&bboxSR=4326&imageSR=4326&size=1000%2C800&format=jpg&f=image",
+          "purpose": "Facility and nearby pad/hangar setting reviewed in public imagery."
+        }
+      ]
+    },
+    {
+      "id": "ae-ky-43",
+      "name": "Air Evac Lifeteam 43 - Campbellsville, KY",
+      "mode": "Rotor-wing",
+      "lat": 37.367633,
+      "lng": -85.3365051,
+      "locationNote": "Approximate publicly mapped pad center, cross-checked against georeferenced aerial imagery. Taylor Regional Hospital campus pad beside the listed base facility. Not a surveyed aircraft position.",
+      "sources": [
+        {
+          "url": "https://www.lifeteam.net/locations/air-evac-lifeteam-43-%E2%80%93-campbellsville,-ky",
+          "purpose": "Current operator identifies the numbered base and public facility address."
+        },
+        {
+          "url": "https://npiregistry.cms.hhs.gov/provider-view/1679556658",
+          "purpose": "Public air-transport facility registration corroborates address; not proof of real-time availability."
+        },
+        {
+          "url": "https://info.proservice.com/hubfs/AirMed/AMCN%20Base%20List%2009.21.2026%20-%20AMCN.pdf",
+          "purpose": "Public September 2026 inventory independently corroborates this Kentucky program."
+        },
+        {
+          "url": "https://www.openstreetmap.org/way/589103264",
+          "purpose": "Mapped pad geometry agrees with the visible facility setting."
+        },
+        {
+          "url": "https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer/findAddressCandidates?SingleLine=101+Greenbriar+Drive%2C+Campbellsville%2C+KY&outFields=Match_addr%2CAddr_type&f=json&maxLocations=1",
+          "purpose": "Address cross-check only; address points are not automatically treated as launch pads."
+        },
+        {
+          "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=-85.339059082922%2C37.36478589783%2C-85.333059082922%2C37.36958589783&bboxSR=4326&imageSR=4326&size=1000%2C800&format=jpg&f=image",
+          "purpose": "Facility and nearby pad/hangar setting reviewed in public imagery."
+        }
+      ]
+    },
+    {
+      "id": "ae-ky-56",
+      "name": "Air Evac Lifeteam 56 - Danville, KY",
+      "mode": "Rotor-wing",
+      "lat": 37.5841325,
+      "lng": -84.7720377,
+      "locationNote": "Approximate public 418 Airport Road facility reference at Stuart Powell Field. Exact assigned hangar and routine aircraft staging remain unresolved; the runway-center reference is not used. Not a surveyed aircraft position.",
+      "sources": [
+        {
+          "url": "https://www.lifeteam.net/locations/air-evac-lifeteam-56-%E2%80%93-danville,-ky",
+          "purpose": "Current operator identifies the numbered base and public facility address."
+        },
+        {
+          "url": "https://npiregistry.cms.hhs.gov/provider-view/1386628840",
+          "purpose": "Public air-transport facility registration corroborates address; not proof of real-time availability."
+        },
+        {
+          "url": "https://info.proservice.com/hubfs/AirMed/AMCN%20Base%20List%2009.21.2026%20-%20AMCN.pdf",
+          "purpose": "Public September 2026 inventory independently corroborates this Kentucky program."
+        },
+        {
+          "url": "https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer/findAddressCandidates?SingleLine=418+Airport+Road%2C+Danville%2C+KY&outFields=Match_addr%2CAddr_type&f=json&maxLocations=1",
+          "purpose": "Address cross-check only; address points are not automatically treated as launch pads."
+        },
+        {
+          "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=-84.775037657358%2C37.581732513449%2C-84.769037657358%2C37.586532513449&bboxSR=4326&imageSR=4326&size=1000%2C800&format=jpg&f=image",
+          "purpose": "Facility and nearby pad/hangar setting reviewed in public imagery."
+        }
+      ]
+    },
+    {
+      "id": "ae-ky-62",
+      "name": "Air Evac Lifeteam 62 - Bowling Green, KY",
+      "mode": "Rotor-wing",
+      "lat": 37.0005873,
+      "lng": -86.4343722,
+      "locationNote": "Approximate visible pad center estimated from public georeferenced aerial imagery. Visible pad beside Medical Center EMS at the public 210 East 3rd Avenue address. Current operator, CMS and hospital addresses agree. The older bypass-area point is not duplicated. Not a surveyed aircraft position.",
+      "sources": [
+        {
+          "url": "https://www.lifeteam.net/locations/air-evac-lifeteam-62-%E2%80%93-bowling-green,-ky",
+          "purpose": "Current operator identifies the numbered base and public facility address."
+        },
+        {
+          "url": "https://npiregistry.cms.hhs.gov/provider-view/1306890371",
+          "purpose": "Public air-transport facility registration corroborates address; not proof of real-time availability."
+        },
+        {
+          "url": "https://info.proservice.com/hubfs/AirMed/AMCN%20Base%20List%2009.21.2026%20-%20AMCN.pdf",
+          "purpose": "Public September 2026 inventory independently corroborates this Kentucky program."
+        },
+        {
+          "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=-86.437882248954%2C36.998145275864%2C-86.431882248954%2C37.002945275864&bboxSR=4326&imageSR=4326&size=1000%2C800&format=jpg&f=image",
+          "purpose": "Visible pad reviewed; imagery is not real-time or survey-grade."
+        },
+        {
+          "url": "https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer/findAddressCandidates?SingleLine=210+3rd+Avenue%2C+Bowling+Green%2C+KY&outFields=Match_addr%2CAddr_type&f=json&maxLocations=1",
+          "purpose": "Address cross-check only; address points are not automatically treated as launch pads."
+        },
+        {
+          "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=-86.437882248954%2C36.998145275864%2C-86.431882248954%2C37.002945275864&bboxSR=4326&imageSR=4326&size=1000%2C800&format=jpg&f=image",
+          "purpose": "Facility and nearby pad/hangar setting reviewed in public imagery."
+        },
+        {
+          "url": "https://medcenterhealth.org/location/medical-center-ems/",
+          "purpose": "Hospital identifies the current Medical Center EMS address shared by the operator and CMS listing."
+        }
+      ]
+    },
+    {
+      "id": "ae-ky-79",
+      "name": "Air Evac Lifeteam 79 - Corbin / Whitley County, KY",
+      "mode": "Rotor-wing",
+      "lat": 36.9244645,
+      "lng": -84.1218693,
+      "locationNote": "Approximate publicly mapped pad center, cross-checked against georeferenced aerial imagery. Northern hangar-side pad at the public 620 Trillium Way facility. The hospital receiving pad farther southeast and the old Williamsburg airport registration are not separate bases. Not a surveyed aircraft position.",
+      "sources": [
+        {
+          "url": "https://www.lifeteam.net/locations/air-evac-lifeteam-79-%E2%80%93-corbin,-ky",
+          "purpose": "Current operator identifies the numbered base and public facility address."
+        },
+        {
+          "url": "https://npiregistry.cms.hhs.gov/provider-view/1720242829",
+          "purpose": "Public air-transport facility registration corroborates address; not proof of real-time availability."
+        },
+        {
+          "url": "https://info.proservice.com/hubfs/AirMed/AMCN%20Base%20List%2009.21.2026%20-%20AMCN.pdf",
+          "purpose": "Public September 2026 inventory independently corroborates this Kentucky program."
+        },
+        {
+          "url": "https://www.openstreetmap.org/way/1311600984",
+          "purpose": "Mapped pad geometry agrees with the visible facility setting."
+        },
+        {
+          "url": "https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer/findAddressCandidates?SingleLine=620+Trillium+Way%2C+Corbin%2C+KY&outFields=Match_addr%2CAddr_type&f=json&maxLocations=1",
+          "purpose": "Address cross-check only; address points are not automatically treated as launch pads."
+        },
+        {
+          "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=-84.124443025824%2C36.921931396317%2C-84.11844302582399%2C36.926731396317&bboxSR=4326&imageSR=4326&size=1000%2C800&format=jpg&f=image",
+          "purpose": "Facility and nearby pad/hangar setting reviewed in public imagery."
+        }
+      ]
+    },
+    {
+      "id": "ae-ky-88",
+      "name": "Air Evac Lifeteam 88 - Harlan, KY",
+      "mode": "Rotor-wing",
+      "lat": 36.809059,
+      "lng": -83.3150218,
+      "locationNote": "Approximate publicly mapped pad center, cross-checked against georeferenced aerial imagery. Visible pad and adjacent hangar at the public Harlan hospital-campus facility. Not a surveyed aircraft position.",
+      "sources": [
+        {
+          "url": "https://www.lifeteam.net/locations/air-evac-lifeteam-88-%E2%80%93-harlan,-ky",
+          "purpose": "Current operator identifies the numbered base and public facility address."
+        },
+        {
+          "url": "https://npiregistry.cms.hhs.gov/provider-view/1497986350",
+          "purpose": "Public air-transport facility registration corroborates address; not proof of real-time availability."
+        },
+        {
+          "url": "https://info.proservice.com/hubfs/AirMed/AMCN%20Base%20List%2009.21.2026%20-%20AMCN.pdf",
+          "purpose": "Public September 2026 inventory independently corroborates this Kentucky program."
+        },
+        {
+          "url": "https://www.openstreetmap.org/way/589076291",
+          "purpose": "Mapped pad geometry agrees with the visible facility setting."
+        },
+        {
+          "url": "https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer/findAddressCandidates?SingleLine=155+Ball+Park+Road%2C+Harlan%2C+KY&outFields=Match_addr%2CAddr_type&f=json&maxLocations=1",
+          "purpose": "Address cross-check only; address points are not automatically treated as launch pads."
+        },
+        {
+          "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=-83.318214878497%2C36.807499319548%2C-83.312214878497%2C36.812299319548&bboxSR=4326&imageSR=4326&size=1000%2C800&format=jpg&f=image",
+          "purpose": "Facility and nearby pad/hangar setting reviewed in public imagery."
+        }
+      ]
+    },
+    {
+      "id": "ae-ky-92",
+      "name": "Air Evac Lifeteam 92 - Breckinridge County / Hardinsburg, KY",
+      "mode": "Rotor-wing",
+      "lat": 37.7619083,
+      "lng": -86.4526833,
+      "locationNote": "FAA estimated heliport reference, cross-checked against visible pad imagery. Air Evac 92 pad on Private Horde Drive. Not a surveyed aircraft position.",
+      "sources": [
+        {
+          "url": "https://www.lifeteam.net/locations/air-evac-lifeteam-92-%E2%80%93-breckinridge-co-,-ky",
+          "purpose": "Current operator identifies the numbered base and public facility address."
+        },
+        {
+          "url": "https://npiregistry.cms.hhs.gov/provider-view/1821318486",
+          "purpose": "Public air-transport facility registration corroborates address; not proof of real-time availability."
+        },
+        {
+          "url": "https://info.proservice.com/hubfs/AirMed/AMCN%20Base%20List%2009.21.2026%20-%20AMCN.pdf",
+          "purpose": "Public September 2026 inventory independently corroborates this Kentucky program."
+        },
+        {
+          "url": "https://www.airnav.com/airport/9KY2",
+          "purpose": "FAA estimated heliport coordinates effective November 26, 2026."
+        },
+        {
+          "url": "https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer/findAddressCandidates?SingleLine=48+Private+Horde+Drive%2C+Hardinsburg%2C+KY&outFields=Match_addr%2CAddr_type&f=json&maxLocations=1",
+          "purpose": "Address cross-check only; address points are not automatically treated as launch pads."
+        },
+        {
+          "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=-86.455626067424%2C37.75992968446%2C-86.449626067424%2C37.76472968446&bboxSR=4326&imageSR=4326&size=1000%2C800&format=jpg&f=image",
+          "purpose": "Facility and nearby pad/hangar setting reviewed in public imagery."
+        }
+      ]
+    }
+  ],
+  "finding": "Nineteen publicly corroborated Air Evac rotor-wing sites. The legacy Jenkins Wings/HEART listing is reconciled against the already mapped Norton program and is not duplicated.",
+  "inventoryChecks": [
+    {
+      "url": "https://www.lifeteam.net/services/service-area",
+      "purpose": "All 19 Kentucky entries reviewed against CMS and public program inventory."
+    },
+    {
+      "url": "https://www.med-trans.net/services/service-area",
+      "purpose": "One Kentucky directory entry, Wings III Jenkins, conflicts with newer Norton evidence."
+    },
+    {
+      "url": "https://www.guardianflight.com/services/service-area",
+      "purpose": "No Kentucky base in the current directory snapshot."
+    },
+    {
+      "url": "https://www.reachair.com/services/service-area",
+      "purpose": "No Kentucky base in the current directory snapshot."
+    },
+    {
+      "url": "https://airmed.com/about-us/our-bases",
+      "purpose": "No permanent Kentucky AirMed International base established."
+    },
+    {
+      "url": "https://info.proservice.com/hubfs/AirMed/AMCN%20Base%20List%2009.21.2026%20-%20AMCN.pdf",
+      "purpose": "All 19 Air Evac entries listed in Kentucky; HEART program 12 listed at Norton, Virginia."
+    }
+  ],
+  "unplottedUnresolved": [
+    {
+      "program": "Wings Air Rescue III / HEART - Jenkins",
+      "reason": "The older operator directory and June 2025 Kentucky license directory identify Jenkins. The September 2026 public program inventory and April 2026-updated CMS record instead identify Norton, Virginia, already mapped as HEART / Highlands 3. A separate current Jenkins aircraft is not independently corroborated, so no duplicate Jenkins site is plotted. No closure date asserted.",
+      "sources": [
+        "https://www.med-trans.net/locations/wings-air-rescue-iii",
+        "https://kbems.ky.gov/Legal/Documents/EMS_Agencies_2025-06-01.PDF",
+        "https://info.proservice.com/hubfs/AirMed/AMCN%20Base%20List%2009.21.2026%20-%20AMCN.pdf",
+        "https://npiregistry.cms.hhs.gov/provider-view/1972688372",
+        "https://careers.gmr.net/gmr/jobs/58399?lang=en-us"
+      ]
+    }
+  ],
+  "exclusions": [
+    {
+      "program": "Legacy Inez AEL 116 and Williamsburg AEL 79 references",
+      "reason": "Current operator and public facility addresses identify Prestonsburg and Corbin. Old FAA or CMS registrations alone do not establish additional operating bases.",
+      "sources": [
+        "https://www.airnav.com/airport/5JY9",
+        "https://npiregistry.cms.hhs.gov/provider-view/1215224720",
+        "https://npiregistry.cms.hhs.gov/provider-view/1770911901",
+        "https://npiregistry.cms.hhs.gov/provider-view/1720242829"
+      ]
+    }
+  ],
+  "geometry": {
+    "sourceUrl": "https://tigerweb.geo.census.gov/arcgis/rest/services/Generalized_ACS2024/State_County/MapServer",
+    "countyCount": 120,
+    "source": "US Census Generalized ACS 2024, 500K county geometry",
+    "radiusMeters": 138900,
+    "method": "WGS84 geodesic rings and minimum geodesic distance to county area."
+  },
+  "limitations": [
+    "Pad centers are FAA estimated, publicly mapped or imagery-estimated; none is claimed as a surveyed aircraft position.",
+    "Danville, Hazard/Chavies and London use approximate public airport facility references; exact assigned hangars and routine staging remain unresolved.",
+    "A separate current Jenkins aircraft is not independently established. Norton is already included.",
+    "Public records identify facilities, not real-time staffing or availability. Generalized county boundaries are not cadastral surveys.",
+    "Adjacent-state inventory remains incomplete. Uniform 75 NM rings do not guarantee availability, operational range or membership benefits."
+  ]
+}

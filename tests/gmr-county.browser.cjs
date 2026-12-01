@@ -37,6 +37,16 @@ const root=path.resolve(__dirname,'..');
       assert.equal(await page.locator('.radius.active').evaluateAll(nodes=>nodes.filter(el=>/fixed/i.test(el.__data__.mode)&&!/rotor/i.test(el.__data__.mode)).length),0);
       if(!row.matches.length)assert((await page.locator('#selection').innerText()).includes('No eligible mapped base radius'));
     }
+    // Kentucky: every home county, corrected Prestonsburg location, and cross-border coverage.
+    for(const [county,base] of [["21047", "ae-ky-10"], ["21083", "ae-ky-108"], ["21051", "ae-ky-109"], ["21071", "ae-ky-116"], ["21175", "ae-ky-118"], ["21055", "ae-ky-120"], ["21081", "ae-ky-133"], ["21053", "ae-ky-14"], ["21145", "ae-ky-157"], ["21155", "ae-ky-173"], ["21193", "ae-ky-178"], ["21125", "ae-ky-179"], ["21013", "ae-ky-33"], ["21217", "ae-ky-43"], ["21021", "ae-ky-56"], ["21227", "ae-ky-62"], ["21235", "ae-ky-79"], ["21095", "ae-ky-88"], ["21027", "ae-ky-92"]]){
+      await page.locator(`[data-geoid="${county}"]`).dispatchEvent('click');
+      assert((await page.locator(`.county-base-list [data-base-id="${base}"]`).innerText()).includes('0 NM'));
+    }
+    await page.locator('[data-geoid="54059"]').dispatchEvent('click');
+    assert.equal(await page.locator('.county-base-list [data-base-id="ae-ky-116"]').count(),1);
+    await page.locator('[data-geoid="21133"]').dispatchEvent('click');
+    assert.equal(await page.locator('.county-base-list [data-base-id="mt-va-heart3"]').count(),1);
+    assert(!bases.some(b=>b.state==='KY'&&b.city==='Jenkins'));
     // West Virginia: the three independently identified home counties and a cross-border overlap.
     for(const [county,base] of [["54045", "ae-wv-85"], ["54067", "ae-wv-103"], ["54081", "ae-wv-121"]]){
       await page.locator(`[data-geoid="${county}"]`).dispatchEvent('click');

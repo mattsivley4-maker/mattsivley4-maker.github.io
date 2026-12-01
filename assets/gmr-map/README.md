@@ -1,5 +1,13 @@
 # Texas GMR Air Medical Map
 
+## Map-only Kentucky expansion — November 30, 2026
+
+Kentucky adds all 120 counties and 19 publicly corroborated Air Evac rotor-wing sites. Totals: 25 reviewed states, 2,135 county-equivalent areas and 248 site records (247 rendered markers). `kentucky-public-evidence.json` records operator, public program inventory, CMS, FAA, hospital and imagery checks.
+
+The legacy Wings III / Jenkins directory entry is not duplicated: newer public program inventory and CMS records identify HEART at Norton, Virginia, already on the map. Separate current Jenkins operations remain uncorroborated; no closure date is asserted. The older Inez and Williamsburg references likewise do not establish separate current bases. Bowling Green uses the visible pad at the current operator/CMS/hospital EMS address. Prestonsburg uses the pad next to the publicly mapped, address-matched Air Evac 116 facility; conflicting directory and address-geocoder coordinates are rejected. FAA references and mapped pads are checked against imagery. Danville, Hazard/Chavies and London airport facility references remain approximate, with exact current hangars and staging unresolved.
+
+All 529,480 county/base combinations are checked numerically. Rings remain 138,900-meter WGS84 constructions. New home-county and cross-border regressions preserve all 229 previous bases and 2,015 boundaries, rotor/mixed inclusion and fixed-only exclusion, Facebook behavior, shared SAT marker and Texas exclusions. No phone numbers, personnel or private-source content are published. Estimated positions and generalized boundaries are not surveys; geographic overlap does not guarantee availability.
+
 ## Map-only West Virginia expansion — November 29, 2026
 
 West Virginia adds all 55 counties and three publicly corroborated Air Evac rotor-wing sites: AEL 85 Logan, AEL 103 Mount Nebo and AEL 121 Beckley / Mount Hope. Totals: 24 reviewed states, 2,015 county-equivalent areas and 229 site records (228 rendered markers).
