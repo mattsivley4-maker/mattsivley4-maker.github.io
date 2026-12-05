@@ -1,0 +1,310 @@
+{
+  "checked": "2026-12-04",
+  "state": "IN",
+  "mappedSites": 6,
+  "operators": {
+    "airevac": 6
+  },
+  "bases": [
+    {
+      "id": "ae-in-17",
+      "name": "Air Evac Lifeteam 17 - Paoli, IN",
+      "mode": "Rotor-wing",
+      "lat": 38.5679028,
+      "lng": -86.4760056,
+      "locationNote": "FAA estimated 64IG hospital-campus pad reference, cross-checked against mapped pad geometry and aerial imagery beside the published Air Evac facility. Not a surveyed aircraft position.",
+      "sources": [
+        {
+          "url": "https://www.lifeteam.net/locations/air-evac-lifeteam-17-%E2%80%93-paoli,-in",
+          "purpose": "Current operator identifies this numbered base and its public facility address."
+        },
+        {
+          "url": "https://npiregistry.cms.hhs.gov/provider-view/1013990191",
+          "purpose": "Public air-transport facility registration corroborates the base; not real-time availability."
+        },
+        {
+          "url": "https://info.proservice.com/hubfs/AirMed/AMCN%20Base%20List%2009.21.2026%20-%20AMCN.pdf",
+          "purpose": "Public September 2026 inventory corroborates this Indiana program."
+        },
+        {
+          "url": "https://www.airnav.com/airport/64IG",
+          "purpose": "FAA estimated pad coordinate agrees with visible and mapped hospital pad."
+        },
+        {
+          "url": "https://www.openstreetmap.org/way/879758234",
+          "purpose": "Publicly mapped pad agrees with FAA reference."
+        },
+        {
+          "url": "https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer/findAddressCandidates?SingleLine=690+W+Hospital+Road%2C+Paoli%2C+IN&outFields=Match_addr%2CAddr_type&f=json&maxLocations=1",
+          "purpose": "Address cross-check only; address coordinates are not automatically launch pads."
+        },
+        {
+          "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=-86.478163999235%2C38.565814009781%2C-86.472163999235%2C38.570614009781&bboxSR=4326&imageSR=4326&size=1000%2C800&format=jpg&f=image",
+          "purpose": "Public aerial imagery of the listed facility and pad/hangar setting."
+        }
+      ]
+    },
+    {
+      "id": "ae-in-39",
+      "name": "Air Evac Lifeteam 39 - Brazil, IN",
+      "mode": "Rotor-wing",
+      "lat": 39.47534,
+      "lng": -87.09961,
+      "locationNote": "Approximate publicly mapped Air Evac 39 pad center at Brazil Clay County Airport, cross-checked against the visible small pad beside the eastern hangar area. The directory runway-area point and address-geocoder point are not used as the launch point. Not a surveyed aircraft position.",
+      "sources": [
+        {
+          "url": "https://www.lifeteam.net/locations/air-evac-lifeteam-39-%E2%80%93-brazil,-in",
+          "purpose": "Current operator identifies this numbered base and its public facility address."
+        },
+        {
+          "url": "https://npiregistry.cms.hhs.gov/provider-view/1598748311",
+          "purpose": "Public air-transport facility registration corroborates the base; not real-time availability."
+        },
+        {
+          "url": "https://info.proservice.com/hubfs/AirMed/AMCN%20Base%20List%2009.21.2026%20-%20AMCN.pdf",
+          "purpose": "Public September 2026 inventory corroborates this Indiana program."
+        },
+        {
+          "url": "https://ourairports.com/airports/US-4903/",
+          "purpose": "Community-mapped Air Evac 39 heliport coordinate agrees with visible pad, not survey-grade."
+        },
+        {
+          "url": "https://www.airnav.com/airport/0I2",
+          "purpose": "Identifies Brazil Clay County Airport; runway reference is not used for the helicopter."
+        },
+        {
+          "url": "https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer/findAddressCandidates?SingleLine=481+E+County+Road+600N%2C+Brazil%2C+IN&outFields=Match_addr%2CAddr_type&f=json&maxLocations=1",
+          "purpose": "Address cross-check only; address coordinates are not automatically launch pads."
+        },
+        {
+          "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=-87.102795326171%2C39.472647252828%2C-87.096795326171%2C39.477447252828&bboxSR=4326&imageSR=4326&size=1000%2C800&format=jpg&f=image",
+          "purpose": "Public aerial imagery of the listed facility and pad/hangar setting."
+        }
+      ]
+    },
+    {
+      "id": "ae-in-46",
+      "name": "Air Evac Lifeteam 46 - Evansville, IN",
+      "mode": "Rotor-wing",
+      "lat": 37.9841306,
+      "lng": -87.572225,
+      "locationNote": "FAA estimated Deaconess H2 pad reference nearest the published 617 West Delaware facility. Two adjacent hospital pads are visible; this is a facility reference, not an assertion that every flight uses H2. Not a surveyed aircraft position.",
+      "sources": [
+        {
+          "url": "https://www.lifeteam.net/locations/air-evac-lifeteam-46-%E2%80%93-evansville,-in",
+          "purpose": "Current operator identifies this numbered base and its public facility address."
+        },
+        {
+          "url": "https://npiregistry.cms.hhs.gov/provider-view/1760465645",
+          "purpose": "Public air-transport facility registration corroborates the base; not real-time availability."
+        },
+        {
+          "url": "https://info.proservice.com/hubfs/AirMed/AMCN%20Base%20List%2009.21.2026%20-%20AMCN.pdf",
+          "purpose": "Public September 2026 inventory corroborates this Indiana program."
+        },
+        {
+          "url": "https://www.airnav.com/airport/16IN",
+          "purpose": "FAA H2 coordinate; two adjacent Deaconess pads."
+        },
+        {
+          "url": "https://www.openstreetmap.org/way/353280338",
+          "purpose": "Western hospital pad geometry agrees with FAA H2."
+        },
+        {
+          "url": "https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer/findAddressCandidates?SingleLine=617+W+Delaware%2C+Evansville%2C+IN&outFields=Match_addr%2CAddr_type&f=json&maxLocations=1",
+          "purpose": "Address cross-check only; address coordinates are not automatically launch pads."
+        },
+        {
+          "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=-87.575559978614%2C37.98183101566%2C-87.569559978614%2C37.98663101566&bboxSR=4326&imageSR=4326&size=1000%2C800&format=jpg&f=image",
+          "purpose": "Public aerial imagery of the listed facility and pad/hangar setting."
+        }
+      ]
+    },
+    {
+      "id": "ae-in-162",
+      "name": "Lutheran Air 1 / Air Evac 162 - Portland, IN",
+      "mode": "Rotor-wing",
+      "lat": 40.4531713,
+      "lng": -84.9912343,
+      "locationNote": "Approximate airport apron reference beside the public 647 West 100 North facility at Portland Municipal Airport. Hospital confirms the airport base; exact assigned hangar and routine aircraft staging remain unresolved. Not a surveyed aircraft position.",
+      "sources": [
+        {
+          "url": "https://www.lifeteam.net/locations/lutheran-air-1-portland,-in-162",
+          "purpose": "Current operator identifies this numbered base and its public facility address."
+        },
+        {
+          "url": "https://npiregistry.cms.hhs.gov/provider-view/1801428362",
+          "purpose": "Public air-transport facility registration corroborates the base; not real-time availability."
+        },
+        {
+          "url": "https://info.proservice.com/hubfs/AirMed/AMCN%20Base%20List%2009.21.2026%20-%20AMCN.pdf",
+          "purpose": "Public September 2026 inventory corroborates this Indiana program."
+        },
+        {
+          "url": "https://www.lutheranhospital.com/lutheran-air",
+          "purpose": "Hospital identifies the three airport home bases and H130 rotor aircraft."
+        },
+        {
+          "url": "https://www.lifeteam.net/affiliates",
+          "purpose": "Air Evac identifies Lutheran Air as an affiliate."
+        },
+        {
+          "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=-84.9939342746%2C40.451251341313%2C-84.9879342746%2C40.456051341313&bboxSR=4326&imageSR=4326&size=1000%2C800&format=jpg&f=image",
+          "purpose": "Georeferenced aerial imagery used to estimate pad or apron reference; not real-time or surveyed."
+        },
+        {
+          "url": "https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer/findAddressCandidates?SingleLine=647+West+100+North%2C+Portland%2C+IN&outFields=Match_addr%2CAddr_type&f=json&maxLocations=1",
+          "purpose": "Address cross-check only; address coordinates are not automatically launch pads."
+        },
+        {
+          "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=-84.9939342746%2C40.451251341313%2C-84.9879342746%2C40.456051341313&bboxSR=4326&imageSR=4326&size=1000%2C800&format=jpg&f=image",
+          "purpose": "Public aerial imagery of the listed facility and pad/hangar setting."
+        }
+      ]
+    },
+    {
+      "id": "ae-in-163",
+      "name": "Lutheran Air 2 / Air Evac 163 - Wabash, IN",
+      "mode": "Rotor-wing",
+      "lat": 40.7630721,
+      "lng": -85.7983542,
+      "locationNote": "Approximate southern hangar-apron reference near the public operator location at Wabash Municipal Airport. Hospital confirms the airport base; exact assigned hangar and routine aircraft staging remain unresolved. The address geocoder points to a different hangar farther north and is not used. Not a surveyed aircraft position.",
+      "sources": [
+        {
+          "url": "https://www.lifeteam.net/locations/lutheran-air-2-wabash,-in-163",
+          "purpose": "Current operator identifies this numbered base and its public facility address."
+        },
+        {
+          "url": "https://npiregistry.cms.hhs.gov/provider-view/1598398257",
+          "purpose": "Public air-transport facility registration corroborates the base; not real-time availability."
+        },
+        {
+          "url": "https://info.proservice.com/hubfs/AirMed/AMCN%20Base%20List%2009.21.2026%20-%20AMCN.pdf",
+          "purpose": "Public September 2026 inventory corroborates this Indiana program."
+        },
+        {
+          "url": "https://www.lutheranhospital.com/lutheran-air",
+          "purpose": "Hospital identifies the three airport home bases and H130 rotor aircraft."
+        },
+        {
+          "url": "https://www.lifeteam.net/affiliates",
+          "purpose": "Air Evac identifies Lutheran Air as an affiliate."
+        },
+        {
+          "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=-85.80075419999999%2C40.761692100000005%2C-85.7977542%2C40.7640921&bboxSR=4326&imageSR=4326&size=1000%2C800&format=jpg&f=image",
+          "purpose": "Georeferenced aerial imagery used to estimate pad or apron reference; not real-time or surveyed."
+        },
+        {
+          "url": "https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer/findAddressCandidates?SingleLine=311+West+400+South%2C+Wabash%2C+IN&outFields=Match_addr%2CAddr_type&f=json&maxLocations=1",
+          "purpose": "Address cross-check only; address coordinates are not automatically launch pads."
+        },
+        {
+          "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=-85.800246063965%2C40.763033367698%2C-85.794246063965%2C40.767833367698&bboxSR=4326&imageSR=4326&size=1000%2C800&format=jpg&f=image",
+          "purpose": "Public aerial imagery of the listed facility and pad/hangar setting."
+        }
+      ]
+    },
+    {
+      "id": "ae-in-161",
+      "name": "Lutheran Air 3 / Air Evac 161 - Knox, IN",
+      "mode": "Rotor-wing",
+      "lat": 41.327851,
+      "lng": -86.660317,
+      "locationNote": "Approximate visible helicopter pad center beside the southern main-apron hangar at Starke County Airport. Public operator and CMS records differ between street numbers 1795 and 1777 North 200 East; hospital airport identification and imagery support one Knox base, not two. The directory runway-area point is not used. Not a surveyed aircraft position.",
+      "sources": [
+        {
+          "url": "https://www.lifeteam.net/locations/lutheran-air-3-knox,-in-161",
+          "purpose": "Current operator identifies this numbered base and its public facility address."
+        },
+        {
+          "url": "https://npiregistry.cms.hhs.gov/provider-view/1487286423",
+          "purpose": "Public air-transport facility registration corroborates the base; not real-time availability."
+        },
+        {
+          "url": "https://info.proservice.com/hubfs/AirMed/AMCN%20Base%20List%2009.21.2026%20-%20AMCN.pdf",
+          "purpose": "Public September 2026 inventory corroborates this Indiana program."
+        },
+        {
+          "url": "https://www.lutheranhospital.com/lutheran-air",
+          "purpose": "Hospital identifies the three airport home bases and H130 rotor aircraft."
+        },
+        {
+          "url": "https://www.lifeteam.net/affiliates",
+          "purpose": "Air Evac identifies Lutheran Air as an affiliate."
+        },
+        {
+          "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=-86.663065011429%2C41.326092994107995%2C-86.657065011429%2C41.330892994108&bboxSR=4326&imageSR=4326&size=1000%2C800&format=jpg&f=image",
+          "purpose": "Georeferenced aerial imagery used to estimate pad or apron reference; not real-time or surveyed."
+        },
+        {
+          "url": "https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer/findAddressCandidates?SingleLine=1795+North+200+East%2C+Knox%2C+IN&outFields=Match_addr%2CAddr_type&f=json&maxLocations=1",
+          "purpose": "Address cross-check only; address coordinates are not automatically launch pads."
+        },
+        {
+          "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=-86.663065011429%2C41.326092994107995%2C-86.657065011429%2C41.330892994108&bboxSR=4326&imageSR=4326&size=1000%2C800&format=jpg&f=image",
+          "purpose": "Public aerial imagery of the listed facility and pad/hangar setting."
+        }
+      ]
+    }
+  ],
+  "finding": "Six publicly corroborated Air Evac-operated rotor sites, including the three Lutheran Air airport bases. Airport staging references remain qualified where the assigned hangar is not independently resolved.",
+  "inventoryChecks": [
+    {
+      "url": "https://www.lifeteam.net/services/service-area",
+      "purpose": "All six Indiana operator entries reviewed against CMS and public program inventory."
+    },
+    {
+      "url": "https://www.med-trans.net/services/service-area",
+      "purpose": "No Indiana directory base in the reviewed snapshot."
+    },
+    {
+      "url": "https://www.guardianflight.com/services/service-area",
+      "purpose": "No Indiana directory base in the reviewed snapshot."
+    },
+    {
+      "url": "https://www.reachair.com/services/service-area",
+      "purpose": "No Indiana directory base in the reviewed snapshot."
+    },
+    {
+      "url": "https://airmed.com/about-us/our-bases",
+      "purpose": "No permanent Indiana AirMed International base identified; floating aircraft do not establish a permanent base."
+    },
+    {
+      "url": "https://info.proservice.com/hubfs/AirMed/AMCN%20Base%20List%2009.21.2026%20-%20AMCN.pdf",
+      "purpose": "Six Indiana Air Evac/Lutheran entries cross-checked."
+    }
+  ],
+  "unplottedUnresolved": [],
+  "exclusions": [
+    {
+      "program": "IU Health LifeLine",
+      "reason": "Hospital identifies Metro Aviation as the helicopter operator, outside the requested GMR inventory.",
+      "sources": [
+        "https://iuhealth.org/for-providers/lifeline"
+      ]
+    },
+    {
+      "program": "Lutheran Hospital Fort Wayne / legacy Lutheran registrations",
+      "reason": "Current hospital home-base list identifies Portland, Wabash and Knox. Fort Wayne program administration and older operator registrations do not establish additional GMR aircraft bases.",
+      "sources": [
+        "https://www.lutheranhospital.com/lutheran-air",
+        "https://www.lifeteam.net/affiliates"
+      ]
+    }
+  ],
+  "geometry": {
+    "sourceUrl": "https://tigerweb.geo.census.gov/arcgis/rest/services/Generalized_ACS2024/State_County/MapServer",
+    "countyCount": 92,
+    "source": "US Census Generalized ACS 2024, 500K county geometry",
+    "radiusMeters": 138900,
+    "method": "WGS84 geodesic rings and minimum geodesic distance to county area."
+  },
+  "limitations": [
+    "FAA, community-mapped and imagery-derived references are approximate, not surveyed aircraft positions.",
+    "Portland and Wabash use approximate airport apron references; exact assigned hangars and routine staging remain unresolved. Evansville H2 represents a two-pad facility.",
+    "Knox street-number discrepancy remains in public records; a single airport-based rotor site is corroborated.",
+    "Public records identify facilities, not real-time staffing or availability. Generalized county boundaries are not cadastral surveys.",
+    "Adjacent-state inventory remains incomplete. Uniform 75 NM rings do not guarantee availability, operational range or membership benefits.",
+    "A near-threshold example is Portland to Hillsdale County, Michigan: the selected approximate reference calculates about 10.84 meters outside 75 NM. This is an input-dependent numerical exclusion, not a conclusive real-world coverage determination; staging and generalized-boundary uncertainty can change borderline results."
+  ]
+}

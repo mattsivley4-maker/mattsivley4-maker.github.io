@@ -1,5 +1,13 @@
 # Texas GMR Air Medical Map
 
+## Map-only Indiana expansion — December 4, 2026
+
+Indiana adds all 92 counties and six publicly corroborated Air Evac-operated rotor sites: Paoli 17, Brazil 39, Evansville 46, Lutheran Air 1 / AEL 162 Portland, Lutheran Air 2 / AEL 163 Wabash and Lutheran Air 3 / AEL 161 Knox. Totals: 26 reviewed states, 2,227 county-equivalent areas and 254 site records (253 rendered markers). `indiana-public-evidence.json` records public operator, CMS, hospital, inventory, FAA, mapped-pad and imagery checks.
+
+The three Lutheran airport bases are explicitly confirmed by the hospital and Air Evac. Fort Wayne administration is not duplicated as another aircraft base. IU Health LifeLine is operated by Metro Aviation and excluded from this GMR inventory. No additional permanent Indiana site was established in the reviewed Med-Trans, Guardian, REACH or AirMed International directories. Brazil's runway-area directory pin is replaced by the publicly mapped pad, corroborated by imagery. Knox's 1777/1795 street-number discrepancy is retained as a qualification on one airport base. Portland and Wabash remain approximate apron references with exact assigned hangars unresolved; Evansville H2 is a reference for a two-pad facility. None is a surveyed aircraft position.
+
+All 565,658 county/base combinations are checked numerically. Rings remain 138,900-meter WGS84 constructions. Home-county and border regressions preserve all 248 prior bases and 2,135 boundaries, rotor/mixed inclusion and fixed-only exclusion, Facebook behavior, the shared SAT marker and Texas exclusions. No phone numbers, personnel or private-source content are published. Generalized county boundaries and facility references are not surveys; overlap does not guarantee operational availability.
+
 ## Map-only Kentucky expansion — November 30, 2026
 
 Kentucky adds all 120 counties and 19 publicly corroborated Air Evac rotor-wing sites. Totals: 25 reviewed states, 2,135 county-equivalent areas and 248 site records (247 rendered markers). `kentucky-public-evidence.json` records operator, public program inventory, CMS, FAA, hospital and imagery checks.
