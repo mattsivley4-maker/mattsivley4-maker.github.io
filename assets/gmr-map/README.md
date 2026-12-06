@@ -1,5 +1,13 @@
 # Texas GMR Air Medical Map
 
+## Map-only Missouri expansion — December 5, 2026
+
+Missouri adds all 114 counties and St. Louis City, plus eleven publicly corroborated Air Evac rotor bases: West Plains 1, Sikeston 3, Farmington 8, Salem 18, Poplar Bluff 24, Kirksville 38/MU 4, Sedalia 60/MU 3, Perryville 80, Moberly 119/MU 1, Pike County 146 and Osage Beach 170/MU 2. Totals: 28 reviewed states, 2,444 county-equivalent areas and 277 base records (275 rendered markers). `missouri-public-evidence.json` records public operator, network, hospital, CMS, FAA, mapped-pad and imagery checks.
+
+MU Health confirms all four programs are Air Evac-operated. Former Columbia MU 1, legacy Med-Trans MU 2 and the former Missouri Life Star III listing are not duplicated. West Plains membership/administrative registrations do not establish extra Guardian, REACH or AirMed bases. Sullivan remains unplotted because current operation is not independently corroborated in the public network inventory. Salem's Highway 32 reference is qualified against conflicting hospital/Highway 72 records; Osage Beach routine pad choice remains unresolved. Other references use visible/publicly mapped pads or FAA estimated coordinates. All coordinates are approximate, not surveyed aircraft positions.
+
+All 676,988 county/base combinations are checked numerically. Rings remain 138,900-meter WGS84 constructions. Tests preserve all 266 prior base records, 2,329 prior county geometries and prior county matches; shared SAT and Mount Vernon markers, rotor/mixed inclusion and fixed-only exclusion, Facebook links, mobile behavior and Texas exclusions remain intact. St. Louis City and St. Louis County have separate selections and correct labels. No phone numbers, personnel or private-source content are published. Generalized boundaries and uncertain staging limit real-world overlap precision; coverage is not an operational availability guarantee.
+
 ## Map-only Illinois expansion — December 5, 2026
 
 Illinois adds all 102 counties and twelve publicly corroborated Air Evac rotor programs at eleven physical locations. Air Evac 11 and 172 share Joint Base Jefferson, operational according to airport authority minutes and updated CMS registrations. Totals: 27 reviewed states, 2,329 county-equivalent areas and 266 base records (264 rendered markers). `illinois-public-evidence.json` records the public-source checks.

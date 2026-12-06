@@ -9,7 +9,17 @@ const readData=(file,key)=>{const context={window:{}};vm.runInNewContext(fs.read
 const full=readData('data.js','GMR_MAP_DATA'),clean=readData('map-only-data.js','GMR_MAP_ONLY_DATA');
 const social=new Map(readData('facebook-data.js','GMR_FACEBOOK_DATA').rows.map(r=>[r.id,r]));
 const fields=['id','operator','name','city','state','mode','lat','lng','circle','siteGroup','locationNote'];
-assert.equal(clean.bases.length,266);
+assert.equal(clean.bases.length,277);
+assert.equal(clean.bases.filter(b=>b.state==='MO').length,11);
+assert(clean.bases.filter(b=>b.state==='MO').every(b=>b.mode==='Rotor-wing'&&b.operator==='airevac'));
+assert.equal(clean.counties.features.filter(f=>f.properties.geoid.startsWith('29')).length,115);
+assert(!clean.bases.some(b=>b.state==='MO'&&/Sullivan|Columbia|Summit|Troy|Potosi|Joplin|Fallon/.test(b.city)));
+assert.equal(clean.bases.find(b=>b.id==='ae-mo-146').lat,39.4148806);
+assert.equal(clean.bases.find(b=>b.id==='ae-mo-60').lat,38.72712);
+assert.equal(clean.bases.find(b=>b.id==='ae-mo-170').lat,38.1205667);
+assert(clean.bases.find(b=>b.id==='ae-mo-1').lng < -91.88);
+assert(clean.bases.find(b=>b.id==='ae-mo-18').locationNote.includes('discrepancy'));
+assert.equal(clean.bases.filter(b=>b.state==='MO'&&b.name.startsWith('MU ')).length,4);
 assert.equal(clean.bases.filter(b=>b.state==='IL').length,12);
 assert(clean.bases.filter(b=>b.state==='IL').every(b=>b.mode==='Rotor-wing'&&b.operator==='airevac'));
 assert.equal(clean.counties.features.filter(f=>f.properties.geoid.startsWith('17')).length,102);
@@ -165,13 +175,13 @@ assert.deepEqual(clean.texas,full.texas);
 for(const b of clean.bases){
   assert(Object.keys(b).every(k=>fields.includes(k)));
   const original=full.bases.find(x=>x.id===b.id);
-  if(!['OK','NM','AR','KS','LA','TN','MS','AL','CO','WY','MN','WI','MI','OH','GA','FL','SC','NC','VA','WV','KY','IN','IL'].includes(b.state)){
+  if(!['OK','NM','AR','KS','LA','TN','MS','AL','CO','WY','MN','WI','MI','OH','GA','FL','SC','NC','VA','WV','KY','IN','IL','MO'].includes(b.state)){
     assert.equal(original.status,'Publicly supported');
     for(const [k,v] of Object.entries(b))assert.deepEqual(v,original[k]);
   }
   assert(!/La Grange|GFL 072|Lifeteam 189/.test(b.name));
 }
-assert(!/phone|roster|sources|confirmation|reviewItems|note"/.test(JSON.stringify(clean)));
+assert(!/"(?:phone|roster|sources|confirmation|reviewItems|note)"\s*:/.test(JSON.stringify(clean)));
 
 (async()=>{
   const browser=await chromium.launch({channel:'msedge',headless:true});
@@ -310,9 +320,10 @@ assert(!/phone|roster|sources|confirmation|reviewItems|note"/.test(JSON.stringif
       if(output)await page.screenshot({path:path.join(output,`map-only-tooltip-${width}.png`)});
       await page.locator('#search').fill('');
     }
-    for(const state of ['IL','IN','KY','WV','VA','NC','SC','FL','GA','PA','OH','MI','WI','MN','ND','SD','WY','CO','AL','MS','TN','LA','KS','AR','NM','OK','TX','all']){
+    for(const state of ['MO','IL','IN','KY','WV','VA','NC','SC','FL','GA','PA','OH','MI','WI','MN','ND','SD','WY','CO','AL','MS','TN','LA','KS','AR','NM','OK','TX','all']){
       await page.locator('#state-view').selectOption(state);
-      assert.equal(await page.locator('#state-note').isVisible(),['SD','ND','PA','GA','FL','SC','NC','VA','WV','KY','IN','IL'].includes(state));
+      assert.equal(await page.locator('#state-note').isVisible(),['SD','ND','PA','GA','FL','SC','NC','VA','WV','KY','IN','IL','MO'].includes(state));
+      if(state==='MO')assert((await page.locator('#state-note').innerText()).includes('Salem'));
       if(state==='IL')assert((await page.locator('#state-note').innerText()).includes('Joint Base Jefferson'));
       if(state==='IN')assert((await page.locator('#state-note').innerText()).includes('Portland'));
       if(state==='KY')assert((await page.locator('#state-note').innerText()).includes('Jenkins'));

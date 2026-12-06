@@ -28,7 +28,7 @@ const root=path.resolve(__dirname,'..');
     for(const row of rows){
       await page.locator(`[data-geoid="${row.id}"]`).dispatchEvent('click');
       assert.equal(await page.locator('.county-selected').getAttribute('data-geoid'),row.id);
-      assert.equal(await page.locator('#selection h2').innerText(),`${row.name} ${row.state==='VA'&&Number(row.id.slice(2))>=500?'City':row.state==='LA'?'Parish':'County'}, ${row.state}`);
+      assert.equal(await page.locator('#selection h2').innerText(),`${row.name} ${((row.state==='VA'&&Number(row.id.slice(2))>=500)||row.id==='29510')?'City':row.state==='LA'?'Parish':'County'}, ${row.state}`);
       assert.equal(await page.locator('.radius.active').count(),row.matches.length,row.name);
       assert.equal(await page.locator('.radius.county-muted').count(),bases.length-row.matches.length);
       const list=await page.locator('.county-base-list li').evaluateAll(items=>items.map(el=>el.dataset.baseId));
@@ -36,6 +36,15 @@ const root=path.resolve(__dirname,'..');
       assert((await page.locator('.county-base-list a').count())<=row.matches.length);
       assert.equal(await page.locator('.radius.active').evaluateAll(nodes=>nodes.filter(el=>/fixed/i.test(el.__data__.mode)&&!/rotor/i.test(el.__data__.mode)).length),0);
       if(!row.matches.length)assert((await page.locator('#selection').innerText()).includes('No eligible mapped base radius'));
+    }
+    // Missouri: all eleven home counties; St. Louis City is separate from the county.
+    for(const [county,base] of [["29091", "ae-mo-1"], ["29201", "ae-mo-3"], ["29187", "ae-mo-8"], ["29065", "ae-mo-18"], ["29023", "ae-mo-24"], ["29001", "ae-mo-38"], ["29159", "ae-mo-60"], ["29157", "ae-mo-80"], ["29175", "ae-mo-119"], ["29163", "ae-mo-146"], ["29029", "ae-mo-170"]]){
+      await page.locator(`[data-geoid="${county}"]`).dispatchEvent('click');
+      assert((await page.locator(`.county-base-list [data-base-id="${base}"]`).innerText()).includes('0 NM'));
+    }
+    for(const [county,title] of [['29510','St. Louis City, MO'],['29189','St. Louis County, MO']]){
+      await page.locator(`[data-geoid="${county}"]`).dispatchEvent('click');
+      assert.equal(await page.locator('#selection h2').innerText(),title);
     }
     // Illinois: every rotor program, including both members of Joint Base Jefferson.
     for(const [county,base] of [["17001", "ae-il-5"], ["17081", "ae-il-11"], ["17137", "ae-il-27"], ["17049", "ae-il-28"], ["17199", "ae-il-35"], ["17005", "ae-il-137"], ["17165", "ae-il-138"], ["17109", "ae-il-144"], ["17029", "ae-il-145"], ["17159", "ae-il-150"], ["17119", "ae-il-156"], ["17081", "ae-il-172"]]){

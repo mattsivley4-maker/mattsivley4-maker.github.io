@@ -1,0 +1,533 @@
+{
+  "checked": "2026-12-05",
+  "state": "MO",
+  "mappedSites": 11,
+  "operators": {
+    "airevac": 11
+  },
+  "bases": [
+    {
+      "id": "ae-mo-1",
+      "name": "Air Evac Lifeteam 1 - West Plains, MO",
+      "mode": "Rotor-wing",
+      "lat": 36.7231484,
+      "lng": -91.8808659,
+      "locationNote": "Approximate publicly mapped pad center beside the Air Medical Drive flight facility, cross-checked against imagery. The displaced operator directory point is not used. Nearby membership and administrative offices are not additional aircraft bases. Not a surveyed aircraft position.",
+      "sources": [
+        {
+          "url": "https://www.lifeteam.net/Locations/Air-Evac-Lifeteam-1-%E2%80%93-West-Plains,-MO",
+          "purpose": "Public operator identifies the numbered base; location qualifications are described separately."
+        },
+        {
+          "url": "https://npiregistry.cms.hhs.gov/provider-view/1689658932",
+          "purpose": "Public facility registration, not proof of real-time aircraft availability."
+        },
+        {
+          "url": "https://info.proservice.com/hubfs/AirMed/AMCN%20Base%20List%2009.21.2026%20-%20AMCN.pdf",
+          "purpose": "Public September 2026 inventory corroborates this Missouri rotor program."
+        },
+        {
+          "url": "https://www.airmedcarenetwork.com/service-area",
+          "purpose": "Public network address cross-check."
+        },
+        {
+          "url": "https://www.openstreetmap.org/way/533187921",
+          "purpose": "Public mapped pad geometry cross-checked against imagery; approximate."
+        },
+        {
+          "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=-91.883872627665%2C36.720469461739%2C-91.877872627665%2C36.725269461739&bboxSR=4326&imageSR=4326&size=1000%2C800&format=jpg&f=image",
+          "purpose": "Inspected georeferenced public imagery; approximate pad or facility reference, not surveyed."
+        },
+        {
+          "url": "https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer/findAddressCandidates?SingleLine=1802+Air+Medical+Drive%2C+West+Plains%2C+MO&outFields=Match_addr%2CAddr_type&f=json&maxLocations=1",
+          "purpose": "Public address cross-check, not automatically used as aircraft coordinates."
+        }
+      ]
+    },
+    {
+      "id": "ae-mo-3",
+      "name": "Air Evac Lifeteam 3 - Sikeston, MO",
+      "mode": "Rotor-wing",
+      "lat": 36.942158,
+      "lng": -89.53531,
+      "locationNote": "Approximate visible helipad center at the Highway H facility, cross-checked against the published address and imagery. The road-address geocoder point is not used as the launch point. Not a surveyed aircraft position.",
+      "sources": [
+        {
+          "url": "https://www.lifeteam.net/Locations/Air-Evac-Lifeteam-3-%E2%80%93-Sikeston,-MO",
+          "purpose": "Public operator identifies the numbered base; location qualifications are described separately."
+        },
+        {
+          "url": "https://npiregistry.cms.hhs.gov/provider-view/1477536647",
+          "purpose": "Public facility registration, not proof of real-time aircraft availability."
+        },
+        {
+          "url": "https://info.proservice.com/hubfs/AirMed/AMCN%20Base%20List%2009.21.2026%20-%20AMCN.pdf",
+          "purpose": "Public September 2026 inventory corroborates this Missouri rotor program."
+        },
+        {
+          "url": "https://www.airmedcarenetwork.com/service-area",
+          "purpose": "Public network address cross-check."
+        },
+        {
+          "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=-89.536825%2C36.941216000000004%2C-89.53382500000001%2C36.943616&bboxSR=4326&imageSR=4326&size=1000%2C800&format=jpg&f=image",
+          "purpose": "Inspected georeferenced public imagery; approximate pad or facility reference, not surveyed."
+        },
+        {
+          "url": "https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer/findAddressCandidates?SingleLine=1829+State+Highway+H%2C+Sikeston%2C+MO&outFields=Match_addr%2CAddr_type&f=json&maxLocations=1",
+          "purpose": "Public address cross-check, not automatically used as aircraft coordinates."
+        }
+      ]
+    },
+    {
+      "id": "ae-mo-8",
+      "name": "Air Evac Lifeteam 8 - Farmington, MO",
+      "mode": "Rotor-wing",
+      "lat": 37.7172849,
+      "lng": -90.4118398,
+      "locationNote": "Approximate publicly mapped pad center beside the US Highway 67 facility, cross-checked against imagery. The directory point farther west is not used. Not a surveyed aircraft position.",
+      "sources": [
+        {
+          "url": "https://www.lifeteam.net/Locations/Air-Evac-Lifeteam-8-%E2%80%93-Farmington,-MO",
+          "purpose": "Public operator identifies the numbered base; location qualifications are described separately."
+        },
+        {
+          "url": "https://npiregistry.cms.hhs.gov/provider-view/1841273596",
+          "purpose": "Public facility registration, not proof of real-time aircraft availability."
+        },
+        {
+          "url": "https://info.proservice.com/hubfs/AirMed/AMCN%20Base%20List%2009.21.2026%20-%20AMCN.pdf",
+          "purpose": "Public September 2026 inventory corroborates this Missouri rotor program."
+        },
+        {
+          "url": "https://www.airmedcarenetwork.com/service-area",
+          "purpose": "Public network address cross-check."
+        },
+        {
+          "url": "https://www.openstreetmap.org/way/799266074",
+          "purpose": "Public mapped pad geometry cross-checked against imagery; approximate."
+        },
+        {
+          "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=-90.414703703185%2C37.715048993454%2C-90.408703703185%2C37.719848993454&bboxSR=4326&imageSR=4326&size=1000%2C800&format=jpg&f=image",
+          "purpose": "Inspected georeferenced public imagery; approximate pad or facility reference, not surveyed."
+        },
+        {
+          "url": "https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer/findAddressCandidates?SingleLine=2002+S+US+Highway+67%2C+Farmington%2C+MO&outFields=Match_addr%2CAddr_type&f=json&maxLocations=1",
+          "purpose": "Public address cross-check, not automatically used as aircraft coordinates."
+        }
+      ]
+    },
+    {
+      "id": "ae-mo-18",
+      "name": "Air Evac Lifeteam 18 - Salem, MO",
+      "mode": "Rotor-wing",
+      "lat": 37.6187214,
+      "lng": -91.6084972,
+      "locationNote": "Approximate publicly mapped and visible pad at the Highway 32 facility identified by the public AMCN locator. Other public records retain Highway 72 or describe the hospital campus; that location discrepancy remains unresolved. This is a qualified facility reference, not confirmation of every flight staging location. Not a surveyed aircraft position.",
+      "sources": [
+        {
+          "url": "https://www.lifeteam.net/Locations/Air-Evac-Lifeteam-18-%E2%80%93-Salem,-MO",
+          "purpose": "Public operator identifies the numbered base; location qualifications are described separately."
+        },
+        {
+          "url": "https://npiregistry.cms.hhs.gov/provider-view/1831172642",
+          "purpose": "Public facility registration, not proof of real-time aircraft availability."
+        },
+        {
+          "url": "https://info.proservice.com/hubfs/AirMed/AMCN%20Base%20List%2009.21.2026%20-%20AMCN.pdf",
+          "purpose": "Public September 2026 inventory corroborates this Missouri rotor program."
+        },
+        {
+          "url": "https://www.airmedcarenetwork.com/service-area",
+          "purpose": "Public network address cross-check."
+        },
+        {
+          "url": "https://www.openstreetmap.org/way/630681311",
+          "purpose": "Public mapped pad geometry cross-checked against imagery; approximate."
+        },
+        {
+          "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=-91.611494218257%2C37.616354514316%2C-91.605494218257%2C37.621154514316004&bboxSR=4326&imageSR=4326&size=1000%2C800&format=jpg&f=image",
+          "purpose": "Inspected georeferenced public imagery; approximate pad or facility reference, not surveyed."
+        },
+        {
+          "url": "https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer/findAddressCandidates?SingleLine=4326+W+Highway+32%2C+Salem%2C+MO&outFields=Match_addr%2CAddr_type&f=json&maxLocations=1",
+          "purpose": "Public address cross-check, not automatically used as aircraft coordinates."
+        },
+        {
+          "url": "https://www.smdh.net/getpage.php?name=Air_Evac&sub=services",
+          "purpose": "Hospital describes a campus base, conflicting with the current network Highway 32 address; discrepancy is disclosed."
+        }
+      ]
+    },
+    {
+      "id": "ae-mo-24",
+      "name": "Air Evac Lifeteam 24 - Poplar Bluff, MO",
+      "mode": "Rotor-wing",
+      "lat": 36.7877468,
+      "lng": -90.4460288,
+      "locationNote": "Approximate publicly mapped Air Evac 24 pad beside the Oak Grove Road base facility, cross-checked against imagery. This is separate from the nearby hospital receiving pad. Displaced directory coordinates are not used. Not a surveyed aircraft position.",
+      "sources": [
+        {
+          "url": "https://www.lifeteam.net/Locations/Air-Evac-Lifeteam-24-%E2%80%93-Poplar-Bluff,-MO",
+          "purpose": "Public operator identifies the numbered base; location qualifications are described separately."
+        },
+        {
+          "url": "https://npiregistry.cms.hhs.gov/provider-view/1073596888",
+          "purpose": "Public facility registration, not proof of real-time aircraft availability."
+        },
+        {
+          "url": "https://info.proservice.com/hubfs/AirMed/AMCN%20Base%20List%2009.21.2026%20-%20AMCN.pdf",
+          "purpose": "Public September 2026 inventory corroborates this Missouri rotor program."
+        },
+        {
+          "url": "https://www.airmedcarenetwork.com/service-area",
+          "purpose": "Public network address cross-check."
+        },
+        {
+          "url": "https://www.openstreetmap.org/node/12998487289",
+          "purpose": "Public mapped pad geometry cross-checked against imagery; approximate."
+        },
+        {
+          "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=-90.450442912402%2C36.786374239561%2C-90.444442912402%2C36.791174239561&bboxSR=4326&imageSR=4326&size=1000%2C800&format=jpg&f=image",
+          "purpose": "Inspected georeferenced public imagery; approximate pad or facility reference, not surveyed."
+        },
+        {
+          "url": "https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer/findAddressCandidates?SingleLine=3202+Oak+Grove+Road%2C+Poplar+Bluff%2C+MO&outFields=Match_addr%2CAddr_type&f=json&maxLocations=1",
+          "purpose": "Public address cross-check, not automatically used as aircraft coordinates."
+        }
+      ]
+    },
+    {
+      "id": "ae-mo-38",
+      "name": "MU 4 / Air Evac 38 - Kirksville, MO",
+      "mode": "Rotor-wing",
+      "lat": 40.2122193,
+      "lng": -92.5885844,
+      "locationNote": "Approximate publicly mapped pad center beside the West Potter Avenue facility, cross-checked against imagery. MU Health identifies this as MU 4, operated by Air Evac. Not a surveyed aircraft position.",
+      "sources": [
+        {
+          "url": "https://www.lifeteam.net/Locations/Air-Evac-Lifeteam-38-MU-4-%E2%80%93-Kirksville,-MO",
+          "purpose": "Public operator identifies the numbered base; location qualifications are described separately."
+        },
+        {
+          "url": "https://npiregistry.cms.hhs.gov/provider-view/1326021148",
+          "purpose": "Public facility registration, not proof of real-time aircraft availability."
+        },
+        {
+          "url": "https://info.proservice.com/hubfs/AirMed/AMCN%20Base%20List%2009.21.2026%20-%20AMCN.pdf",
+          "purpose": "Public September 2026 inventory corroborates this Missouri rotor program."
+        },
+        {
+          "url": "https://www.airmedcarenetwork.com/service-area",
+          "purpose": "Public network address cross-check."
+        },
+        {
+          "url": "https://www.openstreetmap.org/way/1208176739",
+          "purpose": "Public mapped pad geometry cross-checked against imagery; approximate."
+        },
+        {
+          "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=-92.591221269002%2C40.20973069568%2C-92.585221269002%2C40.214530695680004&bboxSR=4326&imageSR=4326&size=1000%2C800&format=jpg&f=image",
+          "purpose": "Inspected georeferenced public imagery; approximate pad or facility reference, not surveyed."
+        },
+        {
+          "url": "https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer/findAddressCandidates?SingleLine=508+W+Potter+Avenue%2C+Kirksville%2C+MO&outFields=Match_addr%2CAddr_type&f=json&maxLocations=1",
+          "purpose": "Public address cross-check, not automatically used as aircraft coordinates."
+        },
+        {
+          "url": "https://www.muhealth.org/conditions-treatments/emergency/helicopter-service/about",
+          "purpose": "Hospital confirms four current home bases and Air Evac as certificate holder for all four since 2024."
+        }
+      ]
+    },
+    {
+      "id": "ae-mo-60",
+      "name": "MU 3 / Air Evac 60 - Sedalia, MO",
+      "mode": "Rotor-wing",
+      "lat": 38.72712,
+      "lng": -93.22845,
+      "locationNote": "Approximate community-mapped Air Evac 60 / MU 3 pad center, independently checked against a visible helicopter and pad north of the street-address geocoder point. MU Health confirms the Sedalia home base. The industrial-building address geocode is not used. Not a surveyed aircraft position.",
+      "sources": [
+        {
+          "url": "https://www.lifeteam.net/Locations/Air-Evac-Lifeteam-60-MU-3-%E2%80%93-Sedalia,-MO",
+          "purpose": "Public operator identifies the numbered base; location qualifications are described separately."
+        },
+        {
+          "url": "https://npiregistry.cms.hhs.gov/provider-view/1124006564",
+          "purpose": "Public facility registration, not proof of real-time aircraft availability."
+        },
+        {
+          "url": "https://info.proservice.com/hubfs/AirMed/AMCN%20Base%20List%2009.21.2026%20-%20AMCN.pdf",
+          "purpose": "Public September 2026 inventory corroborates this Missouri rotor program."
+        },
+        {
+          "url": "https://www.airmedcarenetwork.com/service-area",
+          "purpose": "Public network address cross-check."
+        },
+        {
+          "url": "https://ourairports.com/airports/US-4915/",
+          "purpose": "Community-mapped Air Evac 60 / MU 3 heliport coordinate independently agrees with visible pad and helicopter; not survey-grade."
+        },
+        {
+          "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=-93.23044999999999%2C38.725519999999996%2C-93.22645%2C38.72872&bboxSR=4326&imageSR=4326&size=1000%2C800&format=jpg&f=image",
+          "purpose": "Inspected georeferenced public imagery; approximate pad or facility reference, not surveyed."
+        },
+        {
+          "url": "https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer/findAddressCandidates?SingleLine=1515+N+Ohio%2C+Sedalia%2C+MO&outFields=Match_addr%2CAddr_type&f=json&maxLocations=1",
+          "purpose": "Public address cross-check, not automatically used as aircraft coordinates."
+        },
+        {
+          "url": "https://www.muhealth.org/conditions-treatments/emergency/helicopter-service/about",
+          "purpose": "Hospital confirms four current home bases and Air Evac as certificate holder for all four since 2024."
+        }
+      ]
+    },
+    {
+      "id": "ae-mo-80",
+      "name": "Air Evac Lifeteam 80 - Perryville, MO",
+      "mode": "Rotor-wing",
+      "lat": 37.785676,
+      "lng": -89.852922,
+      "locationNote": "Approximate visible helipad center beside the Highway 51 base facility, cross-checked against the public address and imagery. The displaced directory coordinate is not used. Not a surveyed aircraft position.",
+      "sources": [
+        {
+          "url": "https://www.lifeteam.net/Locations/Air-Evac-Lifeteam-80-%E2%80%93-Perryville,-MO",
+          "purpose": "Public operator identifies the numbered base; location qualifications are described separately."
+        },
+        {
+          "url": "https://npiregistry.cms.hhs.gov/provider-view/1013171115",
+          "purpose": "Public facility registration, not proof of real-time aircraft availability."
+        },
+        {
+          "url": "https://info.proservice.com/hubfs/AirMed/AMCN%20Base%20List%2009.21.2026%20-%20AMCN.pdf",
+          "purpose": "Public September 2026 inventory corroborates this Missouri rotor program."
+        },
+        {
+          "url": "https://www.airmedcarenetwork.com/service-area",
+          "purpose": "Public network address cross-check."
+        },
+        {
+          "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=-89.85436999999999%2C37.78424%2C-89.85037%2C37.787440000000004&bboxSR=4326&imageSR=4326&size=1000%2C800&format=jpg&f=image",
+          "purpose": "Inspected georeferenced public imagery; approximate pad or facility reference, not surveyed."
+        },
+        {
+          "url": "https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer/findAddressCandidates?SingleLine=4801+N+Highway+51%2C+Perryville%2C+MO&outFields=Match_addr%2CAddr_type&f=json&maxLocations=1",
+          "purpose": "Public address cross-check, not automatically used as aircraft coordinates."
+        }
+      ]
+    },
+    {
+      "id": "ae-mo-119",
+      "name": "MU 1 / Air Evac 119 - Moberly, MO",
+      "mode": "Rotor-wing",
+      "lat": 39.4470943,
+      "lng": -92.4131884,
+      "locationNote": "Approximate publicly mapped pad center at the Highway 24 facility, cross-checked against imagery. MU Health identifies this as MU 1, relocated from Columbia to Moberly; the former Columbia site is not duplicated. Not a surveyed aircraft position.",
+      "sources": [
+        {
+          "url": "https://www.lifeteam.net/Locations/Air-Evac-Lifeteam-119-MU-1-%E2%80%93-Moberly-,-MO",
+          "purpose": "Public operator identifies the numbered base; location qualifications are described separately."
+        },
+        {
+          "url": "https://npiregistry.cms.hhs.gov/provider-view/1134545858",
+          "purpose": "Public facility registration, not proof of real-time aircraft availability."
+        },
+        {
+          "url": "https://info.proservice.com/hubfs/AirMed/AMCN%20Base%20List%2009.21.2026%20-%20AMCN.pdf",
+          "purpose": "Public September 2026 inventory corroborates this Missouri rotor program."
+        },
+        {
+          "url": "https://www.airmedcarenetwork.com/service-area",
+          "purpose": "Public network address cross-check."
+        },
+        {
+          "url": "https://www.openstreetmap.org/way/1574803333",
+          "purpose": "Public mapped pad geometry cross-checked against imagery; approximate."
+        },
+        {
+          "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=-92.417757486378%2C39.444990993832995%2C-92.411757486378%2C39.449790993833&bboxSR=4326&imageSR=4326&size=1000%2C800&format=jpg&f=image",
+          "purpose": "Inspected georeferenced public imagery; approximate pad or facility reference, not surveyed."
+        },
+        {
+          "url": "https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer/findAddressCandidates?SingleLine=1374+East+Hwy+24%2C+Moberly%2C+MO&outFields=Match_addr%2CAddr_type&f=json&maxLocations=1",
+          "purpose": "Public address cross-check, not automatically used as aircraft coordinates."
+        },
+        {
+          "url": "https://www.muhealth.org/conditions-treatments/emergency/helicopter-service/about",
+          "purpose": "Hospital confirms four current home bases and Air Evac as certificate holder for all four since 2024."
+        }
+      ]
+    },
+    {
+      "id": "ae-mo-146",
+      "name": "Air Evac Lifeteam 146 - Louisiana, MO",
+      "mode": "Rotor-wing",
+      "lat": 39.4148806,
+      "lng": -91.0986167,
+      "locationNote": "FAA estimated 35MU helipad coordinate, cross-checked against the visible pad beside the published Highway UU base facility. Road and building-center geocodes are not used. Not a surveyed aircraft position.",
+      "sources": [
+        {
+          "url": "https://www.lifeteam.net/Locations/Air-Evac-Lifeteam-146-%E2%80%93-Pike-Co-,-MO",
+          "purpose": "Public operator identifies the numbered base; location qualifications are described separately."
+        },
+        {
+          "url": "https://npiregistry.cms.hhs.gov/provider-view/1558883975",
+          "purpose": "Public facility registration, not proof of real-time aircraft availability."
+        },
+        {
+          "url": "https://info.proservice.com/hubfs/AirMed/AMCN%20Base%20List%2009.21.2026%20-%20AMCN.pdf",
+          "purpose": "Public September 2026 inventory corroborates this Missouri rotor program."
+        },
+        {
+          "url": "https://www.airmedcarenetwork.com/service-area",
+          "purpose": "Public network address cross-check."
+        },
+        {
+          "url": "https://www.airnav.com/airport/35MU",
+          "purpose": "FAA estimated heliport/pad coordinate; checked against imagery."
+        },
+        {
+          "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=-91.101753889603%2C39.412711951258%2C-91.095753889603%2C39.417511951258&bboxSR=4326&imageSR=4326&size=1000%2C800&format=jpg&f=image",
+          "purpose": "Inspected georeferenced public imagery; approximate pad or facility reference, not surveyed."
+        },
+        {
+          "url": "https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer/findAddressCandidates?SingleLine=20069+State+Highway+UU%2C+Louisiana%2C+MO&outFields=Match_addr%2CAddr_type&f=json&maxLocations=1",
+          "purpose": "Public address cross-check, not automatically used as aircraft coordinates."
+        }
+      ]
+    },
+    {
+      "id": "ae-mo-170",
+      "name": "MU 2 / Air Evac 170 - Osage Beach, MO",
+      "mode": "Rotor-wing",
+      "lat": 38.1205667,
+      "lng": -92.6816806,
+      "locationNote": "FAA estimated MU91 heliport facility reference between two adjacent hospital pads, cross-checked against mapped geometry and imagery. MU Health identifies MU 2 as Air Evac-operated; legacy Med-Trans listings are not additional bases. Exact routine choice of pad remains unresolved. Not a surveyed aircraft position.",
+      "sources": [
+        {
+          "url": "https://www.lifeteam.net/locations/mu-2-air-evac-lifeteam-170-osage-beach,-mo",
+          "purpose": "Public operator identifies the numbered base; location qualifications are described separately."
+        },
+        {
+          "url": "https://npiregistry.cms.hhs.gov/provider-view/1073187282",
+          "purpose": "Public facility registration, not proof of real-time aircraft availability."
+        },
+        {
+          "url": "https://info.proservice.com/hubfs/AirMed/AMCN%20Base%20List%2009.21.2026%20-%20AMCN.pdf",
+          "purpose": "Public September 2026 inventory corroborates this Missouri rotor program."
+        },
+        {
+          "url": "https://www.airmedcarenetwork.com/service-area",
+          "purpose": "Public network address cross-check."
+        },
+        {
+          "url": "https://www.airnav.com/airport/MU91",
+          "purpose": "FAA estimated heliport/pad coordinate; checked against imagery."
+        },
+        {
+          "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=-92.6856567355%2C38.117784185971%2C-92.6796567355%2C38.122584185971&bboxSR=4326&imageSR=4326&size=1000%2C800&format=jpg&f=image",
+          "purpose": "Inspected georeferenced public imagery; approximate pad or facility reference, not surveyed."
+        },
+        {
+          "url": "https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer/findAddressCandidates?SingleLine=54+Hospital+Drive%2C+Osage+Beach%2C+MO&outFields=Match_addr%2CAddr_type&f=json&maxLocations=1",
+          "purpose": "Public address cross-check, not automatically used as aircraft coordinates."
+        },
+        {
+          "url": "https://www.muhealth.org/conditions-treatments/emergency/helicopter-service/about",
+          "purpose": "Hospital confirms four current home bases and Air Evac as certificate holder for all four since 2024."
+        }
+      ]
+    }
+  ],
+  "finding": "Eleven publicly corroborated Air Evac rotor bases, including four MU Health programs. Legacy operator names and relocated listings are not additional sites.",
+  "inventoryChecks": [
+    {
+      "url": "https://www.lifeteam.net/services/service-area",
+      "purpose": "Directory entries reviewed; Osage Beach 170 also checked on its individual operator page."
+    },
+    {
+      "url": "https://www.med-trans.net/services/service-area",
+      "purpose": "Three Missouri entries reconciled: former Columbia MU 1, legacy MU 2 operator, and Life Star III former Missouri location."
+    },
+    {
+      "url": "https://www.guardianflight.com/services/service-area",
+      "purpose": "No Missouri flight base in current directory."
+    },
+    {
+      "url": "https://www.reachair.com/services/service-area",
+      "purpose": "No Missouri flight base in current directory."
+    },
+    {
+      "url": "https://airmed.com/about-us/our-bases",
+      "purpose": "No permanent Missouri AirMed International flight base identified."
+    },
+    {
+      "url": "https://info.proservice.com/hubfs/AirMed/AMCN%20Base%20List%2009.21.2026%20-%20AMCN.pdf",
+      "purpose": "Eleven Missouri program entries."
+    },
+    {
+      "url": "https://www.muhealth.org/conditions-treatments/emergency/helicopter-service/about",
+      "purpose": "Four MU programs now operated by Air Evac; Columbia moved to Moberly in 2020."
+    }
+  ],
+  "unplottedUnresolved": [
+    {
+      "program": "Air Evac 13 - Sullivan",
+      "reason": "Operator and old CMS listings remain, but the current public AMCN locator and September 2026 inventory omit Sullivan. Current operations could not be independently corroborated; kept unplotted rather than asserting it active.",
+      "sources": [
+        "https://www.lifeteam.net/services/service-area",
+        "https://www.airmedcarenetwork.com/service-area",
+        "https://info.proservice.com/hubfs/AirMed/AMCN%20Base%20List%2009.21.2026%20-%20AMCN.pdf"
+      ]
+    }
+  ],
+  "exclusions": [
+    {
+      "program": "Former Columbia MU 1 / legacy Med-Trans Osage Beach MU 2",
+      "reason": "Hospital confirms relocation of MU 1 to Moberly and Air Evac operation of all four programs. These are not extra bases.",
+      "sources": [
+        "https://www.muhealth.org/conditions-treatments/emergency/helicopter-service/about"
+      ]
+    },
+    {
+      "program": "Life Star III - former Lee\u2019s Summit entry",
+      "reason": "Current network and CMS identify Overland Park, Kansas, already mapped as HealthStar ONE / Life Star III.",
+      "sources": [
+        "https://www.airmedcarenetwork.com/service-area",
+        "https://npiregistry.cms.hhs.gov/provider-view/1023657038",
+        "https://lawrencebusinessmagazine.com/2023/12/15/math-on-the-fly/"
+      ]
+    },
+    {
+      "program": "West Plains corporate registrations for Guardian, REACH, AirMed and affiliated entities; O\u2019Fallon administration",
+      "reason": "Membership/administrative addresses do not establish separate operational aircraft bases. Air Evac 1 flight pad is mapped separately.",
+      "sources": [
+        "https://www.airmedcarenetwork.com/terms-and-conditions-wy",
+        "https://www.lifeteam.net/contact"
+      ]
+    },
+    {
+      "program": "Legacy Troy, Potosi, Joplin and Poplar Bluff fixed-wing registrations",
+      "reason": "No additional current base corroborated in the reviewed operator and public network inventory. Old registrations alone are not sufficient.",
+      "sources": [
+        "https://www.airmedcarenetwork.com/service-area",
+        "https://info.proservice.com/hubfs/AirMed/AMCN%20Base%20List%2009.21.2026%20-%20AMCN.pdf",
+        "https://www.med-trans.net/services/service-area"
+      ]
+    }
+  ],
+  "geometry": {
+    "sourceUrl": "https://tigerweb.geo.census.gov/arcgis/rest/services/Generalized_ACS2024/State_County/MapServer",
+    "countyCount": 114,
+    "independentCities": 1,
+    "countyEquivalentCount": 115,
+    "source": "US Census Generalized ACS 2024, 500K county geometry",
+    "radiusMeters": 138900,
+    "method": "WGS84 geodesic rings and minimum geodesic distance to county area."
+  },
+  "limitations": [
+    "All positions are approximate, not surveyed aircraft positions.",
+    "Salem public addresses conflict; Highway 32 is supported by the current public network locator and visible mapped pad, while hospital and older operator/CMS records refer to Highway 72.",
+    "Sedalia uses a community-mapped coordinate corroborated by the visible pad and helicopter, not a surveyed location. Osage Beach uses the FAA facility reference between two pads; exact routine pad choice is unresolved.",
+    "Public listings identify facilities, not real-time staffing or availability.",
+    "Generalized county boundaries and approximate pin positions can change borderline overlap results. Adjacent-state inventory remains incomplete. Uniform 75 NM rings do not guarantee range, availability or membership benefits."
+  ]
+}
