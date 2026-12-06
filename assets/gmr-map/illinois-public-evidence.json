@@ -1,0 +1,534 @@
+{
+  "checked": "2026-12-05",
+  "state": "IL",
+  "mappedSites": 12,
+  "physicalLocations": 11,
+  "operators": {
+    "airevac": 12
+  },
+  "bases": [
+    {
+      "id": "ae-il-5",
+      "name": "Air Evac Lifeteam 5 - Quincy, IL",
+      "mode": "Rotor-wing",
+      "lat": 39.9360313,
+      "lng": -91.3986363,
+      "locationNote": "Approximate publicly mapped Blessing Hospital pad center beside the published Broadway facility, cross-checked against aerial imagery. Not a surveyed aircraft position.",
+      "sources": [
+        {
+          "url": "https://www.lifeteam.net/Locations/Air-Evac-Lifeteam-5-%E2%80%93-Quincy,-IL",
+          "purpose": "Public operator base identity; location may be superseded as described in the location note."
+        },
+        {
+          "url": "https://npiregistry.cms.hhs.gov/provider-view/1407839202",
+          "purpose": "Public facility registration, not real-time availability."
+        },
+        {
+          "url": "https://info.proservice.com/hubfs/AirMed/AMCN%20Base%20List%2009.21.2026%20-%20AMCN.pdf",
+          "purpose": "Public September 2026 Illinois program inventory."
+        },
+        {
+          "url": "https://www.airmedcarenetwork.com/service-area",
+          "purpose": "Public network address cross-check; known stale records are not taken as proof of current operation."
+        },
+        {
+          "url": "https://www.openstreetmap.org/way/545856745",
+          "purpose": "Public mapped pad geometry cross-checked against imagery; approximate."
+        },
+        {
+          "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=-91.401984525073%2C39.933657543352%2C-91.395984525073%2C39.938457543352&bboxSR=4326&imageSR=4326&size=1000%2C800&format=jpg&f=image",
+          "purpose": "Inspected georeferenced public imagery; estimated pad or facility reference, not a surveyed aircraft position."
+        },
+        {
+          "url": "https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer/findAddressCandidates?SingleLine=1015+Broadway+Street%2C+Quincy%2C+IL&outFields=Match_addr%2CAddr_type&f=json&maxLocations=1",
+          "purpose": "Address cross-check only; unsuitable city, road and hospital geocoder points are rejected as described."
+        }
+      ]
+    },
+    {
+      "id": "ae-il-11",
+      "name": "Air Evac Lifeteam 11 - Joint Base Jefferson, Mount Vernon, IL",
+      "mode": "Rotor-wing",
+      "lat": 38.3189625,
+      "lng": -88.86152,
+      "locationNote": "Approximate Innovation Park reference in the southwest portion of Mount Vernon Outland Airport for Joint Base Jefferson. Airport records confirm operation and CMS identifies both programs at the same facility. Exact new hangar and routine staging coordinates remain unresolved; the older Aviation Drive site and city-center geocoder result are not used. Not a surveyed aircraft position.",
+      "sources": [
+        {
+          "url": "https://www.lifeteam.net/Locations/Air-Evac-Lifeteam-11-%E2%80%93-Mount-Vernon,-IL",
+          "purpose": "Public operator base identity; location may be superseded as described in the location note."
+        },
+        {
+          "url": "https://npiregistry.cms.hhs.gov/provider-view/1790768505",
+          "purpose": "Public facility registration, not real-time availability."
+        },
+        {
+          "url": "https://info.proservice.com/hubfs/AirMed/AMCN%20Base%20List%2009.21.2026%20-%20AMCN.pdf",
+          "purpose": "Public September 2026 Illinois program inventory."
+        },
+        {
+          "url": "https://www.airmedcarenetwork.com/service-area",
+          "purpose": "Public network address cross-check; known stale records are not taken as proof of current operation."
+        },
+        {
+          "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=-88.868%2C38.313%2C-88.844%2C38.331&bboxSR=4326&imageSR=4326&size=1000%2C800&format=jpg&f=image",
+          "purpose": "Inspected georeferenced public imagery; estimated pad or facility reference, not a surveyed aircraft position."
+        },
+        {
+          "url": "https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer/findAddressCandidates?SingleLine=500+Firebaugh+Drive%2C+Mount+Vernon%2C+IL&outFields=Match_addr%2CAddr_type&f=json&maxLocations=1",
+          "purpose": "Address cross-check only; unsuitable city, road and hospital geocoder points are rejected as described."
+        },
+        {
+          "url": "https://www.mtvernonairport.com/wp-content/uploads/2025/05/Meeting-Minutes-February-2025.pdf",
+          "purpose": "Airport authority confirms Joint Base Jefferson operational in early 2025."
+        },
+        {
+          "url": "https://aviationviewmagazine.com/digital-magazines/sept-2024/87/",
+          "purpose": "Airport director identifies both numbered programs in Innovation Park, the southwest airport development."
+        },
+        {
+          "url": "https://www.airnav.com/airport/MVN",
+          "purpose": "Airport identity and setting."
+        }
+      ]
+    },
+    {
+      "id": "ae-il-27",
+      "name": "Air Evac Lifeteam 27 - Jacksonville, IL",
+      "mode": "Rotor-wing",
+      "lat": 39.7477315,
+      "lng": -90.2603943,
+      "locationNote": "Approximate publicly mapped hospital pad beside the North Westgate facility, cross-checked against imagery. The operator directory point in central Jacksonville is not used. Not a surveyed aircraft position.",
+      "sources": [
+        {
+          "url": "https://www.lifeteam.net/Locations/Air-Evac-Lifeteam-27-%E2%80%93-Jacksonville,-IL",
+          "purpose": "Public operator base identity; location may be superseded as described in the location note."
+        },
+        {
+          "url": "https://npiregistry.cms.hhs.gov/provider-view/1730162736",
+          "purpose": "Public facility registration, not real-time availability."
+        },
+        {
+          "url": "https://info.proservice.com/hubfs/AirMed/AMCN%20Base%20List%2009.21.2026%20-%20AMCN.pdf",
+          "purpose": "Public September 2026 Illinois program inventory."
+        },
+        {
+          "url": "https://www.airmedcarenetwork.com/service-area",
+          "purpose": "Public network address cross-check; known stale records are not taken as proof of current operation."
+        },
+        {
+          "url": "https://www.openstreetmap.org/way/548646014",
+          "purpose": "Public mapped pad geometry cross-checked against imagery; approximate."
+        },
+        {
+          "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=-90.263863979469%2C39.745795120947996%2C-90.257863979469%2C39.750595120948&bboxSR=4326&imageSR=4326&size=1000%2C800&format=jpg&f=image",
+          "purpose": "Inspected georeferenced public imagery; estimated pad or facility reference, not a surveyed aircraft position."
+        },
+        {
+          "url": "https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer/findAddressCandidates?SingleLine=630+North+Westgate%2C+Jacksonville%2C+IL&outFields=Match_addr%2CAddr_type&f=json&maxLocations=1",
+          "purpose": "Address cross-check only; unsuitable city, road and hospital geocoder points are rejected as described."
+        }
+      ]
+    },
+    {
+      "id": "ae-il-28",
+      "name": "Air Evac Lifeteam 28 - Watson, IL",
+      "mode": "Rotor-wing",
+      "lat": 39.0170894,
+      "lng": -88.5425344,
+      "locationNote": "Approximate public address reference at the US Highway 45 facility in Watson. Exact routine aircraft staging and assigned pad remain unresolved; the road-centered directory point is not used. Not a surveyed aircraft position.",
+      "sources": [
+        {
+          "url": "https://www.lifeteam.net/Locations/Air-Evac-Lifeteam-28-%E2%80%93-Effingham,-IL",
+          "purpose": "Public operator base identity; location may be superseded as described in the location note."
+        },
+        {
+          "url": "https://npiregistry.cms.hhs.gov/provider-view/1467435461",
+          "purpose": "Public facility registration, not real-time availability."
+        },
+        {
+          "url": "https://info.proservice.com/hubfs/AirMed/AMCN%20Base%20List%2009.21.2026%20-%20AMCN.pdf",
+          "purpose": "Public September 2026 Illinois program inventory."
+        },
+        {
+          "url": "https://www.airmedcarenetwork.com/service-area",
+          "purpose": "Public network address cross-check; known stale records are not taken as proof of current operation."
+        },
+        {
+          "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=-88.545534433558%2C39.014689399983%2C-88.539534433558%2C39.019489399983&bboxSR=4326&imageSR=4326&size=1000%2C800&format=jpg&f=image",
+          "purpose": "Inspected georeferenced public imagery; estimated pad or facility reference, not a surveyed aircraft position."
+        },
+        {
+          "url": "https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer/findAddressCandidates?SingleLine=6945+N+US+Highway+45%2C+Watson%2C+IL&outFields=Match_addr%2CAddr_type&f=json&maxLocations=1",
+          "purpose": "Address cross-check only; unsuitable city, road and hospital geocoder points are rejected as described."
+        }
+      ]
+    },
+    {
+      "id": "ae-il-35",
+      "name": "Air Evac Lifeteam 35 - Marion, IL",
+      "mode": "Rotor-wing",
+      "lat": 37.7383374,
+      "lng": -88.9924422,
+      "locationNote": "Approximate publicly mapped pad beside the Old Bainbridge Trail facility, cross-checked against imagery. The directory point farther north is not used. Not a surveyed aircraft position.",
+      "sources": [
+        {
+          "url": "https://www.lifeteam.net/Locations/Air-Evac-Lifeteam-35-%E2%80%93-Marion,-IL",
+          "purpose": "Public operator base identity; location may be superseded as described in the location note."
+        },
+        {
+          "url": "https://npiregistry.cms.hhs.gov/provider-view/1215910278",
+          "purpose": "Public facility registration, not real-time availability."
+        },
+        {
+          "url": "https://info.proservice.com/hubfs/AirMed/AMCN%20Base%20List%2009.21.2026%20-%20AMCN.pdf",
+          "purpose": "Public September 2026 Illinois program inventory."
+        },
+        {
+          "url": "https://www.airmedcarenetwork.com/service-area",
+          "purpose": "Public network address cross-check; known stale records are not taken as proof of current operation."
+        },
+        {
+          "url": "https://www.openstreetmap.org/way/1157068912",
+          "purpose": "Public mapped pad geometry cross-checked against imagery; approximate."
+        },
+        {
+          "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=-88.995088338822%2C37.735665373962%2C-88.989088338822%2C37.740465373962&bboxSR=4326&imageSR=4326&size=1000%2C800&format=jpg&f=image",
+          "purpose": "Inspected georeferenced public imagery; estimated pad or facility reference, not a surveyed aircraft position."
+        },
+        {
+          "url": "https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer/findAddressCandidates?SingleLine=9842+Old+Bainbridge+Trail%2C+Marion%2C+IL&outFields=Match_addr%2CAddr_type&f=json&maxLocations=1",
+          "purpose": "Address cross-check only; unsuitable city, road and hospital geocoder points are rejected as described."
+        }
+      ]
+    },
+    {
+      "id": "ae-il-137",
+      "name": "Air Evac Lifeteam 137 - Greenville, IL",
+      "mode": "Rotor-wing",
+      "lat": 38.8328527,
+      "lng": -89.3719447,
+      "locationNote": "Approximate publicly mapped pad beside the Route 127 facility at Greenville Airport, cross-checked against imagery. The directory point near central Greenville is not used. Not a surveyed aircraft position.",
+      "sources": [
+        {
+          "url": "https://www.lifeteam.net/Locations/Air-Evac-Lifeteam-137-%E2%80%93-Greenville,-IL",
+          "purpose": "Public operator base identity; location may be superseded as described in the location note."
+        },
+        {
+          "url": "https://npiregistry.cms.hhs.gov/provider-view/1225585904",
+          "purpose": "Public facility registration, not real-time availability."
+        },
+        {
+          "url": "https://info.proservice.com/hubfs/AirMed/AMCN%20Base%20List%2009.21.2026%20-%20AMCN.pdf",
+          "purpose": "Public September 2026 Illinois program inventory."
+        },
+        {
+          "url": "https://www.airmedcarenetwork.com/service-area",
+          "purpose": "Public network address cross-check; known stale records are not taken as proof of current operation."
+        },
+        {
+          "url": "https://www.openstreetmap.org/way/1032412005",
+          "purpose": "Public mapped pad geometry cross-checked against imagery; approximate."
+        },
+        {
+          "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=-89.374858206285%2C38.830091058313%2C-89.368858206285%2C38.834891058313005&bboxSR=4326&imageSR=4326&size=1000%2C800&format=jpg&f=image",
+          "purpose": "Inspected georeferenced public imagery; estimated pad or facility reference, not a surveyed aircraft position."
+        },
+        {
+          "url": "https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer/findAddressCandidates?SingleLine=635+Illinois+Route+127%2C+Greenville%2C+IL&outFields=Match_addr%2CAddr_type&f=json&maxLocations=1",
+          "purpose": "Address cross-check only; unsuitable city, road and hospital geocoder points are rejected as described."
+        }
+      ]
+    },
+    {
+      "id": "ae-il-138",
+      "name": "Air Evac Lifeteam 138 - Harrisburg / Raleigh, IL",
+      "mode": "Rotor-wing",
+      "lat": 37.8115753,
+      "lng": -88.5473004,
+      "locationNote": "Approximate hangar-apron reference at Harrisburg-Raleigh Airport near the newer Raleigh address identified by the public AMCN locator and inventory. The Air Evac directory and older CMS record retain the former Harrisburg address. Exact assigned hangar and routine staging remain unresolved; airport arrivals alone are not treated as proof of permanent basing. Not a surveyed aircraft position.",
+      "sources": [
+        {
+          "url": "https://www.lifeteam.net/Locations/Air-Evac-Lifeteam-138-%E2%80%93-Harrisburg,-IL",
+          "purpose": "Public operator base identity; location may be superseded as described in the location note."
+        },
+        {
+          "url": "https://npiregistry.cms.hhs.gov/provider-view/1770036436",
+          "purpose": "Public facility registration, not real-time availability."
+        },
+        {
+          "url": "https://info.proservice.com/hubfs/AirMed/AMCN%20Base%20List%2009.21.2026%20-%20AMCN.pdf",
+          "purpose": "Public September 2026 Illinois program inventory."
+        },
+        {
+          "url": "https://www.airmedcarenetwork.com/service-area",
+          "purpose": "Public network address cross-check; known stale records are not taken as proof of current operation."
+        },
+        {
+          "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=-88.550060409816%2C37.809835284509%2C-88.544060409816%2C37.814635284509&bboxSR=4326&imageSR=4326&size=1000%2C800&format=jpg&f=image",
+          "purpose": "Inspected georeferenced public imagery; estimated pad or facility reference, not a surveyed aircraft position."
+        },
+        {
+          "url": "https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer/findAddressCandidates?SingleLine=177+Vince+Ashley+Drive%2C+Harrisburg%2C+IL&outFields=Match_addr%2CAddr_type&f=json&maxLocations=1",
+          "purpose": "Address cross-check only; unsuitable city, road and hospital geocoder points are rejected as described."
+        },
+        {
+          "url": "https://www.airmedcarenetwork.com/Service-Area/harrisburg-rotor-wing-718",
+          "purpose": "Public network identifies the newer Raleigh facility address."
+        }
+      ]
+    },
+    {
+      "id": "ae-il-144",
+      "name": "Air Evac Lifeteam 144 - Macomb, IL",
+      "mode": "Rotor-wing",
+      "lat": 40.4442112,
+      "lng": -90.6638464,
+      "locationNote": "Approximate publicly mapped pad beside the Grant Street facility, cross-checked against imagery. The directory point farther north is not used. Not a surveyed aircraft position.",
+      "sources": [
+        {
+          "url": "https://www.lifeteam.net/Locations/Air-Evac-Lifeteam-144-%E2%80%93-Macomb,-IL",
+          "purpose": "Public operator base identity; location may be superseded as described in the location note."
+        },
+        {
+          "url": "https://npiregistry.cms.hhs.gov/provider-view/1417481912",
+          "purpose": "Public facility registration, not real-time availability."
+        },
+        {
+          "url": "https://info.proservice.com/hubfs/AirMed/AMCN%20Base%20List%2009.21.2026%20-%20AMCN.pdf",
+          "purpose": "Public September 2026 Illinois program inventory."
+        },
+        {
+          "url": "https://www.airmedcarenetwork.com/service-area",
+          "purpose": "Public network address cross-check; known stale records are not taken as proof of current operation."
+        },
+        {
+          "url": "https://www.openstreetmap.org/way/558089883",
+          "purpose": "Public mapped pad geometry cross-checked against imagery; approximate."
+        },
+        {
+          "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=-90.666871500019%2C40.441797808599%2C-90.660871500019%2C40.446597808599&bboxSR=4326&imageSR=4326&size=1000%2C800&format=jpg&f=image",
+          "purpose": "Inspected georeferenced public imagery; estimated pad or facility reference, not a surveyed aircraft position."
+        },
+        {
+          "url": "https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer/findAddressCandidates?SingleLine=529+E.+Grant+Street%2C+Macomb%2C+IL&outFields=Match_addr%2CAddr_type&f=json&maxLocations=1",
+          "purpose": "Address cross-check only; unsuitable city, road and hospital geocoder points are rejected as described."
+        }
+      ]
+    },
+    {
+      "id": "ae-il-145",
+      "name": "Air Evac Lifeteam 145 - Mattoon, IL",
+      "mode": "Rotor-wing",
+      "lat": 39.4834875,
+      "lng": -88.27558,
+      "locationNote": "Approximate northeast airport facility reference at Coles County Memorial Airport. The airport identifies Air Evac 145 as a tenant; public CMS and AMCN address data differ from the operator directory, and the address geocoder points to the hospital north of the airport. Exact assigned hangar and routine staging remain unresolved. Not a surveyed aircraft position.",
+      "sources": [
+        {
+          "url": "https://www.lifeteam.net/Locations/Air-Evac-Lifeteam-145-%E2%80%93-Mattoon,-IL",
+          "purpose": "Public operator base identity; location may be superseded as described in the location note."
+        },
+        {
+          "url": "https://npiregistry.cms.hhs.gov/provider-view/1124555693",
+          "purpose": "Public facility registration, not real-time availability."
+        },
+        {
+          "url": "https://info.proservice.com/hubfs/AirMed/AMCN%20Base%20List%2009.21.2026%20-%20AMCN.pdf",
+          "purpose": "Public September 2026 Illinois program inventory."
+        },
+        {
+          "url": "https://www.airmedcarenetwork.com/service-area",
+          "purpose": "Public network address cross-check; known stale records are not taken as proof of current operation."
+        },
+        {
+          "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=-88.283%2C39.475%2C-88.26899999999999%2C39.489&bboxSR=4326&imageSR=4326&size=1000%2C800&format=jpg&f=image",
+          "purpose": "Inspected georeferenced public imagery; estimated pad or facility reference, not a surveyed aircraft position."
+        },
+        {
+          "url": "https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer/findAddressCandidates?SingleLine=7894+N+County+Road+1050+E%2C+Mattoon%2C+IL&outFields=Match_addr%2CAddr_type&f=json&maxLocations=1",
+          "purpose": "Address cross-check only; unsuitable city, road and hospital geocoder points are rejected as described."
+        },
+        {
+          "url": "https://www.flymto.com/businesses-at-airport",
+          "purpose": "Airport explicitly lists Air Evac Base 145 as a tenant."
+        }
+      ]
+    },
+    {
+      "id": "ae-il-150",
+      "name": "Air Evac Lifeteam 150 - Olney, IL",
+      "mode": "Rotor-wing",
+      "lat": 38.703922,
+      "lng": -88.08383,
+      "locationNote": "Approximate visible pad center east of the hangar at the published Illinois Route 130 facility, cross-checked against the public address and aerial imagery. Not a surveyed aircraft position.",
+      "sources": [
+        {
+          "url": "https://www.lifeteam.net/Locations/Air-Evac-Lifeteam-150-%E2%80%93-Olney,-IL",
+          "purpose": "Public operator base identity; location may be superseded as described in the location note."
+        },
+        {
+          "url": "https://npiregistry.cms.hhs.gov/provider-view/1104338425",
+          "purpose": "Public facility registration, not real-time availability."
+        },
+        {
+          "url": "https://info.proservice.com/hubfs/AirMed/AMCN%20Base%20List%2009.21.2026%20-%20AMCN.pdf",
+          "purpose": "Public September 2026 Illinois program inventory."
+        },
+        {
+          "url": "https://www.airmedcarenetwork.com/service-area",
+          "purpose": "Public network address cross-check; known stale records are not taken as proof of current operation."
+        },
+        {
+          "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=-88.08565%2C38.702189999999995%2C-88.08165000000001%2C38.70539&bboxSR=4326&imageSR=4326&size=1000%2C800&format=jpg&f=image",
+          "purpose": "Inspected georeferenced public imagery; estimated pad or facility reference, not a surveyed aircraft position."
+        },
+        {
+          "url": "https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer/findAddressCandidates?SingleLine=3666+State+IL+130%2C+Olney%2C+IL&outFields=Match_addr%2CAddr_type&f=json&maxLocations=1",
+          "purpose": "Address cross-check only; unsuitable city, road and hospital geocoder points are rejected as described."
+        }
+      ]
+    },
+    {
+      "id": "ae-il-156",
+      "name": "Air Evac Lifeteam 156 - Maryville, IL",
+      "mode": "Rotor-wing",
+      "lat": 38.7357549,
+      "lng": -89.9481925,
+      "locationNote": "Approximate western pad beside the Vadalabene Drive base facility, cross-checked against public mapped geometry and imagery. Anderson Hospital has another pad to the northeast; this is a base reference, not a claim that every flight uses this pad. Not a surveyed aircraft position.",
+      "sources": [
+        {
+          "url": "https://www.lifeteam.net/Locations/Air-Evac-Lifeteam-156-%E2%80%93-Madison-Co-,-IL",
+          "purpose": "Public operator base identity; location may be superseded as described in the location note."
+        },
+        {
+          "url": "https://npiregistry.cms.hhs.gov/provider-view/1114490455",
+          "purpose": "Public facility registration, not real-time availability."
+        },
+        {
+          "url": "https://info.proservice.com/hubfs/AirMed/AMCN%20Base%20List%2009.21.2026%20-%20AMCN.pdf",
+          "purpose": "Public September 2026 Illinois program inventory."
+        },
+        {
+          "url": "https://www.airmedcarenetwork.com/service-area",
+          "purpose": "Public network address cross-check; known stale records are not taken as proof of current operation."
+        },
+        {
+          "url": "https://www.openstreetmap.org/way/977062744",
+          "purpose": "Public mapped pad geometry cross-checked against imagery; approximate."
+        },
+        {
+          "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=-89.950834345488%2C38.733315322539%2C-89.944834345488%2C38.738115322539&bboxSR=4326&imageSR=4326&size=1000%2C800&format=jpg&f=image",
+          "purpose": "Inspected georeferenced public imagery; estimated pad or facility reference, not a surveyed aircraft position."
+        },
+        {
+          "url": "https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer/findAddressCandidates?SingleLine=2181+Vadalabene+Drive%2C+Maryville%2C+IL&outFields=Match_addr%2CAddr_type&f=json&maxLocations=1",
+          "purpose": "Address cross-check only; unsuitable city, road and hospital geocoder points are rejected as described."
+        }
+      ]
+    },
+    {
+      "id": "ae-il-172",
+      "name": "Air Evac Lifeteam 172 - Joint Base Jefferson, Mount Vernon, IL",
+      "mode": "Rotor-wing",
+      "lat": 38.3189625,
+      "lng": -88.86152,
+      "locationNote": "Approximate Innovation Park reference in the southwest portion of Mount Vernon Outland Airport for Joint Base Jefferson. Airport records confirm operation and CMS identifies both programs at the same facility. Exact new hangar and routine staging coordinates remain unresolved; this is co-located with Air Evac 11, not an additional physical facility. Not a surveyed aircraft position.",
+      "sources": [
+        {
+          "url": "https://www.mtvernonairport.com/wp-content/uploads/2022/04/Meeting-Minutes-February-2022.pdf",
+          "purpose": "Public operator base identity; location may be superseded as described in the location note."
+        },
+        {
+          "url": "https://npiregistry.cms.hhs.gov/provider-view/1023785375",
+          "purpose": "Public facility registration, not real-time availability."
+        },
+        {
+          "url": "https://info.proservice.com/hubfs/AirMed/AMCN%20Base%20List%2009.21.2026%20-%20AMCN.pdf",
+          "purpose": "Public September 2026 Illinois program inventory."
+        },
+        {
+          "url": "https://www.airmedcarenetwork.com/service-area",
+          "purpose": "Public network address cross-check; known stale records are not taken as proof of current operation."
+        },
+        {
+          "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=-88.868%2C38.313%2C-88.844%2C38.331&bboxSR=4326&imageSR=4326&size=1000%2C800&format=jpg&f=image",
+          "purpose": "Inspected georeferenced public imagery; estimated pad or facility reference, not a surveyed aircraft position."
+        },
+        {
+          "url": "https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer/findAddressCandidates?SingleLine=500+Firebaugh+Drive%2C+Mount+Vernon%2C+IL&outFields=Match_addr%2CAddr_type&f=json&maxLocations=1",
+          "purpose": "Address cross-check only; unsuitable city, road and hospital geocoder points are rejected as described."
+        },
+        {
+          "url": "https://www.mtvernonairport.com/wp-content/uploads/2025/05/Meeting-Minutes-February-2025.pdf",
+          "purpose": "Airport authority confirms Joint Base Jefferson operational in early 2025."
+        },
+        {
+          "url": "https://aviationviewmagazine.com/digital-magazines/sept-2024/87/",
+          "purpose": "Airport director identifies both numbered programs in Innovation Park, the southwest airport development."
+        },
+        {
+          "url": "https://www.airnav.com/airport/MVN",
+          "purpose": "Airport identity and setting."
+        }
+      ]
+    }
+  ],
+  "finding": "Twelve publicly corroborated Air Evac rotor programs at eleven physical locations. Air Evac 11 and 172 share Joint Base Jefferson. Several facility references remain approximate; exact routine staging is unresolved.",
+  "inventoryChecks": [
+    {
+      "url": "https://www.lifeteam.net/services/service-area",
+      "purpose": "Eleven Illinois entries; the twelfth program, AEL 172, is independently supported by airport, CMS and public inventory records."
+    },
+    {
+      "url": "https://www.med-trans.net/services/service-area",
+      "purpose": "No Illinois directory base identified."
+    },
+    {
+      "url": "https://www.guardianflight.com/services/service-area",
+      "purpose": "No Illinois directory base identified."
+    },
+    {
+      "url": "https://www.reachair.com/services/service-area",
+      "purpose": "No Illinois directory base identified."
+    },
+    {
+      "url": "https://airmed.com/about-us/our-bases",
+      "purpose": "No permanent Illinois AirMed International base identified."
+    },
+    {
+      "url": "https://info.proservice.com/hubfs/AirMed/AMCN%20Base%20List%2009.21.2026%20-%20AMCN.pdf",
+      "purpose": "Twelve Illinois Air Evac program entries."
+    }
+  ],
+  "unplottedUnresolved": [],
+  "exclusions": [
+    {
+      "program": "Air Evac 182 - Decatur / Macon County",
+      "reason": "Public reporting quotes the company closure announcement in September 2026. Stale CMS and AMCN locator entries do not establish continued operations.",
+      "sources": [
+        "https://www.wandtv.com/2026/09/16/air-evac-closes-base-decatur-airport/?outputType=amp"
+      ]
+    },
+    {
+      "program": "Legacy Air Evac 145 Sterling / Rock Falls",
+      "reason": "Current public operator and inventory identify 145 at Mattoon; the legacy location is not duplicated.",
+      "sources": [
+        "https://www.lifeteam.net/services/service-area",
+        "https://info.proservice.com/hubfs/AirMed/AMCN%20Base%20List%2009.21.2026%20-%20AMCN.pdf"
+      ]
+    }
+  ],
+  "geometry": {
+    "sourceUrl": "https://tigerweb.geo.census.gov/arcgis/rest/services/Generalized_ACS2024/State_County/MapServer",
+    "countyCount": 102,
+    "source": "US Census Generalized ACS 2024, 500K county geometry",
+    "radiusMeters": 138900,
+    "method": "WGS84 geodesic rings and minimum geodesic distance to county area."
+  },
+  "limitations": [
+    "All pin references are approximate, not surveyed aircraft positions.",
+    "Exact new Joint Base Jefferson hangar coordinates, Mattoon and Raleigh assigned hangars, and Watson routine staging remain unresolved; their coverage results are input-dependent estimates.",
+    "Public operator and network coordinates can be stale or misplaced. A current facility listing does not establish real-time staffing or aircraft availability.",
+    "Generalized county geometry is not cadastral survey data. Borderline overlaps can change with better base positions or boundary geometry.",
+    "Adjacent-state inventory remains incomplete. Uniform 75 NM rings do not guarantee operational range, availability or membership benefits."
+  ]
+}

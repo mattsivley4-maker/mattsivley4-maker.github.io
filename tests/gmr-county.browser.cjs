@@ -37,6 +37,11 @@ const root=path.resolve(__dirname,'..');
       assert.equal(await page.locator('.radius.active').evaluateAll(nodes=>nodes.filter(el=>/fixed/i.test(el.__data__.mode)&&!/rotor/i.test(el.__data__.mode)).length),0);
       if(!row.matches.length)assert((await page.locator('#selection').innerText()).includes('No eligible mapped base radius'));
     }
+    // Illinois: every rotor program, including both members of Joint Base Jefferson.
+    for(const [county,base] of [["17001", "ae-il-5"], ["17081", "ae-il-11"], ["17137", "ae-il-27"], ["17049", "ae-il-28"], ["17199", "ae-il-35"], ["17005", "ae-il-137"], ["17165", "ae-il-138"], ["17109", "ae-il-144"], ["17029", "ae-il-145"], ["17159", "ae-il-150"], ["17119", "ae-il-156"], ["17081", "ae-il-172"]]){
+      await page.locator(`[data-geoid="${county}"]`).dispatchEvent('click');
+      assert((await page.locator(`.county-base-list [data-base-id="${base}"]`).innerText()).includes('0 NM'));
+    }
     // Indiana: all six rotor bases in their home counties and cross-border overlap.
     for(const [county,base] of [["18117", "ae-in-17"], ["18021", "ae-in-39"], ["18163", "ae-in-46"], ["18075", "ae-in-162"], ["18169", "ae-in-163"], ["18149", "ae-in-161"]]){
       await page.locator(`[data-geoid="${county}"]`).dispatchEvent('click');

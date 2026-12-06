@@ -1,5 +1,13 @@
 # Texas GMR Air Medical Map
 
+## Map-only Illinois expansion — December 5, 2026
+
+Illinois adds all 102 counties and twelve publicly corroborated Air Evac rotor programs at eleven physical locations. Air Evac 11 and 172 share Joint Base Jefferson, operational according to airport authority minutes and updated CMS registrations. Totals: 27 reviewed states, 2,329 county-equivalent areas and 266 base records (264 rendered markers). `illinois-public-evidence.json` records the public-source checks.
+
+Decatur 182 is excluded after its September 2026 closure announcement despite stale directory entries. The legacy Sterling/Rock Falls 145 site is not duplicated. The public AMCN locator supports the newer Raleigh address for Harrisburg 138. Several directory coordinates are displaced from the listed facilities; inspected public pad geometry or qualified airport/facility references are used instead. Exact hangar or routine staging coordinates remain unresolved at Joint Base Jefferson, Mattoon, Raleigh and Watson. All positions are approximate, not surveyed aircraft positions.
+
+All 619,514 base/county combinations are checked numerically, preserving all 254 existing base records and 2,227 prior county geometries and matches. Rings remain 138,900-meter WGS84 geodesic constructions. Shared markers retain separate program listings and county results. Rotor/mixed inclusion, fixed-only exclusion, Facebook behavior and Texas exclusions are preserved. No phones, personnel or private-source content are published. Generalized county boundaries and approximate facility positions limit real-world precision; overlap does not guarantee availability.
+
 ## Map-only Indiana expansion — December 4, 2026
 
 Indiana adds all 92 counties and six publicly corroborated Air Evac-operated rotor sites: Paoli 17, Brazil 39, Evansville 46, Lutheran Air 1 / AEL 162 Portland, Lutheran Air 2 / AEL 163 Wabash and Lutheran Air 3 / AEL 161 Knox. Totals: 26 reviewed states, 2,227 county-equivalent areas and 254 site records (253 rendered markers). `indiana-public-evidence.json` records public operator, CMS, hospital, inventory, FAA, mapped-pad and imagery checks.
