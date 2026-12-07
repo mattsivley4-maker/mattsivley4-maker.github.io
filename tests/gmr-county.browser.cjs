@@ -37,6 +37,12 @@ const root=path.resolve(__dirname,'..');
       assert.equal(await page.locator('.radius.active').evaluateAll(nodes=>nodes.filter(el=>/fixed/i.test(el.__data__.mode)&&!/rotor/i.test(el.__data__.mode)).length),0);
       if(!row.matches.length)assert((await page.locator('#selection').innerText()).includes('No eligible mapped base radius'));
     }
+    // Nebraska: hospital rotor included, airport fixed-wing excluded.
+    await page.locator('[data-geoid="31157"]').dispatchEvent('click');
+    assert((await page.locator('.county-base-list [data-base-id="mt-ne-airlink"]').innerText()).includes('0 NM'));
+    assert.equal(await page.locator('.county-base-list [data-base-id="gf-ne-airlink"]').count(),0);
+    assert(await page.locator('.radius.active').evaluateAll(nodes=>nodes.some(el=>el.__data__.id==='mt-ne-airlink')));
+    assert(await page.locator('.radius.active').evaluateAll(nodes=>nodes.every(el=>el.__data__.id!=='gf-ne-airlink')));
     // Iowa: home counties for the three corroborated rotor programs.
     for(const [county,base] of [["19111", "ae-ia-59"], ["19193", "mt-ia-wings"], ["19113", "mt-ia-lifeguard"]]){
       await page.locator(`[data-geoid="${county}"]`).dispatchEvent('click');

@@ -1,5 +1,13 @@
 # Texas GMR Air Medical Map
 
+## Map-only Nebraska expansion — December 7, 2026
+
+Nebraska adds all 93 counties and two corroborated Air Link operations in Scottsbluff: Med-Trans 201 rotor at Regional West and Guardian Flight 60 fixed-wing at Western Nebraska Regional Airport. Totals: 30 reviewed states, 2,636 county-equivalent areas and 282 base records (280 rendered markers). `nebraska-public-evidence.json` records public operator, hospital, network, CMS, state guidance, FAA and imagery checks.
+
+Public directories have inconsistent aircraft/address pairings. The hospital identifies the Med-Trans Bell 407 helicopter and Guardian PC-12 airplane; independent public location records separate the hospital campus from the airport. The helicopter uses an approximate mapped ground pad at the east campus hangar, cross-checked with imagery; multiple campus pads exist and the routine launch pad remains unverified. The airplane uses the FAA estimated KBFF airport reference, with its exact hangar/apron unresolved. Neither is presented as a surveyed aircraft position. Additional older AirMed/EagleMed registrations are not evidence of additional current operations. Good Samaritan AirCare is publicly identified with Apollo MedFlight and is outside this map scope.
+
+All 743,352 county/base combinations are checked numerically. Rings remain 138,900-meter WGS84 constructions. All 280 previous base records, 2,543 county geometries and prior county matches remain unchanged. County selections include the Nebraska rotor operation and exclude its fixed-only operation. Shared markers, Facebook links, mobile behavior and Texas exclusions are preserved. No phone numbers, personnel or private-source content are published. Generalized boundaries and approximate sites limit real-world overlap precision; coverage is not an availability guarantee.
+
 ## Map-only Iowa expansion — December 6, 2026
 
 Iowa adds all 99 counties and three publicly corroborated rotor programs: Air Evac 59 at Keokuk, Wings Air Rescue / Med-Trans 219 at Sioux City and LifeGuard / Med-Trans 239 at Cedar Rapids. Totals: 29 reviewed states, 2,543 county-equivalent areas and 280 base records (278 rendered markers). `iowa-public-evidence.json` records public operator, network, hospital, CMS, municipal lease, FAA, mapped-pad and imagery checks.

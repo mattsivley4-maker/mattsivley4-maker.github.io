@@ -1,0 +1,186 @@
+{
+  "checked": "2026-12-07",
+  "state": "NE",
+  "mappedSites": 2,
+  "operators": {
+    "medtrans": 1,
+    "guardian": 1
+  },
+  "bases": [
+    {
+      "id": "mt-ne-airlink",
+      "name": "Air Link / Med-Trans 201 - Scottsbluff, NE",
+      "mode": "Rotor-wing",
+      "lat": 41.8867048,
+      "lng": -103.66203275,
+      "locationNote": "Approximate mapped ground-pad reference at the east hospital-campus hangar, cross-checked against georeferenced imagery. Hospital information confirms the campus Air Link hangar and Med-Trans helicopter. Multiple campus pads exist; the exact routine launch pad is not independently verified. The FAA NE41 rooftop receiving-pad reference is a different pad. Not a surveyed aircraft position.",
+      "sources": [
+        {
+          "url": "https://www.rwhs.org/services/trauma-emergency/air-link/technical-details",
+          "purpose": "Hospital distinguishes the Med-Trans Bell 407 helicopter from the Guardian Flight PC-12 airplane."
+        },
+        {
+          "url": "https://www.rwhs.org/services/trauma-emergency/air-link/faqs",
+          "purpose": "Hospital independently identifies aviation partners."
+        },
+        {
+          "url": "https://info.proservice.com/hubfs/AirMed/AMCN%20Base%20List%2009.21.2026%20-%20AMCN.pdf",
+          "purpose": "Public inventory identifies Med-Trans 201 rotor and Guardian Air Link 136/31 fixed-wing programs."
+        },
+        {
+          "url": "https://npiregistry.cms.hhs.gov/provider-view/1194963918",
+          "purpose": "Public location registration corroborates the hospital versus airport address; not real-time operational proof."
+        },
+        {
+          "url": "https://jeo.com/wp-content/uploads/pdfs/north-platte/5_NP-NRD_Scotts-Bluff-County-Appendix.pdf#page=162",
+          "purpose": "Public community plan separates Med-Trans hospital location and Guardian EM031 airport address."
+        },
+        {
+          "url": "https://www.airmedcarenetwork.com/service-area",
+          "purpose": "Network lists two Scottsbluff entries, but aircraft labels and addresses conflict; resolved using hospital and state evidence."
+        },
+        {
+          "url": "https://www.med-trans.net/locations/air-link",
+          "purpose": "Operator corroborates program identity; embedded coordinates are not accepted without site cross-check."
+        },
+        {
+          "url": "https://www.rwhs.org/services/trauma-emergency/air-link",
+          "purpose": "Public hospital location is 4021 Avenue B."
+        },
+        {
+          "url": "https://www.rwhs.org/news/regional-west-medical-center-conduct-pigeon-removal",
+          "purpose": "Hospital explicitly identifies an Air Link hangar on its campus."
+        },
+        {
+          "url": "https://www.openstreetmap.org/way/1235574175",
+          "purpose": "Mapped east-campus ground pad used as an approximate reference."
+        },
+        {
+          "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=-103.66403274999999%2C41.88510479999999%2C-103.66003275%2C41.8883048&bboxSR=4326&imageSR=4326&size=1000%2C800&format=jpg&f=image",
+          "purpose": "Inspected imagery shows two ground pads beside the east-campus hangar. Exact routine pad is not independently established."
+        },
+        {
+          "url": "https://www.airnav.com/airport/NE41",
+          "purpose": "FAA rooftop pad is a separate receiving-pad reference, not substituted for the east-campus ground pad."
+        }
+      ]
+    },
+    {
+      "id": "gf-ne-airlink",
+      "name": "Air Link / Guardian Flight 60 - Scottsbluff, NE",
+      "mode": "Fixed-wing",
+      "lat": 41.8740278,
+      "lng": -103.5956389,
+      "locationNote": "FAA estimated KBFF airport reference point at Western Nebraska Regional Airport. Hospital aircraft information, state guidance and public location registration establish the Guardian Flight airplane at this airport; exact current hangar/apron position is not independently verified. Street-only geocodes and the hospital coordinate in the operator directory are not used. Not a surveyed aircraft position.",
+      "sources": [
+        {
+          "url": "https://www.rwhs.org/services/trauma-emergency/air-link/technical-details",
+          "purpose": "Hospital distinguishes the Med-Trans Bell 407 helicopter from the Guardian Flight PC-12 airplane."
+        },
+        {
+          "url": "https://www.rwhs.org/services/trauma-emergency/air-link/faqs",
+          "purpose": "Hospital independently identifies aviation partners."
+        },
+        {
+          "url": "https://info.proservice.com/hubfs/AirMed/AMCN%20Base%20List%2009.21.2026%20-%20AMCN.pdf",
+          "purpose": "Public inventory identifies Med-Trans 201 rotor and Guardian Air Link 136/31 fixed-wing programs."
+        },
+        {
+          "url": "https://npiregistry.cms.hhs.gov/provider-view/1639652514",
+          "purpose": "Public location registration corroborates the hospital versus airport address; not real-time operational proof."
+        },
+        {
+          "url": "https://jeo.com/wp-content/uploads/pdfs/north-platte/5_NP-NRD_Scotts-Bluff-County-Appendix.pdf#page=162",
+          "purpose": "Public community plan separates Med-Trans hospital location and Guardian EM031 airport address."
+        },
+        {
+          "url": "https://www.airmedcarenetwork.com/service-area",
+          "purpose": "Network lists two Scottsbluff entries, but aircraft labels and addresses conflict; resolved using hospital and state evidence."
+        },
+        {
+          "url": "https://www.guardianflight.com/locations/gfl-060-%28fw%29-%E2%80%93-scottsbluff,-ne",
+          "purpose": "Operator corroborates program identity; embedded coordinates are not accepted without site cross-check."
+        },
+        {
+          "url": "https://nfs.unl.edu/sites/unl.edu.ianr.nebraska-forest-service/files/media/file/611FINAL%202%200%202%205%20Yellowbook.pdf#page=37",
+          "purpose": "State aviation guidance identifies the Air Link PC-12 at Western Nebraska Regional Airport."
+        },
+        {
+          "url": "https://www.airnav.com/airport/KBFF",
+          "purpose": "FAA estimated airport reference coordinate; exact Air Link hangar remains unverified."
+        },
+        {
+          "url": "https://health.wyo.gov/wp-content/uploads/2024/12/Wyoming-Services_2024-12-01_050104.pdf",
+          "purpose": "Historical state licensing independently identifies Guardian Air Link at the airport address. Not a current license assertion."
+        }
+      ]
+    }
+  ],
+  "finding": "Two corroborated Air Link operations at separate Scottsbluff sites: Med-Trans helicopter on the Regional West campus and Guardian Flight airplane at Western Nebraska Regional Airport. Public locator mode/address conflicts are resolved using hospital aircraft information, public state guidance and location registrations. Guardian operator identifier 60 and public inventory identifier 136/31 refer to the same airplane program, not extra bases.",
+  "inventoryChecks": [
+    {
+      "url": "https://www.lifeteam.net/services/service-area",
+      "purpose": "No Nebraska base in current embedded directory."
+    },
+    {
+      "url": "https://www.med-trans.net/services/service-area",
+      "purpose": "Two Nebraska labels reconciled with hospital and Guardian records; not two separate rotor bases."
+    },
+    {
+      "url": "https://www.guardianflight.com/services/service-area",
+      "purpose": "Scottsbluff fixed-wing listing; hospital coordinate corrected to a qualified airport reference."
+    },
+    {
+      "url": "https://www.reachair.com/services/service-area",
+      "purpose": "No Nebraska base in current embedded directory."
+    },
+    {
+      "url": "https://airmed.com/about-us/our-bases",
+      "purpose": "No permanent Nebraska AirMed International base identified."
+    },
+    {
+      "url": "https://www.airmedcarenetwork.com/service-area",
+      "purpose": "Two entries with inconsistent aircraft/address pairing."
+    },
+    {
+      "url": "https://info.proservice.com/hubfs/AirMed/AMCN%20Base%20List%2009.21.2026%20-%20AMCN.pdf",
+      "purpose": "One rotor and one fixed-wing Air Link program."
+    }
+  ],
+  "unplottedUnresolved": [],
+  "exclusions": [
+    {
+      "program": "Additional AirMed International and EagleMed registrations at Scottsbluff",
+      "reason": "Historical/coincident public registrations do not establish additional current aircraft or flight bases. Current hospital aircraft information and network inventory corroborate one Guardian airplane and one Med-Trans helicopter only. No additional operation inferred from registration alone.",
+      "sources": [
+        "https://npiregistry.cms.hhs.gov/provider-view/1205335296",
+        "https://npiregistry.cms.hhs.gov/provider-view/1467700500",
+        "https://npiregistry.cms.hhs.gov/provider-view/1306196431",
+        "https://www.rwhs.org/services/trauma-emergency/air-link/technical-details",
+        "https://info.proservice.com/hubfs/AirMed/AMCN%20Base%20List%2009.21.2026%20-%20AMCN.pdf"
+      ]
+    },
+    {
+      "program": "Good Samaritan AirCare at Kearney / Grand Island",
+      "reason": "Public local chamber identifies Apollo MedFlight as the operator, outside this GMR map scope. Similar AirCare names do not establish Med-Trans affiliation.",
+      "sources": [
+        "https://members.kearneycoc.org/list/member/apollo-medflight-llc-17954",
+        "https://www.neaams.org/programs/aircare-kearney/"
+      ]
+    }
+  ],
+  "geometry": {
+    "sourceUrl": "https://tigerweb.geo.census.gov/arcgis/rest/services/Generalized_ACS2024/State_County/MapServer",
+    "countyCount": 93,
+    "countyEquivalentCount": 93,
+    "source": "US Census Generalized ACS 2024, 500K county geometry",
+    "radiusMeters": 138900,
+    "method": "WGS84 geodesic rings and minimum geodesic distance to county area."
+  },
+  "limitations": [
+    "Coordinates are approximate facility references, not surveyed aircraft positions.",
+    "The rotor pin uses a mapped ground pad beside the hospital campus hangar. The exact routine launch pad among multiple campus pads remains unverified.",
+    "The fixed-wing pin uses the FAA airport reference point; exact current hangar/apron location remains unverified. Fixed-only operations are excluded from county-click overlap results.",
+    "Generalized boundaries and approximate pins can change borderline overlap. Neighboring-state inventory remains incomplete. Uniform 75 NM rings do not guarantee range, staffing, availability or membership benefits."
+  ]
+}
