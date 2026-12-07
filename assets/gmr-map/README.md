@@ -1,5 +1,13 @@
 # Texas GMR Air Medical Map
 
+## Map-only Iowa expansion — December 6, 2026
+
+Iowa adds all 99 counties and three publicly corroborated rotor programs: Air Evac 59 at Keokuk, Wings Air Rescue / Med-Trans 219 at Sioux City and LifeGuard / Med-Trans 239 at Cedar Rapids. Totals: 29 reviewed states, 2,543 county-equivalent areas and 280 base records (278 rendered markers). `iowa-public-evidence.json` records public operator, network, hospital, CMS, municipal lease, FAA, mapped-pad and imagery checks.
+
+Air Evac 59 uses an approximate site reference matched from the city-approved airport lease plan to imagery. Current network/CMS addresses identify Keokuk while embedded locator coordinates still retain Fort Madison. The exact completed hangar and routine launch-pad position are not independently verified; the old Fort Madison point is not duplicated. Wings uses a qualified airport hangar/apron reference, and LifeGuard uses the FAA estimated IA73 rooftop pad independently checked against imagery and mapped geometry. All pins are approximate, not surveyed aircraft positions. Clarinda remains unplotted because current operation is not corroborated by the current public network inventory. MercyOne identifies Air Methods as its current operator, so its Iowa bases and legacy Mason City Med-Trans registration do not add GMR sites.
+
+All 712,040 county/base combinations are checked numerically. Rings remain 138,900-meter WGS84 constructions. Preserve all 277 prior base records, 2,444 prior county geometries and prior county matches; shared markers, rotor/mixed inclusion, fixed-only exclusion, Facebook links, mobile behavior and Texas exclusions remain intact. No phone numbers, personnel or private-source content are published. Generalized boundaries and approximate sites limit real-world overlap precision; coverage is not an operational availability guarantee.
+
 ## Map-only Missouri expansion — December 5, 2026
 
 Missouri adds all 114 counties and St. Louis City, plus eleven publicly corroborated Air Evac rotor bases: West Plains 1, Sikeston 3, Farmington 8, Salem 18, Poplar Bluff 24, Kirksville 38/MU 4, Sedalia 60/MU 3, Perryville 80, Moberly 119/MU 1, Pike County 146 and Osage Beach 170/MU 2. Totals: 28 reviewed states, 2,444 county-equivalent areas and 277 base records (275 rendered markers). `missouri-public-evidence.json` records public operator, network, hospital, CMS, FAA, mapped-pad and imagery checks.

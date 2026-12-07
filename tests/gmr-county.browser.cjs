@@ -37,6 +37,11 @@ const root=path.resolve(__dirname,'..');
       assert.equal(await page.locator('.radius.active').evaluateAll(nodes=>nodes.filter(el=>/fixed/i.test(el.__data__.mode)&&!/rotor/i.test(el.__data__.mode)).length),0);
       if(!row.matches.length)assert((await page.locator('#selection').innerText()).includes('No eligible mapped base radius'));
     }
+    // Iowa: home counties for the three corroborated rotor programs.
+    for(const [county,base] of [["19111", "ae-ia-59"], ["19193", "mt-ia-wings"], ["19113", "mt-ia-lifeguard"]]){
+      await page.locator(`[data-geoid="${county}"]`).dispatchEvent('click');
+      assert((await page.locator(`.county-base-list [data-base-id="${base}"]`).innerText()).includes('0 NM'));
+    }
     // Missouri: all eleven home counties; St. Louis City is separate from the county.
     for(const [county,base] of [["29091", "ae-mo-1"], ["29201", "ae-mo-3"], ["29187", "ae-mo-8"], ["29065", "ae-mo-18"], ["29023", "ae-mo-24"], ["29001", "ae-mo-38"], ["29159", "ae-mo-60"], ["29157", "ae-mo-80"], ["29175", "ae-mo-119"], ["29163", "ae-mo-146"], ["29029", "ae-mo-170"]]){
       await page.locator(`[data-geoid="${county}"]`).dispatchEvent('click');

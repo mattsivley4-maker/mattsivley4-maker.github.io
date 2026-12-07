@@ -1,0 +1,221 @@
+{
+  "checked": "2026-12-06",
+  "state": "IA",
+  "mappedSites": 3,
+  "operators": {
+    "airevac": 1,
+    "medtrans": 2
+  },
+  "bases": [
+    {
+      "id": "ae-ia-59",
+      "name": "Air Evac Lifeteam 59 - Keokuk, IA",
+      "mode": "Rotor-wing",
+      "lat": 40.463704,
+      "lng": -91.43362,
+      "locationNote": "Approximate leased-site reference at Keokuk Municipal Airport, matched from the publicly approved site plan to georeferenced imagery. Current network and CMS addresses identify Keokuk; embedded directory coordinates still point to former Fort Madison. Exact completed hangar and routine launch-pad position are not independently verified. The airport road-address geocode is not used. Not a surveyed aircraft position.",
+      "sources": [
+        {
+          "url": "https://www.airmedcarenetwork.com/service-area",
+          "purpose": "Public network identifies this current Iowa rotor program and address; coordinates are separately checked."
+        },
+        {
+          "url": "https://info.proservice.com/hubfs/AirMed/AMCN%20Base%20List%2009.21.2026%20-%20AMCN.pdf",
+          "purpose": "Public September 2026 inventory corroborates the program and base identifier."
+        },
+        {
+          "url": "https://npiregistry.cms.hhs.gov/provider-view/1063490407",
+          "purpose": "Public location registration cross-check, not proof of real-time operation."
+        },
+        {
+          "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=-91.43469999999999%2C40.46284%2C-91.4323%2C40.46476&bboxSR=4326&imageSR=4326&size=1000%2C800&format=jpg&f=image",
+          "purpose": "Inspected georeferenced public imagery; not surveyed or real-time."
+        },
+        {
+          "url": "https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer/findAddressCandidates?SingleLine=2504+340th+Street%2C+Keokuk%2C+IA&outFields=Match_addr%2CAddr_type&f=json&maxLocations=1",
+          "purpose": "Address cross-check only; road/building geocodes are not used as launch-pad coordinates."
+        },
+        {
+          "url": "https://www.lifeteam.net/services/service-area",
+          "purpose": "Identifies base 59; embedded map data retains the former Fort Madison point."
+        },
+        {
+          "url": "https://cityofkeokuk.org/wp-content/uploads/2026/02/Agenda-for-the-February-5-2026-Council-Meeting-including-backup.pdf#page=162",
+          "purpose": "Public lease Exhibit A identifies the airport parcel; approximate site-plan reference matched to existing surrounding hangars."
+        },
+        {
+          "url": "https://cityofkeokuk.org/wp-content/uploads/2026/02/Minutes-of-the-February-5-2026-Council-Meeting.pdf#page=3",
+          "purpose": "City approved the airport ground lease on February 5, 2026."
+        },
+        {
+          "url": "https://www.wgem.com/2026/02/06/air-evac-lifeteam-59-relocates-base-keokuk/",
+          "purpose": "Reports relocation to Keokuk airport, with Fort Madison service continuing during construction."
+        }
+      ]
+    },
+    {
+      "id": "mt-ia-wings",
+      "name": "Wings Air Rescue / Med-Trans 219 - Sioux City, IA",
+      "mode": "Rotor-wing",
+      "lat": 42.39985,
+      "lng": -96.37806,
+      "locationNote": "Approximate apron reference beside the published Pershing Street hangar, cross-checked against georeferenced imagery showing a helicopter. Public operator, CMS and regional air-medical association records identify Wings Air Rescue at Sioux Gateway Airport. Imagery is not real-time proof of aircraft identity or availability. Not a surveyed aircraft position.",
+      "sources": [
+        {
+          "url": "https://www.airmedcarenetwork.com/service-area",
+          "purpose": "Public network identifies this current Iowa rotor program and address; coordinates are separately checked."
+        },
+        {
+          "url": "https://info.proservice.com/hubfs/AirMed/AMCN%20Base%20List%2009.21.2026%20-%20AMCN.pdf",
+          "purpose": "Public September 2026 inventory corroborates the program and base identifier."
+        },
+        {
+          "url": "https://npiregistry.cms.hhs.gov/provider-view/1376846972",
+          "purpose": "Public location registration cross-check, not proof of real-time operation."
+        },
+        {
+          "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=-96.37926%2C42.39889%2C-96.37686000000001%2C42.40081&bboxSR=4326&imageSR=4326&size=1000%2C800&format=jpg&f=image",
+          "purpose": "Inspected georeferenced public imagery; not surveyed or real-time."
+        },
+        {
+          "url": "https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer/findAddressCandidates?SingleLine=6101+Pershing+St%2C+Sioux+City%2C+IA&outFields=Match_addr%2CAddr_type&f=json&maxLocations=1",
+          "purpose": "Address cross-check only; road/building geocodes are not used as launch-pad coordinates."
+        },
+        {
+          "url": "https://www.med-trans.net/locations/wings-air-rescue",
+          "purpose": "Operator publishes Sioux City airport address."
+        },
+        {
+          "url": "https://www.neaams.org/891-2/",
+          "purpose": "Regional association identifies Med-Trans Wings One, Bell 407 rotor operations and airport hangar base."
+        }
+      ]
+    },
+    {
+      "id": "mt-ia-lifeguard",
+      "name": "LifeGuard Air Ambulance / Med-Trans 239 - Cedar Rapids, IA",
+      "mode": "Rotor-wing",
+      "lat": 41.9850778,
+      "lng": -91.6615611,
+      "locationNote": "FAA estimated IA73 hospital rooftop helipad coordinate, cross-checked against public mapped pad geometry and imagery showing a helicopter. UnityPoint confirms LifeGuard at St. Luke's Hospital and Med-Trans as its aviation partner. This is a facility reference, not proof of current pad availability. Not a surveyed aircraft position.",
+      "sources": [
+        {
+          "url": "https://www.airmedcarenetwork.com/service-area",
+          "purpose": "Public network identifies this current Iowa rotor program and address; coordinates are separately checked."
+        },
+        {
+          "url": "https://info.proservice.com/hubfs/AirMed/AMCN%20Base%20List%2009.21.2026%20-%20AMCN.pdf",
+          "purpose": "Public September 2026 inventory corroborates the program and base identifier."
+        },
+        {
+          "url": "https://npiregistry.cms.hhs.gov/provider-view/1669931382",
+          "purpose": "Public location registration cross-check, not proof of real-time operation."
+        },
+        {
+          "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=-91.6627611%2C41.9841178%2C-91.6603611%2C41.9860378&bboxSR=4326&imageSR=4326&size=1000%2C800&format=jpg&f=image",
+          "purpose": "Inspected georeferenced public imagery; not surveyed or real-time."
+        },
+        {
+          "url": "https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer/findAddressCandidates?SingleLine=1026+A+Ave+NE%2C+Cedar+Rapids%2C+IA&outFields=Match_addr%2CAddr_type&f=json&maxLocations=1",
+          "purpose": "Address cross-check only; road/building geocodes are not used as launch-pad coordinates."
+        },
+        {
+          "url": "https://www.unitypoint.org/locations/unitypoint-health--st-lukes-hospital-emergency-department/lifeguard-air-ambulance",
+          "purpose": "Hospital confirms current LifeGuard service and Med-Trans aviation partnership."
+        },
+        {
+          "url": "https://www.airnav.com/airport/IA73",
+          "purpose": "FAA estimated rooftop heliport coordinate."
+        },
+        {
+          "url": "https://www.openstreetmap.org/way/474625566",
+          "purpose": "Mapped pad geometry agrees with the FAA reference and visible rooftop pad."
+        }
+      ]
+    }
+  ],
+  "finding": "Three publicly corroborated Iowa rotor programs: Air Evac 59 at Keokuk, Wings Air Rescue at Sioux City and LifeGuard at Cedar Rapids. Former locations and operator names are not extra bases.",
+  "inventoryChecks": [
+    {
+      "url": "https://www.lifeteam.net/services/service-area",
+      "purpose": "Two embedded Iowa listings reconciled: relocated base 59 and unresolved Clarinda 164."
+    },
+    {
+      "url": "https://www.med-trans.net/services/service-area",
+      "purpose": "Wings Air Rescue listed; hospital and network independently identify LifeGuard."
+    },
+    {
+      "url": "https://www.guardianflight.com/services/service-area",
+      "purpose": "No Iowa flight base identified in current directory."
+    },
+    {
+      "url": "https://www.reachair.com/services/service-area",
+      "purpose": "No Iowa flight base identified in current directory."
+    },
+    {
+      "url": "https://airmed.com/about-us/our-bases",
+      "purpose": "No permanent Iowa AirMed International base identified."
+    },
+    {
+      "url": "https://www.airmedcarenetwork.com/service-area",
+      "purpose": "Three Iowa rotor locations."
+    },
+    {
+      "url": "https://info.proservice.com/hubfs/AirMed/AMCN%20Base%20List%2009.21.2026%20-%20AMCN.pdf",
+      "purpose": "Three Iowa rotor entries; no additional fixed-wing program."
+    }
+  ],
+  "unplottedUnresolved": [
+    {
+      "program": "Air Evac 164 - Clarinda",
+      "reason": "Old operator and CMS listings remain, while the current public network locator and September 2026 inventory omit this base. Current operation is not independently corroborated; kept unplotted. No closure date is asserted.",
+      "sources": [
+        "https://www.lifeteam.net/services/service-area",
+        "https://npiregistry.cms.hhs.gov/provider-view/1073104691",
+        "https://www.airmedcarenetwork.com/service-area",
+        "https://info.proservice.com/hubfs/AirMed/AMCN%20Base%20List%2009.21.2026%20-%20AMCN.pdf"
+      ]
+    }
+  ],
+  "exclusions": [
+    {
+      "program": "Former Fort Madison Air Evac 59 facility",
+      "reason": "Current public network and CMS addresses identify Keokuk; city lease and relocation reporting support the move. The old Fort Madison point is not duplicated.",
+      "sources": [
+        "https://www.airmedcarenetwork.com/service-area",
+        "https://npiregistry.cms.hhs.gov/provider-view/1063490407",
+        "https://cityofkeokuk.org/wp-content/uploads/2026/02/Minutes-of-the-February-5-2026-Council-Meeting.pdf"
+      ]
+    },
+    {
+      "program": "Legacy Med-Trans Mercy Air Med registration at Mason City; MercyOne Air Med locations",
+      "reason": "MercyOne identifies Air Methods as its current aviation operator. Old Med-Trans registration does not establish a current GMR base.",
+      "sources": [
+        "https://www.mercyone.org/services/mercyone-air-med",
+        "https://www.mercyone.org/press-releases/air-med-helicopter-service-now-available-mercyone-clinton"
+      ]
+    },
+    {
+      "program": "Former Mercy Air Care brand at Sioux City",
+      "reason": "Regional association documents the transition to Med-Trans Wings Air Rescue; one current airport program is mapped.",
+      "sources": [
+        "https://www.neaams.org/891-2/"
+      ]
+    }
+  ],
+  "geometry": {
+    "sourceUrl": "https://tigerweb.geo.census.gov/arcgis/rest/services/Generalized_ACS2024/State_County/MapServer",
+    "countyCount": 99,
+    "countyEquivalentCount": 99,
+    "source": "US Census Generalized ACS 2024, 500K county geometry",
+    "radiusMeters": 138900,
+    "method": "WGS84 geodesic rings and minimum geodesic distance to county area."
+  },
+  "limitations": [
+    "All positions are approximate, not surveyed aircraft positions.",
+    "Keokuk uses the publicly approved airport lease/site-plan reference; exact completed hangar and routine launch-pad location remain unverified. Embedded directory coordinates retain Fort Madison.",
+    "Wings uses an approximate hangar/apron reference; imagery does not establish aircraft identity or current availability. LifeGuard uses the FAA estimated rooftop pad.",
+    "Clarinda current operation remains uncorroborated and is not mapped.",
+    "Generalized county boundaries and approximate pins can change borderline overlap results. Neighboring-state inventory remains incomplete. Uniform 75 NM rings do not guarantee range, staffing, availability or membership benefits."
+  ]
+}
