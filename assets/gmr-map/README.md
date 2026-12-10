@@ -1,5 +1,13 @@
 # Texas GMR Air Medical Map
 
+## Map-only Montana expansion — December 10, 2026
+
+Montana adds all 56 counties and a state view, with no newly corroborated in-state GMR pin. Totals: 31 reviewed states, 2,692 county-equivalent areas and 282 unchanged base records (280 rendered markers). County selections use qualifying rotor/mixed overlap from already mapped neighboring bases. No in-state pin is not a claim that Montana lacks air-medical service. `montana-public-evidence.json` records the public inventory and discrepancy review.
+
+Current operator/network directories identify no Montana base. State air-service licensing distinguishes Guardian Cody, WY and Williston, ND from Montana providers. Public reports confirm the former REACH Helena and Bozeman closures. The older Butte EagleMed registration remains uncorroborated as a current operation. The legacy Sidney name is not duplicated as a Montana base when current Guardian/public inventory/licensing identify Williston; its previously documented launch-location uncertainty remains. Life Flight Network, Sidney Health Center Care Flight, Billings Clinic and other separately operated services are not automatically GMR. No private list details, phone numbers or personnel are published.
+
+All 282 previous base records, 101,802 ring vertices, 2,636 prior county geometries and prior county coverage rows are preserved exactly. Only the 56 new county coverage rows are computed, using the existing WGS84 nearest-area method. Numerical validation checks all 15,792 new county/base pairs independently; the 743,352 unchanged prior pairs retain their passed baseline validation. County browser tests support an optional state scope after independent preservation checks, while default behavior remains full-map testing and shared behavior regressions still run. All prior geometry qualifications, fixed-only exclusion, Facebook links and Texas exclusions remain intact. Idaho and other neighboring-state inventory remains incomplete; 75-NM geometry is not an operational availability guarantee.
+
 ## Map-only Nebraska expansion — December 7, 2026
 
 Nebraska adds all 93 counties and two corroborated Air Link operations in Scottsbluff: Med-Trans 201 rotor at Regional West and Guardian Flight 60 fixed-wing at Western Nebraska Regional Airport. Totals: 30 reviewed states, 2,636 county-equivalent areas and 282 base records (280 rendered markers). `nebraska-public-evidence.json` records public operator, hospital, network, CMS, state guidance, FAA and imagery checks.

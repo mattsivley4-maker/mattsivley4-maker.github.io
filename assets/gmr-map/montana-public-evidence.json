@@ -1,0 +1,133 @@
+{
+  "checked": "2026-12-10",
+  "state": "MT",
+  "mappedSites": 0,
+  "bases": [],
+  "finding": "No current in-state GMR air base was independently corroborated. All 56 Montana counties are added with overlap from already mapped neighboring-state bases. This is not a claim that Montana lacks air-medical service or that GMR cannot serve it.",
+  "inventoryChecks": [
+    {
+      "url": "https://www.lifeteam.net/services/service-area",
+      "purpose": "No Montana entries in the current public location dataset."
+    },
+    {
+      "url": "https://www.med-trans.net/services/service-area",
+      "purpose": "No Montana entries in the current public location dataset."
+    },
+    {
+      "url": "https://www.guardianflight.com/services/service-area",
+      "purpose": "No Montana entries; the legacy Sidney program is currently identified at Williston, North Dakota."
+    },
+    {
+      "url": "https://www.reachair.com/services/service-area",
+      "purpose": "No Montana entries in the current public location dataset."
+    },
+    {
+      "url": "https://airmed.com/about-us/our-bases",
+      "purpose": "No permanent Montana AirMed International base identified."
+    },
+    {
+      "url": "https://www.airmedcarenetwork.com/service-area",
+      "purpose": "No current Montana location entries."
+    },
+    {
+      "url": "https://info.proservice.com/hubfs/AirMed/AMCN%20Base%20List%2009.21.2026%20-%20AMCN.pdf",
+      "purpose": "No Montana rows. Guardian fixed-wing program 41 retains a Sidney label but its city/state are Williston, ND."
+    },
+    {
+      "url": "https://prod-dphhs.mt.gov/assets/publichealth/EMSTS/EMS/LicensedMontanaEMSAgencies.pdf",
+      "purpose": "July 21, 2026 state report distinguishes out-of-state Guardian fixed-wing Williston and rotor Cody from Montana programs; no in-state GMR air base identified."
+    },
+    {
+      "url": "https://www.camts.org/accreditedservices",
+      "purpose": "Montana retains a REACH parenthetical accreditation entry; it identifies no current Montana launch site and does not override current base directories or closure evidence."
+    }
+  ],
+  "unplottedUnresolved": [
+    {
+      "program": "Legacy EagleMed - Butte",
+      "reason": "An older CMS registration remains, but current operator/network directories and the July 2026 state air-service licensing list do not independently corroborate a current GMR flight base. No closure date or active pin is asserted.",
+      "sources": [
+        "https://npiregistry.cms.hhs.gov/provider-view/1548672744",
+        "https://prod-dphhs.mt.gov/assets/publichealth/EMSTS/EMS/LicensedMontanaEMSAgencies.pdf",
+        "https://www.airmedcarenetwork.com/service-area",
+        "https://www.reachair.com/services/service-area"
+      ]
+    },
+    {
+      "program": "Legacy Guardian / Valley Med Flight - Sidney",
+      "reason": "Historical Sidney references exist, including 2023 reporting, but current operator, public inventory and state licensing identify the fixed-wing program at Williston, ND. No separate current Sidney GMR base was independently established. The existing Williston location uncertainty is preserved; no guessed Montana airport pin is added.",
+      "sources": [
+        "https://www.guardianflight.com/locations/gfl-041-%28fw%29-%E2%80%93-williston%2C-nd",
+        "https://info.proservice.com/hubfs/AirMed/AMCN%20Base%20List%2009.21.2026%20-%20AMCN.pdf",
+        "https://prod-dphhs.mt.gov/assets/publichealth/EMSTS/EMS/LicensedMontanaEMSAgencies.pdf",
+        "https://www.airmedandrescue.com/latest/news/gmr-close-north-dakota-bases"
+      ]
+    }
+  ],
+  "exclusions": [
+    {
+      "program": "Former REACH Helena rotor and fixed-wing operations",
+      "reason": "Public November 2018 reporting confirms the Helena closure. No current reopening corroborated.",
+      "sources": [
+        "https://www.ktvh.com/news/2018/11/05/reach-air-medical-services-ceases-operations-in-helena/",
+        "https://www.reachair.com/services/service-area"
+      ]
+    },
+    {
+      "program": "Former REACH Bozeman/Belgrade operation",
+      "reason": "Public reporting confirms closure in January 2020. No current reopening corroborated.",
+      "sources": [
+        "https://www.explorebigsky.com/reach-closes-bozeman-location",
+        "https://www.reachair.com/services/service-area"
+      ]
+    },
+    {
+      "program": "Life Flight Network Montana operations",
+      "reason": "Separate provider identifies Bozeman, Butte and Missoula. These are not GMR bases.",
+      "sources": [
+        "https://www.lifeflight.org/service-area/",
+        "https://prod-dphhs.mt.gov/assets/publichealth/EMSTS/EMS/LicensedMontanaEMSAgencies.pdf"
+      ]
+    },
+    {
+      "program": "Sidney Health Center Care Flight",
+      "reason": "Hospital describes its locally owned PC-12 program and fAIRMED venture; not evidence of a Guardian/GMR operation despite the shared Sidney city.",
+      "sources": [
+        "https://www.sidneyhealth.org/Services/Care-Flight",
+        "https://prod-dphhs.mt.gov/assets/publichealth/EMSTS/EMS/LicensedMontanaEMSAgencies.pdf"
+      ]
+    },
+    {
+      "program": "Billings Clinic MedFlight and First Flight of Wyoming",
+      "reason": "Billings Clinic identifies Metro Aviation as an aviation partner. First Flight of Wyoming is a separate hospital-owned program whose own website bases it near Greybull, WY; the Billings entry in a licensing report is not a GMR launch location.",
+      "sources": [
+        "https://www.metroaviation.com/project/billings-clinic/",
+        "https://firstflightofwyoming.com/",
+        "https://prod-dphhs.mt.gov/assets/publichealth/EMSTS/EMS/LicensedMontanaEMSAgencies.pdf"
+      ]
+    },
+    {
+      "program": "AMR ground ambulance locations and statewide careers/accreditation labels",
+      "reason": "Ground services, statewide careers indexes and accreditation coverage are not evidence of a current air base or launch coordinate.",
+      "sources": [
+        "https://prod-dphhs.mt.gov/assets/publichealth/EMSTS/EMS/LicensedMontanaEMSAgencies.pdf",
+        "https://www.globalmedicalresponse.com/services/overview",
+        "https://www.camts.org/accreditedservices"
+      ]
+    }
+  ],
+  "geometry": {
+    "sourceUrl": "https://tigerweb.geo.census.gov/arcgis/rest/services/Generalized_ACS2024/State_County/MapServer",
+    "countyCount": 56,
+    "countyEquivalentCount": 56,
+    "source": "US Census Generalized ACS 2024, 500K county geometry",
+    "radiusMeters": 138900,
+    "method": "WGS84 geodesic rings and minimum geodesic distance to county area."
+  },
+  "limitations": [
+    "No new Montana base coordinate is introduced; all prior approximate base locations and their qualifications are preserved.",
+    "No corroborated in-state GMR pin is not equivalent to no air-medical service. Legacy Butte and Sidney references remain unplotted unless current operating location is independently established.",
+    "Montana county results use currently mapped rotor/mixed bases; fixed-only operations are excluded. Idaho and other neighboring-state inventory remains incomplete.",
+    "Generalized boundaries and approximate pins can change borderline overlaps. Uniform 75 NM rings do not guarantee range, staffing, availability or membership benefits."
+  ]
+}
