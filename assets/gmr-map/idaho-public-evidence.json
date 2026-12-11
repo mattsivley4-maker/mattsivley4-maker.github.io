@@ -1,0 +1,143 @@
+{
+  "checked": "2026-12-11",
+  "state": "ID",
+  "mappedSites": 1,
+  "operators": {
+    "guardian": 1
+  },
+  "bases": [
+    {
+      "id": "gf-id-233",
+      "name": "Portneuf Air Rescue / Guardian Flight 233 - Pocatello, ID",
+      "mode": "Rotor-wing",
+      "lat": 42.874456775,
+      "lng": -112.42230415,
+      "locationNote": "Approximate mapped helipad reference on the current Portneuf Medical Center campus at 777 Hospital Way, cross-checked against georeferenced imagery and a second public coordinate source. GMR identifies the Guardian Flight / Med-Trans partnership and Airbus H130 helicopter. The older ID64 coordinate identifies a different former hospital site and is not used. Not a surveyed aircraft position or proof of real-time availability.",
+      "sources": [
+        {
+          "url": "https://www.globalmedicalresponse.com/news/new-air-medical-program-provides-southeastern-idaho-faster-access-to-healthcare",
+          "purpose": "April 2026 official announcement identifies one Portneuf program combining Guardian Flight and Med-Trans, with an H130 helicopter."
+        },
+        {
+          "url": "https://www.airmedcarenetwork.com/service-area",
+          "purpose": "Current network lists Guardian Pocatello rotor at 777 Hospital Way; building-address coordinate refined to the mapped pad."
+        },
+        {
+          "url": "https://info.proservice.com/hubfs/AirMed/AMCN%20Base%20List%2009.21.2026%20-%20AMCN.pdf",
+          "purpose": "Public September inventory corroborates base 233 and rotor classification."
+        },
+        {
+          "url": "https://npiregistry.cms.hhs.gov/provider-view/1700731486",
+          "purpose": "Public Guardian location registration corroborates hospital address, not surveyed aircraft position."
+        },
+        {
+          "url": "https://www.eastidahonews.com/2026/05/new-portneuf-air-rescue-helicopter-to-debut-at-thursday-open-house/",
+          "purpose": "Independent reporting identifies the May 2026 GMR helicopter event at the current hospital helipad."
+        },
+        {
+          "url": "https://www.portneuf.org/2023/04/11/portneuf-air-rescue-to-relaunch-with-upgraded-avionics-and-a-new-look/",
+          "purpose": "Historical hospital page confirms an on-campus helicopter hangar; its 2023 Classic Air operator description is superseded by current GMR partnership evidence."
+        },
+        {
+          "url": "https://www.openstreetmap.org/way/591053343",
+          "purpose": "Current campus mapped pad centroid selected as approximate facility reference."
+        },
+        {
+          "url": "https://ourairports.com/airports/ID64/",
+          "purpose": "Public coordinate agrees with current-campus mapped pad, unlike the older FAA-derived coordinate."
+        },
+        {
+          "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/96449/49208",
+          "purpose": "Inspected georeferenced imagery tile: pad and helicopter at mapped campus coordinate. Imagery is not real-time proof of availability."
+        },
+        {
+          "url": "https://www.airnav.com/airport/ID64",
+          "purpose": "FAA-derived estimated coordinate at a different former hospital site is rejected for the current base."
+        }
+      ]
+    }
+  ],
+  "finding": "One corroborated Idaho GMR rotor program: Portneuf Air Rescue at Portneuf Medical Center, Pocatello. Guardian and Med-Trans are partners in this one operation, not separate pins. Older Classic Air descriptions and the former hospital heliport coordinate are not duplicated.",
+  "inventoryChecks": [
+    {
+      "url": "https://www.lifeteam.net/services/service-area",
+      "purpose": "No Idaho entry in the current public dataset."
+    },
+    {
+      "url": "https://www.med-trans.net/services/service-area",
+      "purpose": "No Idaho entry in embedded dataset; official GMR partnership announcement independently confirms Portneuf."
+    },
+    {
+      "url": "https://www.guardianflight.com/services/service-area",
+      "purpose": "No Idaho entry in embedded dataset; AMCN, CMS and official GMR evidence independently confirm Portneuf."
+    },
+    {
+      "url": "https://www.reachair.com/services/service-area",
+      "purpose": "No current Idaho base in directory."
+    },
+    {
+      "url": "https://airmed.com/about-us/our-bases",
+      "purpose": "Public bases page identifies no permanent Idaho AirMed International location; floating aircraft do not establish a permanent base."
+    },
+    {
+      "url": "https://www.airmedcarenetwork.com/service-area",
+      "purpose": "One Idaho rotor listing."
+    },
+    {
+      "url": "https://info.proservice.com/hubfs/AirMed/AMCN%20Base%20List%2009.21.2026%20-%20AMCN.pdf",
+      "purpose": "One Idaho rotor entry, base 233."
+    }
+  ],
+  "unplottedUnresolved": [
+    {
+      "program": "Boise REACH job/traffic references",
+      "reason": "An expired third-party pilot advertisement names Boise, but identifies no launch facility and is not corroborated by current operator or network base directories. Visits or isolated flight records do not establish a routinely based asset. No Boise REACH pin added and no closure claimed.",
+      "sources": [
+        "https://www.ziprecruiter.com/c/REACH-Medical-Holdings/Job/REACH-Helicopter-Pilot-HAA/-in-Boise%2CID?jid=df2f1bdbaca8567f",
+        "https://www.reachair.com/services/service-area",
+        "https://www.airmedcarenetwork.com/service-area"
+      ]
+    }
+  ],
+  "exclusions": [
+    {
+      "program": "Former Portneuf hospital-site ID64 coordinate",
+      "reason": "Older FAA-derived coordinate is at a different pad near the former hospital. Current operator/network and hospital address evidence identify 777 Hospital Way; use the independently mapped campus pad instead.",
+      "sources": [
+        "https://www.airnav.com/airport/ID64",
+        "https://ourairports.com/airports/ID64/",
+        "https://www.airmedcarenetwork.com/service-area"
+      ]
+    },
+    {
+      "program": "Separate Classic Air / Guardian / Med-Trans Portneuf pins",
+      "reason": "Historical 2023 Classic Air information predates the 2026 GMR partnership. One current program is corroborated; partner brands are not duplicated.",
+      "sources": [
+        "https://www.portneuf.org/2023/04/11/portneuf-air-rescue-to-relaunch-with-upgraded-avionics-and-a-new-look/",
+        "https://www.globalmedicalresponse.com/news/new-air-medical-program-provides-southeastern-idaho-faster-access-to-healthcare"
+      ]
+    },
+    {
+      "program": "Air Idaho Rescue and Life Flight Network locations",
+      "reason": "These are separately operated services, not GMR bases. Similar air-rescue names and flights into a state do not establish GMR affiliation.",
+      "sources": [
+        "https://www.airmethods.com/air-medical/program/air-idaho-rescue/",
+        "https://www.lifeflight.org/service-area/"
+      ]
+    }
+  ],
+  "geometry": {
+    "sourceUrl": "https://tigerweb.geo.census.gov/arcgis/rest/services/Generalized_ACS2024/State_County/MapServer",
+    "countyCount": 44,
+    "countyEquivalentCount": 44,
+    "source": "US Census Generalized ACS 2024, 500K county geometry",
+    "radiusMeters": 138900,
+    "method": "WGS84 geodesic rings and minimum geodesic distance to county area."
+  },
+  "limitations": [
+    "Pin is an approximate mapped campus-pad reference, not a surveyed aircraft or hangar position. Imagery is not real-time operational evidence.",
+    "The current GMR program is corroborated despite its absence from two embedded operator directories.",
+    "Boise third-party job/traffic references do not independently establish a current base.",
+    "County boundaries are generalized. Approximate pins can change borderline overlaps. Neighboring-state inventory remains incomplete; uniform 75 NM rings do not guarantee availability, staffing, range or membership benefits."
+  ]
+}

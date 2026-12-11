@@ -28,7 +28,9 @@ const root=path.resolve(__dirname,'..');
     // A state scope is used only after independent preservation checks for
     // all prior base, geometry and coverage records. Default still checks all.
     const stateScope=process.env.COUNTY_TEST_STATE;
-    const checkedRows=stateScope?rows.filter(r=>r.state===stateScope):rows;
+    const baseScope=process.env.COUNTY_TEST_BASE;
+    if(baseScope)assert(bases.some(b=>b.id===baseScope),'Requested coverage base must exist');
+    const checkedRows=stateScope?rows.filter(r=>r.state===stateScope||(baseScope&&r.matches.some(m=>m.id===baseScope))):rows;
     assert(checkedRows.length,'Requested county-test state must exist');
     for(const row of checkedRows){
       await page.locator(`[data-geoid="${row.id}"]`).dispatchEvent('click');
@@ -42,6 +44,12 @@ const root=path.resolve(__dirname,'..');
       assert.equal(await page.locator('.radius.active').evaluateAll(nodes=>nodes.filter(el=>/fixed/i.test(el.__data__.mode)&&!/rotor/i.test(el.__data__.mode)).length),0);
       if(!row.matches.length)assert((await page.locator('#selection').innerText()).includes('No eligible mapped base radius'));
     }
+    // Idaho: current hospital rotor in its home county.
+    assert.equal(rows.filter(r=>r.state==='ID').length,44);
+    await page.locator('#state-view').selectOption('ID');
+    await page.locator('[data-geoid="16005"]').dispatchEvent('click');
+    assert((await page.locator('.county-base-list [data-base-id="gf-id-233"]').innerText()).includes('0 NM'));
+    assert(await page.locator('.radius.active').evaluateAll(nodes=>nodes.some(el=>el.__data__.id==='gf-id-233')));
     // Montana: no invented in-state pins; genuine cross-border rotor overlap.
     assert.equal(rows.filter(r=>r.state==='MT').length,56);
     await page.locator('#state-view').selectOption('MT');
@@ -284,6 +292,6 @@ const root=path.resolve(__dirname,'..');
     await page.locator('#reset').click();
     assert.equal(await page.locator('#selection').isVisible(),false);
     assert.deepEqual(errors,[]);
-    console.log(JSON.stringify({passed:true,counties:rows.length,countiesChecked:checkedRows.length,state:stateScope||'all',allListsAndRings:true,clickOnly:true,keyboard:true,borderBases:true,sharedSAT:true,mobile:true}));
+    console.log(JSON.stringify({passed:true,counties:rows.length,countiesChecked:checkedRows.length,state:stateScope||'all',baseScope:baseScope||null,allListsAndRings:true,clickOnly:true,keyboard:true,borderBases:true,sharedSAT:true,mobile:true}));
   }finally{await browser.close();}
 })().catch(e=>{console.error(e);process.exitCode=1;});

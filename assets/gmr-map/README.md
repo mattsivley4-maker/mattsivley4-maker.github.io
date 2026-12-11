@@ -1,5 +1,14 @@
 # Texas GMR Air Medical Map
 
+## Map-only Idaho expansion — December 11, 2026
+
+Idaho adds all 44 counties and one corroborated Portneuf Air Rescue / Guardian Flight 233 rotor program at Portneuf Medical Center in Pocatello. Guardian Flight and Med-Trans are partners in one program, not duplicate pins. Totals: 32 reviewed states, 2,736 county-equivalent areas and 283 base records (281 rendered markers). Public evidence is recorded in `idaho-public-evidence.json`.
+
+The current hospital campus pad is an approximate mapped reference cross-checked with georeferenced imagery and an independent public coordinate. The older FAA-derived ID64 coordinate points to a different former hospital site and is not used. An expired Boise REACH job advertisement and isolated traffic do not establish a current base and remain unplotted. No phone numbers, personnel or private source details are published.
+
+All 282 previous base records, 2,692 previous county geometries and 759,144 prior county/base results are preserved. Independent numerical checks cover the 15,144 new combinations: the new base against every county and every base against the 44 new counties. County browser checks cover every new county and all previous counties newly contacted by this base, plus shared behavior regressions. Rings remain 138,900-meter WGS84 constructions; fixed-only exclusions, shared markers, Facebook links and Texas exclusions remain intact. Approximate pins and generalized county boundaries limit real-world overlap precision. Adjacent-state inventory is incomplete and geometric coverage does not guarantee availability.
+
+
 ## Map-only Montana expansion — December 10, 2026
 
 Montana adds all 56 counties and a state view, with no newly corroborated in-state GMR pin. Totals: 31 reviewed states, 2,692 county-equivalent areas and 282 unchanged base records (280 rendered markers). County selections use qualifying rotor/mixed overlap from already mapped neighboring bases. No in-state pin is not a claim that Montana lacks air-medical service. `montana-public-evidence.json` records the public inventory and discrepancy review.
