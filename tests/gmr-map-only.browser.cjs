@@ -9,7 +9,12 @@ const readData=(file,key)=>{const context={window:{}};vm.runInNewContext(fs.read
 const full=readData('data.js','GMR_MAP_DATA'),clean=readData('map-only-data.js','GMR_MAP_ONLY_DATA');
 const social=new Map(readData('facebook-data.js','GMR_FACEBOOK_DATA').rows.map(r=>[r.id,r]));
 const fields=['id','operator','name','city','state','mode','lat','lng','circle','siteGroup','locationNote'];
-assert.equal(clean.bases.length,352);
+assert.equal(clean.bases.length,362);
+const alaska=clean.bases.filter(b=>b.state==='AK');
+assert.equal(alaska.length,10);
+assert.equal(alaska.filter(b=>b.mode==='Fixed-wing').length,9);
+assert.equal(alaska.find(b=>b.mode==='Rotor-wing').id,'gf-ak-227');
+assert.equal(clean.counties.features.filter(f=>f.properties.geoid.startsWith('02')).length,30);
 const oregon=clean.bases.filter(base=>base.state==='OR');
 assert.equal(oregon.length,8);
 assert.equal(oregon.filter(base=>base.mode==='Rotor-wing').length,5);
@@ -42,7 +47,7 @@ assert.equal(clean.bases.find(b=>b.id==='gf-id-233').mode,'Rotor-wing');
 assert.equal(clean.bases.find(b=>b.id==='gf-id-233').lat,42.874456775);
 assert.equal(clean.bases.find(b=>b.id==='gf-id-233').lng,-112.42230415);
 assert(clean.bases.find(b=>b.id==='gf-id-233').locationNote.includes('Approximate'));
-assert.equal(clean.reviewedStates.length,38);
+assert.equal(clean.reviewedStates.length,39);
 assert.equal(clean.counties.features.filter(feature=>feature.properties.geoid.startsWith('53')).length,39);
 assert.equal(clean.bases.filter(base=>base.state==='WA').length,0);
 assert.equal(clean.bases.filter(b=>b.state==='MT').length,0);
@@ -220,7 +225,7 @@ assert.equal(clean.counties.features.filter(f=>f.properties.geoid.startsWith('05
 assert.equal(clean.bases.find(b=>b.id==='ael-22').city,'Clarksville');
 assert.equal(clean.counties.features.filter(f=>f.properties.geoid.startsWith('35')).length,33);
 assert(!clean.bases.some(b=>/GFL 007|GFL 032|GFL 066/.test(b.name)));
-const total=clean.bases.length,markerTotal=total-9,countyTotal=clean.counties.features.length;
+const total=clean.bases.length,markerTotal=total-11,countyTotal=clean.counties.features.length;
 assert(!clean.bases.some(b=>b.id==='mt-alpine'||(b.state==='TX'&&/Alpine/i.test(b.name))));
 assert.equal(clean.radiusMeters,138900);
 assert.deepEqual(clean.counties.features.filter(f=>f.properties.geoid.startsWith('48')),full.counties.features);
@@ -229,7 +234,7 @@ assert.deepEqual(clean.texas,full.texas);
 for(const b of clean.bases){
   assert(Object.keys(b).every(k=>fields.includes(k)));
   const original=full.bases.find(x=>x.id===b.id);
-  if(!['OK','NM','AR','KS','LA','TN','MS','AL','CO','WY','MN','WI','MI','OH','GA','FL','SC','NC','VA','WV','KY','IN','IL','MO','IA','NE','ID','UT','AZ','NV','CA','OR'].includes(b.state)){
+  if(!['OK','NM','AR','KS','LA','TN','MS','AL','CO','WY','MN','WI','MI','OH','GA','FL','SC','NC','VA','WV','KY','IN','IL','MO','IA','NE','ID','UT','AZ','NV','CA','OR','AK'].includes(b.state)){
     assert.equal(original.status,'Publicly supported');
     for(const [k,v] of Object.entries(b))assert.deepEqual(v,original[k]);
   }
@@ -249,7 +254,7 @@ assert(!/"(?:phone|roster|sources|confirmation|reviewItems|note)"\s*:/.test(JSON
     assert.equal(await page.locator('.base-marker').count(),markerTotal);
     assert.equal(await page.locator('.county').count(),countyTotal);
     assert.equal(await page.locator('.radius').count(),total);
-    for(const [group,aircraft,labels] of [['bend-airport','mixed',['Med-Trans 227','Med-Trans 228']],['klamath-airport','mixed',['Med-Trans 247','Med-Trans 248']],['redding-airport','mixed',['REACH 5 -','REACH 50 -']],['elko-airport','mixed',['REACH 23','REACH 58']],['reno-tahoe','fixed',['REACH 64','REACH 84']],['yuma-airport','mixed',['Flight 47','Flight 219']],['banner-casa-grande','rotor',['BannerAir 4','BannerAir 5']]]){
+    for(const [group,aircraft,labels] of [['anchorage-airport','fixed',['Flight 021','Flight 079']],['kenai-airport','mixed',['Flight 077','Flight 227']],['bend-airport','mixed',['Med-Trans 227','Med-Trans 228']],['klamath-airport','mixed',['Med-Trans 247','Med-Trans 248']],['redding-airport','mixed',['REACH 5 -','REACH 50 -']],['elko-airport','mixed',['REACH 23','REACH 58']],['reno-tahoe','fixed',['REACH 64','REACH 84']],['yuma-airport','mixed',['Flight 47','Flight 219']],['banner-casa-grande','rotor',['BannerAir 4','BannerAir 5']]]){
       const shared=page.locator('.base-marker[data-id="'+group+'-shared"]');
       assert.equal(await shared.getAttribute('data-aircraft'),aircraft);
       await shared.dispatchEvent('click');
@@ -385,9 +390,9 @@ assert(!/"(?:phone|roster|sources|confirmation|reviewItems|note)"\s*:/.test(JSON
       if(output)await page.screenshot({path:path.join(output,`map-only-tooltip-${width}.png`)});
       await page.locator('#search').fill('');
     }
-    for(const state of ['WA','OR','CA','NV','AZ','UT','ID','MT','NE','IA','MO','IL','IN','KY','WV','VA','NC','SC','FL','GA','PA','OH','MI','WI','MN','ND','SD','WY','CO','AL','MS','TN','LA','KS','AR','NM','OK','TX','all']){
+    for(const state of ['AK','WA','OR','CA','NV','AZ','UT','ID','MT','NE','IA','MO','IL','IN','KY','WV','VA','NC','SC','FL','GA','PA','OH','MI','WI','MN','ND','SD','WY','CO','AL','MS','TN','LA','KS','AR','NM','OK','TX','all']){
       await page.locator('#state-view').selectOption(state);
-      assert.equal(await page.locator('#state-note').isVisible(),['SD','ND','PA','GA','FL','SC','NC','VA','WV','KY','IN','IL','MO','IA','NE','MT','ID','UT','AZ','NV','CA','OR','WA'].includes(state));
+      assert.equal(await page.locator('#state-note').isVisible(),['SD','ND','PA','GA','FL','SC','NC','VA','WV','KY','IN','IL','MO','IA','NE','MT','ID','UT','AZ','NV','CA','OR','WA','AK'].includes(state));
       if(state==='MT')assert((await page.locator('#state-note').innerText()).includes('No current in-state'));
       if(state==='NE')assert((await page.locator('#state-note').innerText()).includes('Scottsbluff'));
       if(state==='IA')assert((await page.locator('#state-note').innerText()).includes('Keokuk'));
@@ -415,6 +420,12 @@ assert(!/"(?:phone|roster|sources|confirmation|reviewItems|note)"\s*:/.test(JSON
       if(output)await page.screenshot({path:path.join(output,`state-view-${state}.png`)});
     }
     await page.setViewportSize({width:390,height:844});
+    await page.locator('#state-view').selectOption('AK');
+    assert.equal(await page.locator('.county:visible').count(),30);
+    assert.equal(await page.locator('.base-marker:visible').count(),8);
+    const west=await page.locator('[data-geoid="02016"]').boundingBox();
+    const akFrame=await page.locator('#map').boundingBox();
+    assert(west.width>30&&west.width<akFrame.width*.65&&west.x>=akFrame.x,'Aleutians must fit across the date line');
     await page.locator('#state-view').selectOption('WV');
     await page.waitForTimeout(150);
     const wvBox=await page.locator('.texas-outline').evaluateAll(nodes=>{const r=nodes.find(n=>n.__data__.properties.state==='WV').getBoundingClientRect();return {width:r.width,height:r.height};});

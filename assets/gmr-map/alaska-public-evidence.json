@@ -1,0 +1,243 @@
+{
+  "state": "AK",
+  "checked": "2026-12-12",
+  "baseRecords": 10,
+  "mappedSites": 8,
+  "operators": {
+    "guardian": 10
+  },
+  "bases": [
+    {
+      "id": "gf-ak-21",
+      "operator": "guardian",
+      "name": "Guardian Flight 021 - Anchorage, AK",
+      "city": "Anchorage",
+      "state": "AK",
+      "lat": 61.173106,
+      "lng": -149.9485464,
+      "mode": "Fixed-wing",
+      "locationNote": "Shared Ted Stevens Anchorage International Airport hangar reference. The network lists two fixed-wing operations at one address.",
+      "siteGroup": "anchorage-airport",
+      "county": "02020",
+      "airport": "PANC",
+      "sources": [
+        "https://www.guardianflight.com/services/service-area",
+        "https://www.airmedcarenetwork.com/service-area",
+        "https://info.proservice.com/hubfs/AirMed/AMCN%20Base%20List%2009.21.2026%20-%20AMCN.pdf",
+        "https://npiregistry.cms.hhs.gov/provider-view/1649814724",
+        "https://ourairports.com/airports/PANC/",
+        "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/16/18596/5470",
+        "https://www.globalmedicalresponse.com/news/guardian-flight-alaska-expands-reach-with-new-king-air-350-fleet"
+      ]
+    },
+    {
+      "id": "gf-ak-79",
+      "operator": "guardian",
+      "name": "Guardian Flight 079 Learjet - Anchorage, AK",
+      "city": "Anchorage",
+      "state": "AK",
+      "lat": 61.173106,
+      "lng": -149.9485464,
+      "mode": "Fixed-wing",
+      "locationNote": "Shared Ted Stevens Anchorage International Airport hangar reference. The network lists two fixed-wing operations at one address.",
+      "siteGroup": "anchorage-airport",
+      "county": "02020",
+      "airport": "PANC",
+      "sources": [
+        "https://www.guardianflight.com/services/service-area",
+        "https://www.airmedcarenetwork.com/service-area",
+        "https://info.proservice.com/hubfs/AirMed/AMCN%20Base%20List%2009.21.2026%20-%20AMCN.pdf",
+        "https://npiregistry.cms.hhs.gov/provider-view/1649814724",
+        "https://ourairports.com/airports/PANC/",
+        "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/16/18596/5470",
+        "https://www.globalmedicalresponse.com/news/guardian-flight-alaska-expands-reach-with-new-king-air-350-fleet"
+      ]
+    },
+    {
+      "id": "gf-ak-23",
+      "operator": "guardian",
+      "name": "Guardian Flight 023 - Fairbanks, AK",
+      "city": "Fairbanks",
+      "state": "AK",
+      "lat": 64.8276451,
+      "lng": -147.8483478,
+      "mode": "Fixed-wing",
+      "locationNote": "Approximate Fairbanks International Airport hangar. The network point aligns with the airport facility on Old Airport Way.",
+      "county": "02090",
+      "airport": "PAFA",
+      "sources": [
+        "https://www.guardianflight.com/services/service-area",
+        "https://www.airmedcarenetwork.com/service-area",
+        "https://info.proservice.com/hubfs/AirMed/AMCN%20Base%20List%2009.21.2026%20-%20AMCN.pdf",
+        "https://npiregistry.cms.hhs.gov/provider-view/1518130699",
+        "https://ourairports.com/airports/PAFA/",
+        "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/16/17129/5853"
+      ]
+    },
+    {
+      "id": "gf-ak-24",
+      "operator": "guardian",
+      "name": "Guardian Flight 024 - Juneau, AK",
+      "city": "Juneau",
+      "state": "AK",
+      "lat": 58.357839,
+      "lng": -134.5697571,
+      "mode": "Fixed-wing",
+      "locationNote": "Approximate Juneau International Airport hangar on Livingston Way.",
+      "county": "02110",
+      "airport": "PAJN",
+      "sources": [
+        "https://www.guardianflight.com/services/service-area",
+        "https://www.airmedcarenetwork.com/service-area",
+        "https://info.proservice.com/hubfs/AirMed/AMCN%20Base%20List%2009.21.2026%20-%20AMCN.pdf",
+        "https://npiregistry.cms.hhs.gov/provider-view/1417609686",
+        "https://ourairports.com/airports/PAJN/",
+        "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/16/19615/8270",
+        "https://www.globalmedicalresponse.com/news/guardian-flight-alaska-expands-reach-with-new-king-air-350-fleet"
+      ]
+    },
+    {
+      "id": "gf-ak-25",
+      "operator": "guardian",
+      "name": "Guardian Flight 025 - Ketchikan, AK",
+      "city": "Ketchikan",
+      "state": "AK",
+      "lat": 55.3554106,
+      "lng": -131.7105604,
+      "mode": "Fixed-wing",
+      "locationNote": "Approximate Ketchikan International Airport reference on Gravina Island. The mainland office is across the channel. Exact parking unverified.",
+      "county": "02130",
+      "airport": "PAKT",
+      "sources": [
+        "https://www.guardianflight.com/services/service-area",
+        "https://www.airmedcarenetwork.com/service-area",
+        "https://info.proservice.com/hubfs/AirMed/AMCN%20Base%20List%2009.21.2026%20-%20AMCN.pdf",
+        "https://npiregistry.cms.hhs.gov/provider-view/1538685300",
+        "https://ourairports.com/airports/PAKT/",
+        "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/16/20615/8790",
+        "https://www.globalmedicalresponse.com/news/guardian-flight-alaska-expands-reach-with-new-king-air-350-fleet"
+      ]
+    },
+    {
+      "id": "gf-ak-27",
+      "operator": "guardian",
+      "name": "Guardian Flight 027 - Sitka, AK",
+      "city": "Sitka",
+      "state": "AK",
+      "lat": 57.0550709,
+      "lng": -135.3682941,
+      "mode": "Fixed-wing",
+      "locationNote": "Approximate Sitka Rocky Gutierrez Airport facility on Airport Road.",
+      "county": "02220",
+      "airport": "PASI",
+      "sources": [
+        "https://www.guardianflight.com/services/service-area",
+        "https://www.airmedcarenetwork.com/service-area",
+        "https://info.proservice.com/hubfs/AirMed/AMCN%20Base%20List%2009.21.2026%20-%20AMCN.pdf",
+        "https://npiregistry.cms.hhs.gov/provider-view/1346766128",
+        "https://ourairports.com/airports/PASI/",
+        "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/16/20059/8124",
+        "https://www.globalmedicalresponse.com/news/guardian-flight-alaska-expands-reach-with-new-king-air-350-fleet"
+      ]
+    },
+    {
+      "id": "gf-ak-28",
+      "operator": "guardian",
+      "name": "Guardian Flight 028 - Dillingham, AK",
+      "city": "Dillingham",
+      "state": "AK",
+      "lat": 59.0452463,
+      "lng": -158.5133368,
+      "mode": "Fixed-wing",
+      "locationNote": "Approximate Dillingham Airport hangar area near Airport Road. Public directory pins disagree. Exact hangar unverified.",
+      "county": "02070",
+      "airport": "PADL",
+      "sources": [
+        "https://www.guardianflight.com/services/service-area",
+        "https://www.airmedcarenetwork.com/service-area",
+        "https://info.proservice.com/hubfs/AirMed/AMCN%20Base%20List%2009.21.2026%20-%20AMCN.pdf",
+        "https://npiregistry.cms.hhs.gov/provider-view/1053837823",
+        "https://ourairports.com/airports/PADL/",
+        "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/16/19374/3911"
+      ]
+    },
+    {
+      "id": "gf-ak-56",
+      "operator": "guardian",
+      "name": "Guardian Flight 056 - Deadhorse, AK",
+      "city": "Deadhorse",
+      "state": "AK",
+      "lat": 70.200115,
+      "lng": -148.459704,
+      "mode": "Fixed-wing",
+      "locationNote": "Approximate Deadhorse Airport location. Public directory points differ. Exact hangar unverified.",
+      "county": "02185",
+      "airport": "PASC",
+      "sources": [
+        "https://www.guardianflight.com/services/service-area",
+        "https://www.airmedcarenetwork.com/service-area",
+        "https://info.proservice.com/hubfs/AirMed/AMCN%20Base%20List%2009.21.2026%20-%20AMCN.pdf",
+        "https://npiregistry.cms.hhs.gov/provider-view/1306320882",
+        "https://ourairports.com/airports/PASC/",
+        "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/16/14559/5741"
+      ]
+    },
+    {
+      "id": "gf-ak-77",
+      "operator": "guardian",
+      "name": "Guardian Flight 077 - Kenai, AK",
+      "city": "Kenai",
+      "state": "AK",
+      "lat": 60.5610545,
+      "lng": -151.2518104,
+      "mode": "Fixed-wing",
+      "locationNote": "Approximate Kenai Municipal Airport fixed-wing facility near FBO Road. The helicopter is based nearby.",
+      "siteGroup": "kenai-airport",
+      "county": "02122",
+      "airport": "PAEN",
+      "sources": [
+        "https://www.guardianflight.com/services/service-area",
+        "https://www.airmedcarenetwork.com/service-area",
+        "https://info.proservice.com/hubfs/AirMed/AMCN%20Base%20List%2009.21.2026%20-%20AMCN.pdf",
+        "https://npiregistry.cms.hhs.gov/provider-view/1336848530",
+        "https://ourairports.com/airports/PAEN/",
+        "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/16/18825/5233",
+        "https://www.globalmedicalresponse.com/news/guardian-flight-alaska-now-operating-medical-airplane-in-kenai"
+      ]
+    },
+    {
+      "id": "gf-ak-227",
+      "operator": "guardian",
+      "name": "Guardian Flight 227 - Kenai, AK",
+      "city": "Kenai",
+      "state": "AK",
+      "lat": 60.5634299,
+      "lng": -151.24926965691296,
+      "mode": "Rotor-wing",
+      "locationNote": "Approximate Kenai Municipal Airport helicopter facility near Granite Point Court. Exact pad unverified.",
+      "siteGroup": "kenai-airport",
+      "county": "02122",
+      "airport": "PAEN",
+      "sources": [
+        "https://www.guardianflight.com/services/service-area",
+        "https://www.airmedcarenetwork.com/service-area",
+        "https://info.proservice.com/hubfs/AirMed/AMCN%20Base%20List%2009.21.2026%20-%20AMCN.pdf",
+        "https://npiregistry.cms.hhs.gov/provider-view/1649803099",
+        "https://ourairports.com/airports/PAEN/",
+        "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/16/18824/5233",
+        "https://www.globalmedicalresponse.com/news/guardian-flight-alaska-now-operating-medical-airplane-in-kenai"
+      ]
+    }
+  ],
+  "geography": {
+    "boundarySource": "https://tigerweb.geo.census.gov/arcgis/rest/services/Generalized_ACS2024/State_County/MapServer/11",
+    "closestRotorContact": "Chugach Census Area",
+    "checkSource": "https://tigerweb.geo.census.gov/arcgis/rest/services/TIGERweb/State_County/MapServer/1/query?where=GEOID%3D%2702063%27&outFields=GEOID%2CNAME&outSR=4326&returnGeometry=true&f=geojson",
+    "check": "The nearest boundary point is 138,250 m from the mapped Kenai helicopter and 138,249 m from the alternative network point. Both are inside the 138,900 m radius. This is a narrow edge contact."
+  },
+  "limitations": [
+    "Two Anchorage fixed-wing entries share a facility. The Kenai pin groups two nearby operations with separate circle centers. Only the Kenai helicopter contributes to county-equivalent selection.",
+    "Locations represent airport facilities, not guaranteed parking, availability or service limits. The network and operator directories do not substantiate additional current bases in Kotzebue or Denali.",
+    "Airport features \u00a9 OpenStreetMap contributors, https://www.openstreetmap.org/copyright. Dillingham uses https://www.openstreetmap.org/way/714475961 as an approximate reference."
+  ]
+}

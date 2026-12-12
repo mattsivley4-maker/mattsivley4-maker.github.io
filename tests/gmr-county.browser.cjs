@@ -34,10 +34,12 @@ const root=path.resolve(__dirname,'..');
     if(baseScope)assert(scopeIds.size,'Requested coverage base must exist');
     const checkedRows=stateScope?rows.filter(r=>r.state===stateScope||baseContactCounties.has(r.id)):rows;
     assert(checkedRows.length,'Requested county-test state must exist');
+    const akTitles=await page.evaluate(()=>Object.fromEntries(window.GMR_MAP_ONLY_DATA.counties.features.filter(f=>f.properties.geoid?.startsWith('02')).map(f=>[f.properties.geoid,f.properties.name])));
+    if(stateScope==='AK')await page.locator('#state-view').selectOption('AK');
     for(const row of checkedRows){
       await page.locator(`[data-geoid="${row.id}"]`).dispatchEvent('click');
       assert.equal(await page.locator('.county-selected').getAttribute('data-geoid'),row.id);
-      assert.equal(await page.locator('#selection h2').innerText(),`${row.name} ${((row.state==='VA'&&Number(row.id.slice(2))>=500)||row.id==='29510'||row.id==='32510')?'City':row.state==='LA'?'Parish':'County'}, ${row.state}`);
+      assert.equal(await page.locator('#selection h2').innerText(),row.state==='AK'?akTitles[row.id]+', AK':`${row.name} ${((row.state==='VA'&&Number(row.id.slice(2))>=500)||row.id==='29510'||row.id==='32510')?'City':row.state==='LA'?'Parish':'County'}, ${row.state}`);
       assert.equal(await page.locator('.radius.active').count(),row.matches.length,row.name);
       assert.equal(await page.locator('.radius.county-muted').count(),bases.length-row.matches.length);
       const list=await page.locator('.county-base-list li').evaluateAll(items=>items.map(el=>el.dataset.baseId));
@@ -46,6 +48,12 @@ const root=path.resolve(__dirname,'..');
       assert.equal(await page.locator('.radius.active').evaluateAll(nodes=>nodes.filter(el=>/fixed/i.test(el.__data__.mode)&&!/rotor/i.test(el.__data__.mode)).length),0);
       if(!row.matches.length)assert((await page.locator('#selection').innerText()).includes('No eligible mapped base radius'));
     }
+    assert.deepEqual(rows.filter(r=>r.state==='AK'&&r.matches.length).map(r=>r.id).sort(),['02020','02050','02063','02122','02164','02170']);
+    await page.locator('#state-view').selectOption('AK');
+    await page.locator('[data-geoid="02122"]').dispatchEvent('click');
+    assert.equal(await page.locator('#selection h2').innerText(),'Kenai Peninsula Borough, AK');
+    assert.equal(await page.locator('.county-base-list [data-base-id="gf-ak-227"]').count(),1);
+    assert.equal(await page.locator('.radius.active').count(),1);
     await page.locator('#state-view').selectOption('WA');
     for(const id of ['53011','53015','53039','53041','53049','53059','53067','53069','53077']){
       await page.locator('[data-geoid="'+id+'"]').dispatchEvent('click');

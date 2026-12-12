@@ -10,6 +10,7 @@ County geometry remains limited to the resolution of the source map data.
 import hashlib
 import json
 import math
+import re
 from pathlib import Path
 from pyproj import Geod
 from shapely.geometry import Point, Polygon, MultiPolygon
@@ -99,6 +100,8 @@ def build():
         matches.sort(key=lambda m:(m['distanceMeters'], next(b['name'] for b in data['bases'] if b['id']==m['id'])))
         geoid = props.get('GEOID', props.get('geoid'))
         state = next(s['code'] for s in data.get('reviewedStates',[{'code':'TX','fips':'48'}]) if geoid.startswith(s['fips']))
+        if state == 'AK':
+            name = re.sub(r' (City and Borough|Census Area|Municipality|Borough)$', '', name)
         rows.append({'id':geoid, 'state':state, 'name':name, 'matches':matches})
     result = {'sourceSha256':hashlib.sha256(source).hexdigest(), 'radiusMeters':RADIUS,
               'method':'Minimum WGS84 geodesic distance to county area; interior = 0; edge contact included.',

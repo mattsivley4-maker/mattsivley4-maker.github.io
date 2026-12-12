@@ -1,5 +1,11 @@
 # Texas GMR Air Medical Map
 
+## Map-only Alaska expansion — December 12, 2026
+
+Alaska adds 30 county equivalents and ten Guardian Flight operations at eight airport markers. Anchorage groups two fixed-wing operations. Kenai groups an airplane and a helicopter with distinct circle centers. The helicopter circle touches Anchorage, Bethel, Chugach, Kenai Peninsula, Lake and Peninsula, and Matanuska-Susitna. Only that helicopter contributes to area selections in Alaska.
+
+The regional inset uses a separate projection and scale. Select Alaska to enlarge the state. All 75 NM rings and area contacts use the same WGS84 distances as the mainland. The map now covers 39 reviewed states, 2,960 county equivalents, 362 records and 351 markers. See [Alaska public evidence](alaska-public-evidence.json) for approximate airport references and location uncertainties.
+
 ## Map-only Washington expansion — December 12, 2026
 
 The map now includes all 39 Washington counties. No current GMR air base in Washington was independently verified. The 75 NM circle for Medevac 503 in Hillsboro, Oregon touches nine Washington counties. See [Washington public evidence](washington-public-evidence.json) for the county distances and operator checks.
