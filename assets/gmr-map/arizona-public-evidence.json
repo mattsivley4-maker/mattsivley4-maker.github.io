@@ -1,0 +1,393 @@
+{
+  "state": "AZ",
+  "checked": "2026-12-11",
+  "baseRecords": 16,
+  "mappedSites": 14,
+  "operators": {
+    "guardian": 9,
+    "medtrans": 7
+  },
+  "bases": [
+    {
+      "id": "gf-az-13",
+      "operator": "guardian",
+      "name": "Eagle Air Med / Guardian Flight 13 - Chinle, AZ",
+      "city": "Chinle",
+      "state": "AZ",
+      "lat": 36.1101925,
+      "lng": -109.5766497,
+      "mode": "Fixed-wing",
+      "locationNote": "Approximate Chinle Municipal Airport apron. The network identifies the airport; the in-town listing is not used for aircraft placement.",
+      "county": "04001",
+      "sources": [
+        "https://www.guardianflight.com/services/service-area",
+        "https://www.eagleairmed.com/locations",
+        "https://www.airmedcarenetwork.com/service-area",
+        "https://info.proservice.com/hubfs/AirMed/AMCN%20Base%20List%2009.21.2026%20-%20AMCN.pdf",
+        "https://ourairports.com/airports/KE91/",
+        "https://www.openstreetmap.org/way/156723233",
+        "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/102840/51280"
+      ]
+    },
+    {
+      "id": "gf-az-19",
+      "operator": "guardian",
+      "name": "Eagle Air Med / Guardian Flight 19 - Kayenta, AZ",
+      "city": "Kayenta",
+      "state": "AZ",
+      "lat": 36.7125989,
+      "lng": -110.2340166,
+      "mode": "Fixed-wing",
+      "locationNote": "Approximate Kayenta Airport apron. The network identifies the airfield; exact aircraft parking is unverified.",
+      "county": "04017",
+      "sources": [
+        "https://www.guardianflight.com/services/service-area",
+        "https://www.eagleairmed.com/locations",
+        "https://www.airmedcarenetwork.com/service-area",
+        "https://info.proservice.com/hubfs/AirMed/AMCN%20Base%20List%2009.21.2026%20-%20AMCN.pdf",
+        "https://ourairports.com/airports/K0V7/",
+        "https://www.openstreetmap.org/way/111766918",
+        "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/102295/50802"
+      ]
+    },
+    {
+      "id": "gf-az-64",
+      "operator": "guardian",
+      "name": "Sunrise Air Ambulance / Guardian Flight 64 - Springerville, AZ",
+      "city": "Springerville",
+      "state": "AZ",
+      "lat": 34.1310886,
+      "lng": -109.3077749,
+      "mode": "Fixed-wing",
+      "locationNote": "Approximate Springerville Municipal Airport apron near the terminal. Public directory coordinates differ; assigned hangar unverified.",
+      "county": "04001",
+      "sources": [
+        "https://www.guardianflight.com/services/service-area",
+        "https://www.sunriseairambulance.com/locations",
+        "https://www.airmedcarenetwork.com/service-area",
+        "https://info.proservice.com/hubfs/AirMed/AMCN%20Base%20List%2009.21.2026%20-%20AMCN.pdf",
+        "https://ourairports.com/airports/KD68/",
+        "https://www.openstreetmap.org/way/572933876",
+        "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/104603/51476"
+      ]
+    },
+    {
+      "id": "gf-az-226",
+      "operator": "guardian",
+      "name": "Sunrise Air Ambulance / Guardian Flight 226 - Show Low, AZ",
+      "city": "Show Low",
+      "state": "AZ",
+      "lat": 34.2618846,
+      "lng": -110.0079221,
+      "mode": "Rotor-wing",
+      "locationNote": "Approximate Show Low Regional Airport pad by the listed Airport Loop facility. Other pads exist; routine pad assignment is unverified.",
+      "county": "04017",
+      "sources": [
+        "https://www.guardianflight.com/services/service-area",
+        "https://www.sunriseairambulance.com/locations",
+        "https://www.airmedcarenetwork.com/service-area",
+        "https://info.proservice.com/hubfs/AirMed/AMCN%20Base%20List%2009.21.2026%20-%20AMCN.pdf",
+        "https://npiregistry.cms.hhs.gov/provider-view/1639639354",
+        "https://www.openstreetmap.org/node/13924569947",
+        "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/104487/50966"
+      ]
+    },
+    {
+      "id": "gf-az-229",
+      "operator": "guardian",
+      "name": "AeroCare 3 / Guardian Flight 229 - Parker, AZ",
+      "city": "Parker",
+      "state": "AZ",
+      "lat": 34.1370175,
+      "lng": -114.2849565,
+      "mode": "Rotor-wing",
+      "locationNote": "Approximate La Paz Regional Hospital heliport. The operator identifies Mohave Road. The network lists one Parker operation; the 229 association with this specific pad is provisional.",
+      "county": "04012",
+      "sources": [
+        "https://www.aerocaretransport.com/locations",
+        "https://www.airmedcarenetwork.com/service-area",
+        "https://info.proservice.com/hubfs/AirMed/AMCN%20Base%20List%2009.21.2026%20-%20AMCN.pdf",
+        "https://www.aerocaretransport.com/locations/gfl-007-%28fw%29-%E2%80%93-gallup%2C-nm",
+        "https://www.airnav.com/airport/AZ47",
+        "https://www.openstreetmap.org/way/462680790",
+        "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/104597/47852"
+      ]
+    },
+    {
+      "id": "gf-az-parker4",
+      "operator": "guardian",
+      "name": "AeroCare 4 / Guardian Flight - Parker, AZ",
+      "city": "Parker",
+      "state": "AZ",
+      "lat": 34.15341,
+      "lng": -114.2721,
+      "mode": "Rotor-wing",
+      "locationNote": "Approximate Avi Suquilla Airport facility. AeroCare lists a second Parker helicopter on Airport Road. Separate network listing and routine staging position unverified.",
+      "county": "04012",
+      "sources": [
+        "https://www.aerocaretransport.com/locations",
+        "https://www.publicnow.com/view/D2FF4832E28ABDB7467BAAB9F0B9C23E7F964AD2",
+        "https://www.aerocaretransport.com/locations/gfl-074-%28fw%29-%E2%80%93-las-vegas%2C-nv",
+        "https://critmanatabamessenger.com/articles/news/ribbon-cutting-for-aerocares-new-education-center-at-avi-suquilla-airport/",
+        "https://www.openstreetmap.org/way/164608741",
+        "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/104583/47861"
+      ]
+    },
+    {
+      "id": "gf-az-218",
+      "operator": "guardian",
+      "name": "AeroCare 1 / Guardian Flight 218 - Yuma, AZ",
+      "city": "Yuma",
+      "state": "AZ",
+      "lat": 32.683531,
+      "lng": -114.634296,
+      "mode": "Rotor-wing",
+      "locationNote": "Approximate hospital heliport reference between two mapped pads at Onvida Health. The operator identifies the hospital; exact pad use is unverified.",
+      "county": "04027",
+      "sources": [
+        "https://www.aerocaretransport.com/locations",
+        "https://www.guardianflight.com/services/service-area",
+        "https://info.proservice.com/hubfs/AirMed/AMCN%20Base%20List%2009.21.2026%20-%20AMCN.pdf",
+        "https://ourairports.com/airports/05AZ/",
+        "https://www.openstreetmap.org/way/662225539",
+        "https://www.openstreetmap.org/way/454024621",
+        "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/105865/47597"
+      ]
+    },
+    {
+      "id": "gf-az-219",
+      "operator": "guardian",
+      "name": "AeroCare 2 / Guardian Flight 219 - Yuma, AZ",
+      "city": "Yuma",
+      "state": "AZ",
+      "lat": 32.65392,
+      "lng": -114.62064,
+      "mode": "Rotor-wing",
+      "locationNote": "Approximate Yuma International Airport apron near the West 40th Street facility. Airplane and helicopter share an airport reference; public addresses differ and exact parking is unverified.",
+      "siteGroup": "yuma-airport",
+      "county": "04027",
+      "sources": [
+        "https://www.guardianflight.com/services/service-area",
+        "https://info.proservice.com/hubfs/AirMed/AMCN%20Base%20List%2009.21.2026%20-%20AMCN.pdf",
+        "https://www.aerocaretransport.com/locations",
+        "https://www.aerocaretransport.com/Locations/GFL-047-%28FW%29-%E2%80%93-Yuma%2C-AZ",
+        "https://www.azdhs.gov/documents/preparedness/emergency-medical-services-trauma-system/ambulance/air/provider-listing.pdf",
+        "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/105891/47607"
+      ]
+    },
+    {
+      "id": "gf-az-47",
+      "operator": "guardian",
+      "name": "Yuma Fixed Wing / Guardian Flight 47 - Yuma, AZ",
+      "city": "Yuma",
+      "state": "AZ",
+      "lat": 32.65392,
+      "lng": -114.62064,
+      "mode": "Fixed-wing",
+      "locationNote": "Approximate Yuma International Airport apron near the West 40th Street facility. Airplane and helicopter share an airport reference; public addresses differ and exact parking is unverified.",
+      "siteGroup": "yuma-airport",
+      "county": "04027",
+      "sources": [
+        "https://www.guardianflight.com/services/service-area",
+        "https://info.proservice.com/hubfs/AirMed/AMCN%20Base%20List%2009.21.2026%20-%20AMCN.pdf",
+        "https://www.aerocaretransport.com/locations",
+        "https://www.aerocaretransport.com/Locations/GFL-047-%28FW%29-%E2%80%93-Yuma%2C-AZ",
+        "https://www.azdhs.gov/documents/preparedness/emergency-medical-services-trauma-system/ambulance/air/provider-listing.pdf",
+        "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/105891/47607"
+      ]
+    },
+    {
+      "id": "mt-az-30",
+      "operator": "medtrans",
+      "name": "Arizona Lifeline I / Med-Trans 30 - St. David, AZ",
+      "city": "St. David",
+      "state": "AZ",
+      "lat": 31.8686649,
+      "lng": -110.2088232,
+      "mode": "Rotor-wing",
+      "locationNote": "Approximate Lifeline helicopter pad reference at the East First Avenue facility. Distinct from the fire station heliport.",
+      "county": "04003",
+      "sources": [
+        "https://www.med-trans.net/services/service-area",
+        "https://www.airmedcarenetwork.com/service-area",
+        "https://info.proservice.com/hubfs/AirMed/AMCN%20Base%20List%2009.21.2026%20-%20AMCN.pdf",
+        "https://ourairports.com/airports/US-6655/",
+        "https://www.openstreetmap.org/way/1038104076",
+        "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/106567/50820"
+      ]
+    },
+    {
+      "id": "mt-az-31",
+      "operator": "medtrans",
+      "name": "Arizona Lifeline II / Med-Trans 31 - Douglas, AZ",
+      "city": "Douglas",
+      "state": "AZ",
+      "lat": 31.3449331,
+      "lng": -109.5102942,
+      "mode": "Rotor-wing",
+      "locationNote": "Approximate Douglas Municipal Airport apron near East 10th Street. Exact launch position unverified.",
+      "county": "04003",
+      "sources": [
+        "https://www.med-trans.net/services/service-area",
+        "https://www.airmedcarenetwork.com/service-area",
+        "https://info.proservice.com/hubfs/AirMed/AMCN%20Base%20List%2009.21.2026%20-%20AMCN.pdf",
+        "https://www.douglasaz.gov/DocumentCenter/View/285/Meeting-4-PAC-PDF",
+        "https://www.flightradar24.com/data/aircraft/N862MB",
+        "https://www.openstreetmap.org/way/31520003",
+        "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/107015/51329"
+      ]
+    },
+    {
+      "id": "mt-az-banner-1",
+      "operator": "medtrans",
+      "name": "BannerAir 1 / Med-Trans - Sun City West, AZ",
+      "city": "Sun City West",
+      "state": "AZ",
+      "lat": 33.659335,
+      "lng": -112.373409,
+      "mode": "Rotor-wing",
+      "locationNote": "Approximate Banner Del E. Webb Medical Center heliport reference. Exact aircraft staging is unverified. Med-Trans operates the aircraft for Banner Health.",
+      "county": "04013",
+      "sources": [
+        "https://www.bannerhealth.com/services/emergency/bannerair",
+        "https://www.med-trans.net/services/service-area",
+        "https://www.bannerhealth.com/services/emergency/bannerair/about-bannerair",
+        "https://www.openstreetmap.org/way/771966495",
+        "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/105016/49244"
+      ]
+    },
+    {
+      "id": "mt-az-banner-2",
+      "operator": "medtrans",
+      "name": "BannerAir 2 / Med-Trans - Payson, AZ",
+      "city": "Payson",
+      "state": "AZ",
+      "lat": 34.230494,
+      "lng": -111.3208332,
+      "mode": "Rotor-wing",
+      "locationNote": "Approximate Banner Payson Medical Center heliport reference. Exact aircraft staging is unverified. Med-Trans operates the aircraft for Banner Health.",
+      "county": "04007",
+      "sources": [
+        "https://www.bannerhealth.com/services/emergency/bannerair",
+        "https://www.med-trans.net/services/service-area",
+        "https://www.bannerhealth.com/services/emergency/bannerair/about-bannerair",
+        "https://www.openstreetmap.org/way/462893813",
+        "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/104515/50010"
+      ]
+    },
+    {
+      "id": "mt-az-banner-3",
+      "operator": "medtrans",
+      "name": "BannerAir 3 / Med-Trans - Queen Creek, AZ",
+      "city": "Queen Creek",
+      "state": "AZ",
+      "lat": 33.2157354,
+      "lng": -111.5661592,
+      "mode": "Rotor-wing",
+      "locationNote": "Approximate Banner Ironwood Medical Center heliport reference. Exact aircraft staging is unverified. Med-Trans operates the aircraft for Banner Health.",
+      "county": "04021",
+      "sources": [
+        "https://www.bannerhealth.com/services/emergency/bannerair",
+        "https://www.med-trans.net/services/service-area",
+        "https://www.bannerhealth.com/services/emergency/bannerair/about-bannerair",
+        "https://www.openstreetmap.org/way/414127454",
+        "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/105403/49832"
+      ]
+    },
+    {
+      "id": "mt-az-banner-4",
+      "operator": "medtrans",
+      "name": "BannerAir 4 / Med-Trans - Casa Grande, AZ",
+      "city": "Casa Grande",
+      "state": "AZ",
+      "lat": 32.8817917,
+      "lng": -111.7090927,
+      "mode": "Rotor-wing",
+      "locationNote": "Approximate Banner Casa Grande Medical Center heliport reference. Banner 4 and 5 share the campus. Exact aircraft staging is unverified. Med-Trans operates the aircraft for Banner Health.",
+      "siteGroup": "banner-casa-grande",
+      "county": "04021",
+      "sources": [
+        "https://www.bannerhealth.com/services/emergency/bannerair",
+        "https://www.med-trans.net/services/service-area",
+        "https://www.bannerhealth.com/services/emergency/bannerair/about-bannerair",
+        "https://www.bannerhealth.com/newsroom/press-releases/bannerair-opens-fifth-helicopter-base",
+        "https://www.openstreetmap.org/way/640067385",
+        "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/105694/49727"
+      ]
+    },
+    {
+      "id": "mt-az-banner-5",
+      "operator": "medtrans",
+      "name": "BannerAir 5 / Med-Trans - Casa Grande, AZ",
+      "city": "Casa Grande",
+      "state": "AZ",
+      "lat": 32.8817917,
+      "lng": -111.7090927,
+      "mode": "Rotor-wing",
+      "locationNote": "Approximate Banner Casa Grande Medical Center heliport reference. Banner 4 and 5 share the campus. Exact aircraft staging is unverified. Med-Trans operates the aircraft for Banner Health.",
+      "siteGroup": "banner-casa-grande",
+      "county": "04021",
+      "sources": [
+        "https://www.bannerhealth.com/services/emergency/bannerair",
+        "https://www.med-trans.net/services/service-area",
+        "https://www.bannerhealth.com/services/emergency/bannerair/about-bannerair",
+        "https://www.bannerhealth.com/newsroom/press-releases/bannerair-opens-fifth-helicopter-base",
+        "https://www.openstreetmap.org/way/640067385",
+        "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/105694/49727"
+      ]
+    }
+  ],
+  "geometry": {
+    "source": "https://tigerweb.geo.census.gov/arcgis/rest/services/Generalized_ACS2024/State_County/MapServer",
+    "countyCount": 15,
+    "radiusMeters": 138900,
+    "method": "WGS84 distance to county area. Rings are comparison distances, not a prediction of range, response or membership. County boundaries are generalized."
+  },
+  "inventoryChecks": [
+    "https://www.airmedcarenetwork.com/service-area",
+    "https://info.proservice.com/hubfs/AirMed/AMCN%20Base%20List%2009.21.2026%20-%20AMCN.pdf",
+    "https://www.med-trans.net/services/service-area",
+    "https://www.guardianflight.com/services/service-area",
+    "https://www.bannerhealth.com/services/emergency/bannerair",
+    "https://www.lifeteam.net/services/service-area",
+    "https://www.reachair.com/services/service-area",
+    "https://airmed.com/about-us/our-bases",
+    "https://www.azdhs.gov/documents/preparedness/emergency-medical-services-trauma-system/ambulance/air/licensed-air-ambulance-providers.pdf"
+  ],
+  "unplottedUnresolved": [
+    {
+      "program": "Safford 63 and Show Low fixed-wing 65",
+      "reason": "Operator references persist but current network listings do not corroborate these fixed-wing operations. Only the Show Low helicopter is plotted.",
+      "sources": [
+        "https://www.guardianflight.com/services/service-area",
+        "https://www.sunriseairambulance.com/locations",
+        "https://www.airmedcarenetwork.com/service-area",
+        "https://info.proservice.com/hubfs/AirMed/AMCN%20Base%20List%2009.21.2026%20-%20AMCN.pdf"
+      ]
+    },
+    {
+      "program": "Lifeline III / IV and older Coolidge, Nogales and Casa Grande references",
+      "reason": "Directory title and hospital address conflict. The current Banner Casa Grande programs are mapped separately; no duplicate Lifeline pin.",
+      "sources": [
+        "https://www.med-trans.net/services/service-area",
+        "https://www.airmedcarenetwork.com/service-area",
+        "https://www.bannerhealth.com/services/emergency/bannerair"
+      ]
+    },
+    {
+      "program": "Winslow, Fort Defiance / Window Rock, additional Chinle and Kayenta aircraft",
+      "reason": "Legacy or conflicting references do not establish additional current bases.",
+      "sources": [
+        "https://www.guardianflight.com/services/service-area",
+        "https://www.airmedcarenetwork.com/service-area",
+        "https://info.proservice.com/hubfs/AirMed/AMCN%20Base%20List%2009.21.2026%20-%20AMCN.pdf"
+      ]
+    }
+  ],
+  "limitations": [
+    "This is a GMR operator map, not a network eligibility list. Banner Health confirms Med-Trans operational control. The operator lists two Parker facilities but the network lists one. No separate network number assigned to AeroCare 4.",
+    "Yuma airport and hospital pins use operator facility information over conflicting directory coordinates. The wing classifications follow the public base inventory and Guardian labels, not legacy site URL slugs.",
+    "Mapped airport and hospital references are approximate; imagery does not prove current availability. Adjacent state coverage is incomplete.",
+    "Mapped facilities: \u00a9 OpenStreetMap contributors, https://www.openstreetmap.org/copyright."
+  ]
+}

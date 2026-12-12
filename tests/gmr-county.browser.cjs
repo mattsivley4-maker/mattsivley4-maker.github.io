@@ -15,7 +15,8 @@ const root=path.resolve(__dirname,'..');
     const bases=await page.evaluate(()=>window.GMR_MAP_ONLY_DATA.bases);
     const excluded=new Set(bases.filter(b=>/fixed/i.test(b.mode)&&!/rotor/i.test(b.mode)).map(b=>b.id));
     const baseScope=process.env.COUNTY_TEST_BASE;
-    const baseContactCounties=new Set(baseScope?rows.filter(r=>r.matches.some(m=>m.id===baseScope)).map(r=>r.id):[]);
+    const scopeIds=new Set(bases.filter(base=>base.id===baseScope||base.state===baseScope).map(base=>base.id));
+    const baseContactCounties=new Set(rows.filter(row=>row.matches.some(match=>scopeIds.has(match.id))).map(row=>row.id));
     for(const row of rows)row.matches=row.matches.filter(m=>!excluded.has(m.id));
     // Use the state view for an actual pointer hit: regional expansion can make
     // small counties narrower than nearby base markers at the default extent.
@@ -30,7 +31,7 @@ const root=path.resolve(__dirname,'..');
     // A state scope is used only after independent preservation checks for
     // all prior base, geometry and coverage records. Default still checks all.
     const stateScope=process.env.COUNTY_TEST_STATE;
-    if(baseScope)assert(bases.some(b=>b.id===baseScope),'Requested coverage base must exist');
+    if(baseScope)assert(scopeIds.size,'Requested coverage base must exist');
     const checkedRows=stateScope?rows.filter(r=>r.state===stateScope||baseContactCounties.has(r.id)):rows;
     assert(checkedRows.length,'Requested county-test state must exist');
     for(const row of checkedRows){
@@ -44,6 +45,13 @@ const root=path.resolve(__dirname,'..');
       assert((await page.locator('.county-base-list a').count())<=row.matches.length);
       assert.equal(await page.locator('.radius.active').evaluateAll(nodes=>nodes.filter(el=>/fixed/i.test(el.__data__.mode)&&!/rotor/i.test(el.__data__.mode)).length),0);
       if(!row.matches.length)assert((await page.locator('#selection').innerText()).includes('No eligible mapped base radius'));
+    }
+    await page.locator('#state-view').selectOption('AZ');
+    for(const [county,include,exclude] of [['04027',['gf-az-218','gf-az-219'],['gf-az-47']],['04021',['mt-az-banner-4','mt-az-banner-5'],[]],['04012',['gf-az-229','gf-az-parker4'],[]]]){
+      await page.locator('[data-geoid="'+county+'"]').dispatchEvent('click');
+      const active=await page.locator('.radius.active').evaluateAll(nodes=>nodes.map(node=>node.__data__.id));
+      for(const id of include)assert(active.includes(id),id);
+      for(const id of exclude)assert(!active.includes(id),id);
     }
     // Utah: Blanding fixed-wing shown on map but never in county results.
     assert.equal(rows.filter(r=>r.state==='UT').length,29);

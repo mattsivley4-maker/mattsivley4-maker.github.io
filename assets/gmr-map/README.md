@@ -1,5 +1,11 @@
 # Texas GMR Air Medical Map
 
+## Map-only Arizona expansion — December 11, 2026
+
+The map includes all 15 Arizona counties and 16 Arizona operations at 14 locations. Banner Health identifies five Med-Trans helicopter operations, including two at Casa Grande. The Yuma airport pin combines fixed-wing and rotor operations. County selections include the rotor operation only. The hospital in Yuma has its own pin. The AeroCare directory lists two Parker locations; a separate network entry for the airport is unverified. See `arizona-public-evidence.json` for sources and location qualifications.
+
+Totals: 34 states, 2,780 county-equivalent areas, 300 base records and 296 markers. The 75 NM rings compare geographic distance, not availability or membership. The map uses approximate facility locations and generalized Census boundaries. The new coverage comparisons include each Arizona base against the prior counties and all 300 bases against the 15 new counties.
+
 ## Map-only Utah expansion — December 11, 2026
 
 Utah adds all 29 counties and one corroborated Eagle Air Med / Guardian Flight 55 fixed-wing base at Blanding Municipal Airport. Totals: 33 reviewed states, 2,765 county-equivalent areas and 284 base records (282 rendered markers). Current operator/network listings, CMS registration and the public August 2026 Blanding council packet corroborate the airport operation. `utah-public-evidence.json` records the public evidence and discrepancies.

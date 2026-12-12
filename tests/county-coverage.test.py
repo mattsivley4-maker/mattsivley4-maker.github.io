@@ -35,8 +35,8 @@ source=(root/'assets/gmr-map/map-only-data.js').read_text(encoding='utf-8')
 data=json.loads(source.split('=',1)[1].strip().removesuffix(';'))
 result=json.loads((root/'assets/gmr-map/county-coverage.js').read_text().split('=',1)[1].strip().removesuffix(';'))
 assert hashlib.sha256(source.encode()).hexdigest()==result['sourceSha256'], 'Rebuild coverage after changing map data'
-assert len(result['counties'])==2765
-assert len({c['id'] for c in result['counties']})==2765
+assert len(result['counties'])==2780
+assert len({c['id'] for c in result['counties']})==2780
 assert all(not c['name'].endswith((' County',' Parish')) for c in result['counties'])
 lookup={c['id']:c for c in result['counties']}
 polygons=[(f['properties'].get('GEOID',f['properties'].get('geoid')),coverage.prepare(f['geometry'])[1]) for f in data['counties']['features']]
@@ -44,6 +44,7 @@ polygons=[(f['properties'].get('GEOID',f['properties'].get('geoid')),coverage.pr
 # coverage records have been independently verified. Default remains all pairs.
 parser=argparse.ArgumentParser()
 parser.add_argument('--state')
+parser.add_argument('--base-state', help='Only check bases located in this state against the selected counties.')
 parser.add_argument('--base-shard', help='Optional zero-based shard i/n; union all n shards for a full comparison.')
 args=parser.parse_args()
 if args.state:
@@ -51,6 +52,9 @@ if args.state:
     polygons=[p for p in polygons if p[0].startswith(fips)]
     assert polygons
 checked_bases=data['bases']
+if args.base_state:
+    checked_bases=[base for base in checked_bases if base['state']==args.base_state]
+    assert checked_bases
 if args.base_shard:
     try:
         shard, count = map(int,args.base_shard.split('/'))
