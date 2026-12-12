@@ -1,0 +1,150 @@
+{
+  "checked": "2026-12-11",
+  "state": "UT",
+  "mappedSites": 1,
+  "operators": {
+    "guardian": 1
+  },
+  "bases": [
+    {
+      "id": "gf-ut-55",
+      "name": "Eagle Air Med / Guardian Flight 55 - Blanding, UT",
+      "mode": "Fixed-wing",
+      "lat": 37.5810912,
+      "lng": -109.481799,
+      "locationNote": "Approximate Blanding Municipal Airport apron reference from the public network locator, cross-checked against airport mapping and georeferenced imagery. Current operator listings and 2026 city records corroborate the airport operation and hangar lease. The exact routine aircraft parking position or assigned launch hangar is not independently established. Fixed-wing only; excluded from county selections. The uniform 75 NM circle is a map comparison distance, not the aircraft flight range or an availability guarantee.",
+      "sources": [
+        {
+          "url": "https://www.guardianflight.com/services/service-area",
+          "purpose": "Current operator directory identifies GFL 055 in Blanding."
+        },
+        {
+          "url": "https://www.eagleairmed.com/locations/gfl-055-%28fw%29-%E2%80%93-blanding%2C-ut",
+          "purpose": "Official fixed-wing base detail at 212 West Freedom Way; Eagle Air Med is a Guardian/GMR program."
+        },
+        {
+          "url": "https://www.airmedcarenetwork.com/service-area",
+          "purpose": "Current network identifies Blanding Fixed Wing; selected approximate airport-apron coordinate."
+        },
+        {
+          "url": "https://info.proservice.com/hubfs/AirMed/AMCN%20Base%20List%2009.21.2026%20-%20AMCN.pdf",
+          "purpose": "Public September inventory corroborates base 055, Eagle Air Med, Blanding UT, fixed wing. UT Lifestar rows elsewhere in this file are Tennessee programs, not Utah locations."
+        },
+        {
+          "url": "https://npiregistry.cms.hhs.gov/provider-view/1659850832",
+          "purpose": "Public Guardian/Eagle Air Med facility registration supports the Blanding address, not aircraft parking precision."
+        },
+        {
+          "url": "https://www.utah.gov/pmn/files/1478989.pdf",
+          "purpose": "August 25, 2026 municipal packet: pages 3, 4 and 17 discuss the Guardian/GMR airport hangar; receipts record 2025 and 2026 hangar rental. This is a public municipal document."
+        },
+        {
+          "url": "https://sjrnews.com/node/43447",
+          "purpose": "Historical 2018 report identifies the planned King Air base and existing maintenance operation at Blanding Municipal Airport; current listing and municipal evidence corroborate continued airport presence."
+        },
+        {
+          "url": "https://www.airnav.com/airport/BDG",
+          "purpose": "FAA-derived airport identification and reference coordinate; airport reference is not a hangar location."
+        },
+        {
+          "url": "https://www.openstreetmap.org/way/65240133",
+          "purpose": "Mapped airport apron supports facility context."
+        },
+        {
+          "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/101502/51349",
+          "purpose": "Inspected georeferenced imagery shows selected network point at the airport apron; not real-time operations evidence."
+        }
+      ]
+    }
+  ],
+  "finding": "One corroborated Utah GMR launch base: Eagle Air Med / Guardian Flight 55 fixed-wing at Blanding Municipal Airport. No current in-state GMR rotor base independently corroborated. Fixed-only base excluded from county-click results.",
+  "inventoryChecks": [
+    {
+      "url": "https://www.guardianflight.com/services/service-area",
+      "purpose": "One current Utah entry."
+    },
+    {
+      "url": "https://www.airmedcarenetwork.com/service-area",
+      "purpose": "One Utah fixed-wing entry."
+    },
+    {
+      "url": "https://www.lifeteam.net/services/service-area",
+      "purpose": "No Utah entry in current dataset."
+    },
+    {
+      "url": "https://www.med-trans.net/services/service-area",
+      "purpose": "No Utah entry in current dataset."
+    },
+    {
+      "url": "https://www.reachair.com/services/service-area",
+      "purpose": "No Utah entry in current dataset."
+    },
+    {
+      "url": "https://airmed.com/about-us/our-bases",
+      "purpose": "No permanent Utah AirMed International base listed; floating aircraft do not establish a permanent launch location."
+    }
+  ],
+  "unplottedUnresolved": [
+    {
+      "program": "Legacy MountainStar AirCare at Payson and Ogden",
+      "reason": "CMS records remain searchable, but current Guardian and AMCN directories and the public September inventory do not corroborate current launch bases. Registry status alone does not establish ongoing flight operations; no pins added and no public closure date asserted.",
+      "sources": [
+        "https://npiregistry.cms.hhs.gov/provider-view/1801312624",
+        "https://npiregistry.cms.hhs.gov/provider-view/1649796467",
+        "https://www.guardianflight.com/services/service-area",
+        "https://www.airmedcarenetwork.com/service-area",
+        "https://info.proservice.com/hubfs/AirMed/AMCN%20Base%20List%2009.21.2026%20-%20AMCN.pdf"
+      ]
+    },
+    {
+      "program": "Historical Price / MountainStar references",
+      "reason": "Historical operator references do not independently corroborate a current launch base. Absent from the current operator/network inventory; remains unplotted without a newly asserted public closure date.",
+      "sources": [
+        "https://utahtrauma.org/publicResources/documents/2020Addendum_000.pdf",
+        "https://www.guardianflight.com/services/service-area",
+        "https://www.airmedcarenetwork.com/service-area"
+      ]
+    },
+    {
+      "program": "South Jordan corporate registrations and REACH transport claims",
+      "reason": "Corporate addresses and claims for transporting Utah patients do not establish a based aircraft. No corresponding current Utah launch location independently corroborated.",
+      "sources": [
+        "https://npiregistry.cms.hhs.gov/provider-view/1003206400",
+        "https://npiregistry.cms.hhs.gov/provider-view/1114497922",
+        "https://bemsp.utah.gov/wp-content/uploads/2025/12/2024AirAmbulanceReportFINAL-1.pdf",
+        "https://www.reachair.com/services/service-area"
+      ]
+    }
+  ],
+  "exclusions": [
+    {
+      "program": "University of Utah AirMed",
+      "reason": "Separate university/Metro Aviation program, not AirMed International.",
+      "sources": [
+        "https://www.metroaviation.com/2016/12/14/university-of-utah-airmed-joins-metro-aviation-family/",
+        "https://www.metroaviation.com/premier-provider-for-university-hospitals/"
+      ]
+    },
+    {
+      "program": "Classic Air Medical / Intermountain Life Flight",
+      "reason": "Separate Intermountain services; not GMR merely because they serve the same region.",
+      "sources": [
+        "https://news.intermountainhealth.org/intermountain-strengthens-its-air-medical-telehealth-and-rural-health-services-with-agreement-to-acquire-classic-air-medical/",
+        "https://www.eurekacountynv.gov/media/bgdpisuz/eureka-county-ems-rfp.pdf"
+      ]
+    }
+  ],
+  "geometry": {
+    "sourceUrl": "https://tigerweb.geo.census.gov/arcgis/rest/services/Generalized_ACS2024/State_County/MapServer",
+    "countyCount": 29,
+    "source": "US Census Generalized ACS 2024, 500K county geometry",
+    "radiusMeters": 138900,
+    "method": "WGS84 geodesic rings and minimum geodesic distance to county area."
+  },
+  "limitations": [
+    "Airport operation is corroborated; exact routine aircraft parking or launch-hangar location remains unverified. Pin is an approximate airport-apron reference.",
+    "No current in-state GMR rotor base corroborated does not mean Utah lacks air-medical service. Historical registrations and transport claims are not current launch-site evidence.",
+    "Uniform 75 NM circles are geographic comparison distances, not aircraft range, availability or membership guarantees. Fixed-only operations remain excluded from county selections.",
+    "County boundaries are generalized; approximate pins can affect borderline overlap. Adjacent-state inventory remains incomplete."
+  ]
+}

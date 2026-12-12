@@ -1,5 +1,14 @@
 # Texas GMR Air Medical Map
 
+## Map-only Utah expansion — December 11, 2026
+
+Utah adds all 29 counties and one corroborated Eagle Air Med / Guardian Flight 55 fixed-wing base at Blanding Municipal Airport. Totals: 33 reviewed states, 2,765 county-equivalent areas and 284 base records (282 rendered markers). Current operator/network listings, CMS registration and the public August 2026 Blanding council packet corroborate the airport operation. `utah-public-evidence.json` records the public evidence and discrepancies.
+
+The pin uses the network's approximate airport-apron reference, inspected against georeferenced imagery and mapped airport facilities. The exact routine aircraft parking position or assigned launch hangar is not independently established. Older Payson, Ogden and Price references and South Jordan corporate registrations are not plotted without current launch-site corroboration. University of Utah AirMed and Intermountain programs are separate services. No private worksheet notes, phone numbers or personnel are published.
+
+All 283 prior base objects, 2,736 prior county geometries and 774,288 previous county/base results remain unchanged. Independent checks cover all 10,972 unique new combinations. Every new Utah county and prior county contacted by the new base is browser-tested, including exclusion of this fixed-only base from county results. Existing mapped rotor bases can still overlap Utah counties. Rings remain 138,900-meter WGS84 constructions, not aircraft range or availability guarantees. Approximate pins and generalized boundaries limit geographic precision; adjacent-state inventory remains incomplete.
+
+
 ## Map-only Idaho expansion — December 11, 2026
 
 Idaho adds all 44 counties and one corroborated Portneuf Air Rescue / Guardian Flight 233 rotor program at Portneuf Medical Center in Pocatello. Guardian Flight and Med-Trans are partners in one program, not duplicate pins. Totals: 32 reviewed states, 2,736 county-equivalent areas and 283 base records (281 rendered markers). Public evidence is recorded in `idaho-public-evidence.json`.

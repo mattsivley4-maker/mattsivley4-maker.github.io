@@ -14,6 +14,8 @@ const root=path.resolve(__dirname,'..');
     const rows=await page.evaluate(()=>window.GMR_COUNTY_COVERAGE.counties);
     const bases=await page.evaluate(()=>window.GMR_MAP_ONLY_DATA.bases);
     const excluded=new Set(bases.filter(b=>/fixed/i.test(b.mode)&&!/rotor/i.test(b.mode)).map(b=>b.id));
+    const baseScope=process.env.COUNTY_TEST_BASE;
+    const baseContactCounties=new Set(baseScope?rows.filter(r=>r.matches.some(m=>m.id===baseScope)).map(r=>r.id):[]);
     for(const row of rows)row.matches=row.matches.filter(m=>!excluded.has(m.id));
     // Use the state view for an actual pointer hit: regional expansion can make
     // small counties narrower than nearby base markers at the default extent.
@@ -28,9 +30,8 @@ const root=path.resolve(__dirname,'..');
     // A state scope is used only after independent preservation checks for
     // all prior base, geometry and coverage records. Default still checks all.
     const stateScope=process.env.COUNTY_TEST_STATE;
-    const baseScope=process.env.COUNTY_TEST_BASE;
     if(baseScope)assert(bases.some(b=>b.id===baseScope),'Requested coverage base must exist');
-    const checkedRows=stateScope?rows.filter(r=>r.state===stateScope||(baseScope&&r.matches.some(m=>m.id===baseScope))):rows;
+    const checkedRows=stateScope?rows.filter(r=>r.state===stateScope||baseContactCounties.has(r.id)):rows;
     assert(checkedRows.length,'Requested county-test state must exist');
     for(const row of checkedRows){
       await page.locator(`[data-geoid="${row.id}"]`).dispatchEvent('click');
@@ -44,6 +45,14 @@ const root=path.resolve(__dirname,'..');
       assert.equal(await page.locator('.radius.active').evaluateAll(nodes=>nodes.filter(el=>/fixed/i.test(el.__data__.mode)&&!/rotor/i.test(el.__data__.mode)).length),0);
       if(!row.matches.length)assert((await page.locator('#selection').innerText()).includes('No eligible mapped base radius'));
     }
+    // Utah: Blanding fixed-wing shown on map but never in county results.
+    assert.equal(rows.filter(r=>r.state==='UT').length,29);
+    await page.locator('#state-view').selectOption('UT');
+    await page.locator('[data-geoid="49037"]').dispatchEvent('click');
+    assert.equal(await page.locator('.county-base-list [data-base-id="gf-ut-55"]').count(),0);
+    assert(await page.locator('.radius.active').evaluateAll(nodes=>nodes.every(el=>el.__data__.id!=='gf-ut-55')));
+    await page.locator('[data-geoid="49005"]').dispatchEvent('click');
+    assert.equal(await page.locator('.county-base-list [data-base-id="gf-id-233"]').count(),1);
     // Idaho: current hospital rotor in its home county.
     assert.equal(rows.filter(r=>r.state==='ID').length,44);
     await page.locator('#state-view').selectOption('ID');
