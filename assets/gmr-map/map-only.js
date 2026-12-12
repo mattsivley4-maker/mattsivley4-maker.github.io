@@ -6,6 +6,9 @@
   const escape=value=>String(value).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
   const modeText=b=>b.mode==='Air medical'?'Aircraft type not established':b.mode;
   const sharedNames={
+    'hi-phnl':'Honolulu: Guardian Flight 034 + REACH 87',
+    'hi-phli':'Lihue: Guardian Flight 036 + REACH 88',
+    'hi-phog':'Kahului: Guardian Flight 054 + REACH 48',
     'anchorage-airport':'Anchorage: Guardian Flight 021 + 079',
     'kenai-airport':'Kenai: Guardian Flight 077 + 227',
     'bend-airport':'Bend Municipal Airport: AirLink I + II',
@@ -40,7 +43,7 @@
   const countyName=f=>countyState(f)==='AK'?f.properties.name.replace(alaskaSuffix,''):countyId(f)==='32510'?'Carson':(f.properties.NAME || f.properties.name).replace(/ (County|Parish)$/,'');
   const countyUnit=(state,id)=>state==='AK'?alaskaUnits.get(id):((state==='VA'&&Number(id?.slice(2))>=500)||id==='29510'||id==='32510')?'City':state==='LA'?'Parish':'County';
   const countyId=f=>f.properties.GEOID || f.properties.geoid;
-  const stateNotes={AK:'Eight airports, nine fixed-wing operations and one helicopter. Area selections show only the Kenai helicopter. Airport positions are approximate.',WA:'No current GMR flight base was verified in Washington. The 75 NM circle from Medevac 503 in Hillsboro, Oregon touches nine counties. Other providers operate in Washington.',OR:'Oregon includes five helicopters and three airplanes at six mapped locations. The Bend helicopter uses a provisional airport location. Bend and Klamath Falls each share one pin. County results include only their helicopters.',CA:'California includes 30 helicopter and six airplane operations. REACH 5 and 50 share a Redding airport pin. Airport and hospital references are approximate. County results exclude fixed-wing-only operations. Oregon overlaps are included.',NV:'Nevada includes 16 counties and Carson City. Elko shares one airport pin for helicopter and airplane operations. Reno–Tahoe has two airplanes and Reno–Stead has a helicopter. Las Vegas marks a registered office. Exact staging and neighboring-state coverage remain uncertain.',AZ:'Arizona includes Med-Trans and Guardian Flight programs. BannerAir 4 and 5 share a Casa Grande pin. Yuma airport combines a helicopter and an airplane. Parker staging is approximate; only one Parker base appears in the network directory. County results include rotor operations only.',UT:'One corroborated Eagle Air Med / Guardian Flight fixed-wing base at Blanding Municipal Airport, using an approximate airport-apron reference; exact routine aircraft parking is unverified. No current in-state GMR rotor base independently corroborated. Fixed-only operations are excluded from county selections. Legacy MountainStar references remain unplotted; adjacent-state review is incomplete.',ID:'One corroborated Portneuf Air Rescue rotor program in Pocatello, operated through the Guardian Flight / Med-Trans partnership. The pin uses an approximate mapped helipad reference on the current hospital campus; an older ID64 coordinate points to a different site and is not used. Adjacent-state review is incomplete.',MT:'No current in-state GMR air base was independently corroborated. County results show overlap from currently mapped neighboring rotor/mixed bases. Legacy Butte and Sidney references remain unplotted; this does not mean Montana lacks air-medical service. Adjacent-state review is incomplete.',NE:'Two corroborated Air Link operations at Scottsbluff: a Med-Trans helicopter on the hospital campus and a Guardian Flight airplane at the regional airport. Pins use approximate ground-pad and airport references; exact routine pad and airplane hangar remain unverified. Fixed-only operations are excluded from county selections. Adjacent-state review is incomplete.',IA:'Three publicly corroborated rotor programs: Air Evac 59 at Keokuk, Wings Air Rescue at Sioux City and LifeGuard at Cedar Rapids. Keokuk uses an approximate approved airport lease-site reference; exact launch-pad position remains unverified. Clarinda remains unplotted. Adjacent-state review is incomplete.',MO:'Eleven publicly corroborated Air Evac rotor bases, including four MU Health programs. Sullivan remains unplotted because current operation is unresolved. Salem public addresses conflict; Osage Beach pad choice remains qualified. Adjacent-state review is incomplete.',IL:'Twelve publicly corroborated rotor programs at eleven locations. Air Evac 11 and 172 share Joint Base Jefferson. Exact hangar or staging positions at Mount Vernon, Mattoon, Raleigh and Watson remain unresolved; these references are approximate. Decatur is excluded following its announced closure. Adjacent-state review is incomplete.',IN:'Six publicly corroborated Air Evac-operated rotor sites, including Lutheran Air 1, 2 and 3. Portland and Wabash airport apron references are approximate; exact assigned hangars remain unresolved. Knox public street numbers differ. Adjacent-state review is incomplete.',KY:'Nineteen publicly corroborated Air Evac sites. Legacy Jenkins / Wings III is not duplicated; HEART at Norton is already mapped. Airport facility references are approximate where exact hangars remain unresolved. Adjacent-state review is incomplete.',WV:'Three publicly corroborated Air Evac sites. New Martinsville / AEL 78 remains unplotted because current operations are not independently corroborated. Pad references are approximate; adjacent-state review is incomplete.',VA:'Approximate airport and hospital references are labeled; exact hangars and several routine staging positions remain unresolved. Older Marion and Dinwiddie locations are not duplicated. Adjacent-state review is incomplete.',NC:'Laurinburg uses a qualified hospital heliport reference; exact current staging is unresolved. Andrews uses an approximate airport facility reference. Former Salisbury GMR service is excluded. Adjacent-state review is incomplete.',SC:'Approximate airport and hospital references are labeled. Orangeburg routine pad and several aircraft parking positions remain unresolved. Conflicting Greenville listings remain unplotted. Adjacent-state review is incomplete.',FL:'Approximate airport and hospital-facility references are labeled. Pierson hangar and several routine aircraft parking positions remain unverified. Conflicting legacy listings remain unplotted.',GA:'Approximate airport and temporary-facility references are labeled. Unverified listings in Augusta, Elberton and Greensboro remain unplotted. Adjacent-state review is incomplete.',PA:'No current in-state GMR bases verified in Pennsylvania. Legacy Mid-Atlantic listing is unverified. Neighboring-state review remains incomplete.',SD:'No current in-state GMR bases verified in South Dakota. Neighboring-state review remains incomplete.',ND:'Williston fixed-wing launch location unresolved; pending bases excluded. Neighboring-state review remains incomplete.'};
+  const stateNotes={HI:'Six airports, four helicopters and five airplanes. Airport locations are approximate. The Lihue helicopter pad is unverified. County results include only helicopters.',AK:'Eight airports, nine fixed-wing operations and one helicopter. Area selections show only the Kenai helicopter. Airport positions are approximate.',WA:'No current GMR flight base was verified in Washington. The 75 NM circle from Medevac 503 in Hillsboro, Oregon touches nine counties. Other providers operate in Washington.',OR:'Oregon includes five helicopters and three airplanes at six mapped locations. The Bend helicopter uses a provisional airport location. Bend and Klamath Falls each share one pin. County results include only their helicopters.',CA:'California includes 30 helicopter and six airplane operations. REACH 5 and 50 share a Redding airport pin. Airport and hospital references are approximate. County results exclude fixed-wing-only operations. Oregon overlaps are included.',NV:'Nevada includes 16 counties and Carson City. Elko shares one airport pin for helicopter and airplane operations. Reno–Tahoe has two airplanes and Reno–Stead has a helicopter. Las Vegas marks a registered office. Exact staging and neighboring-state coverage remain uncertain.',AZ:'Arizona includes Med-Trans and Guardian Flight programs. BannerAir 4 and 5 share a Casa Grande pin. Yuma airport combines a helicopter and an airplane. Parker staging is approximate; only one Parker base appears in the network directory. County results include rotor operations only.',UT:'One corroborated Eagle Air Med / Guardian Flight fixed-wing base at Blanding Municipal Airport, using an approximate airport-apron reference; exact routine aircraft parking is unverified. No current in-state GMR rotor base independently corroborated. Fixed-only operations are excluded from county selections. Legacy MountainStar references remain unplotted; adjacent-state review is incomplete.',ID:'One corroborated Portneuf Air Rescue rotor program in Pocatello, operated through the Guardian Flight / Med-Trans partnership. The pin uses an approximate mapped helipad reference on the current hospital campus; an older ID64 coordinate points to a different site and is not used. Adjacent-state review is incomplete.',MT:'No current in-state GMR air base was independently corroborated. County results show overlap from currently mapped neighboring rotor/mixed bases. Legacy Butte and Sidney references remain unplotted; this does not mean Montana lacks air-medical service. Adjacent-state review is incomplete.',NE:'Two corroborated Air Link operations at Scottsbluff: a Med-Trans helicopter on the hospital campus and a Guardian Flight airplane at the regional airport. Pins use approximate ground-pad and airport references; exact routine pad and airplane hangar remain unverified. Fixed-only operations are excluded from county selections. Adjacent-state review is incomplete.',IA:'Three publicly corroborated rotor programs: Air Evac 59 at Keokuk, Wings Air Rescue at Sioux City and LifeGuard at Cedar Rapids. Keokuk uses an approximate approved airport lease-site reference; exact launch-pad position remains unverified. Clarinda remains unplotted. Adjacent-state review is incomplete.',MO:'Eleven publicly corroborated Air Evac rotor bases, including four MU Health programs. Sullivan remains unplotted because current operation is unresolved. Salem public addresses conflict; Osage Beach pad choice remains qualified. Adjacent-state review is incomplete.',IL:'Twelve publicly corroborated rotor programs at eleven locations. Air Evac 11 and 172 share Joint Base Jefferson. Exact hangar or staging positions at Mount Vernon, Mattoon, Raleigh and Watson remain unresolved; these references are approximate. Decatur is excluded following its announced closure. Adjacent-state review is incomplete.',IN:'Six publicly corroborated Air Evac-operated rotor sites, including Lutheran Air 1, 2 and 3. Portland and Wabash airport apron references are approximate; exact assigned hangars remain unresolved. Knox public street numbers differ. Adjacent-state review is incomplete.',KY:'Nineteen publicly corroborated Air Evac sites. Legacy Jenkins / Wings III is not duplicated; HEART at Norton is already mapped. Airport facility references are approximate where exact hangars remain unresolved. Adjacent-state review is incomplete.',WV:'Three publicly corroborated Air Evac sites. New Martinsville / AEL 78 remains unplotted because current operations are not independently corroborated. Pad references are approximate; adjacent-state review is incomplete.',VA:'Approximate airport and hospital references are labeled; exact hangars and several routine staging positions remain unresolved. Older Marion and Dinwiddie locations are not duplicated. Adjacent-state review is incomplete.',NC:'Laurinburg uses a qualified hospital heliport reference; exact current staging is unresolved. Andrews uses an approximate airport facility reference. Former Salisbury GMR service is excluded. Adjacent-state review is incomplete.',SC:'Approximate airport and hospital references are labeled. Orangeburg routine pad and several aircraft parking positions remain unresolved. Conflicting Greenville listings remain unplotted. Adjacent-state review is incomplete.',FL:'Approximate airport and hospital-facility references are labeled. Pierson hangar and several routine aircraft parking positions remain unverified. Conflicting legacy listings remain unplotted.',GA:'Approximate airport and temporary-facility references are labeled. Unverified listings in Augusta, Elberton and Greensboro remain unplotted. Adjacent-state review is incomplete.',PA:'No current in-state GMR bases verified in Pennsylvania. Legacy Mid-Atlantic listing is unverified. Neighboring-state review remains incomplete.',SD:'No current in-state GMR bases verified in South Dakota. Neighboring-state review remains incomplete.',ND:'Williston fixed-wing launch location unresolved; pending bases excluded. Neighboring-state review remains incomplete.'};
   const countyState=f=>data.reviewedStates.find(s=>countyId(f).startsWith(s.fips))?.code || '';
   const countyEligibleIds=new Set(data.bases.filter(b=>!/fixed/i.test(b.mode)||/rotor/i.test(b.mode)).map(b=>b.id));
   const countyCoverage=new Map(window.GMR_COUNTY_COVERAGE.counties.map(c=>[c.id,{...c,matches:c.matches.filter(m=>countyEligibleIds.has(m.id))}]));
@@ -49,15 +52,37 @@
   const feature=f=>({...f,geometry:{...f.geometry,coordinates:f.geometry.type==='MultiPolygon'?f.geometry.coordinates.map(orient):orient(f.geometry.coordinates)}});
   const counties=data.counties.features.map(feature),texas=(data.states || data.texas).features.map(feature);
   // Alaska spans both sides of the date line. Fit its land and geodesic rings together.
-  const extentFor=ak=>({type:'FeatureCollection',features:[...texas.filter(f=>(f.properties.state==='AK')===ak),...data.bases.filter(b=>(b.state==='AK')===ak).map(b=>({type:'Feature',geometry:b.circle}))]});
-  const extent=extentFor(false),akExtent=extentFor(true);
+  const regionFor=state=>state==='AK'||state==='HI'?state:'mainland';
+  const extentFor=region=>({type:'FeatureCollection',features:[...texas.filter(f=>regionFor(f.properties.state)===region),...data.bases.filter(b=>regionFor(b.state)===region).map(b=>({type:'Feature',geometry:b.circle}))]});
+  const extent=extentFor('mainland'),akExtent=extentFor('AK');
+  // Honolulu County includes the remote Northwestern Hawaiian Islands.
+  // Separate only the display geometry. County selection uses the entire county.
+  const hiParts=new Map();
+  for(const f of [...counties.filter(f=>countyState(f)==='HI'),...texas.filter(f=>f.properties.state==='HI')]){
+    const g=f.geometry,polys=g.type==='Polygon'?[g.coordinates]:g.coordinates;
+    const part=remote=>({type:'MultiPolygon',coordinates:polys.filter(p=>(p[0][0][0]<-161)===remote)});
+    hiParts.set(f,[part(false),part(true)]);
+  }
+  const hiOutline=texas.find(f=>f.properties.state==='HI');
+  const [islands,northwest]=hiParts.get(hiOutline);
+  const hiRings=new Set(data.bases.filter(b=>b.state==='HI').map(b=>b.circle));
+  const hiExtent={type:'GeometryCollection',geometries:[islands,...hiRings]};
   const akShapes=new Set([...counties.filter(f=>countyState(f)==='AK'),...texas.filter(f=>f.properties.state==='AK'),...data.bases.filter(b=>b.state==='AK').map(b=>b.circle)]);
   const mainland=d3.geoConicConformal().parallels([27.5,35]).rotate([100,0]);
   const alaska=d3.geoConicConformal().parallels([55,65]).rotate([154,0]);
   const lowerPath=d3.geoPath(mainland),akPath=d3.geoPath(alaska),svg=d3.select('#map');
-  const projection=point=>(point[1]>50?alaska:mainland)(point);
-  const path=shape=>(akShapes.has(shape)?akPath:lowerPath)(shape);
-  path.centroid=shape=>(akShapes.has(shape)?akPath:lowerPath).centroid(shape);
+  const hawaii=d3.geoConicConformal().parallels([19,22]).rotate([157.5,0]);
+  const remote=d3.geoMercator().rotate([170,0]);
+  const hiPath=d3.geoPath(hawaii),remotePath=d3.geoPath(remote);
+  const projection=point=>(point[1]>50?alaska:point[0]<-140?hawaii:mainland)(point);
+  const path=shape=>{
+    if(hiParts.has(shape)){
+      const [local,outer]=hiParts.get(shape);
+      return hiPath(local)+(outer.coordinates.length?remotePath(outer):'');
+    }
+    return (akShapes.has(shape)?akPath:hiRings.has(shape)?hiPath:lowerPath)(shape);
+  };
+  path.centroid=shape=>hiParts.has(shape)?hiPath.centroid(hiParts.get(shape)[0]):(akShapes.has(shape)?akPath:lowerPath).centroid(shape);
   const airplane='M0,-10 C1.1,-10 1.5,-8 1.5,-6 L1.5,-2 L9,2 L9,4 L1.5,2 L1.2,6 L4,8 L4,9 L0,8 L-4,9 L-4,8 L-1.2,6 L-1.5,2 L-9,4 L-9,2 L-1.5,-2 L-1.5,-6 C-1.5,-8 -1.1,-10 0,-10Z';
   const helicopter='M0,-8 C2.7,-8 3,-5 2.5,-2 L1.4,2 L.8,7 L3.5,8 L3.5,9 L0,8.5 L-3.5,9 L-3.5,8 L-.8,7 L-1.4,2 L-2.5,-2 C-3,-5 -2.7,-8 0,-8Z M-9,-3 L9,-3 M-6.5,-9 L6.5,3';
   svg.append('defs').html(`<clipPath id="glyph-left"><rect x="-11" y="-12" width="11" height="24"/></clipPath><clipPath id="glyph-right"><rect x="0" y="-12" width="11" height="24"/></clipPath><g id="glyph-fixed"><path d="${airplane}"/></g><g id="glyph-rotor"><path d="${helicopter}"/></g><g id="glyph-mixed"><path d="${helicopter}" clip-path="url(#glyph-left)"/><path d="${airplane}" clip-path="url(#glyph-right)"/></g>`);
@@ -70,7 +95,9 @@
     .on('keydown',(event,f)=>{if(event.key==='Enter'||event.key===' '){event.preventDefault();event.stopPropagation();selectCounty(f);}});
   const boundary=world.append('g').selectAll('path').data(texas).join('path').attr('class','texas-outline');
   const rings=world.append('g');
-  const states=world.append('g').selectAll('text').data([['TEXAS',-100,31],['NEW MEXICO',-104.5,34.8],['OKLAHOMA',-98,35.6],['LOUISIANA',-92.3,31.2],['ARKANSAS',-93.2,34.7],['KANSAS',-98.3,38.5],['TENNESSEE',-86.3,35.85],['MISSISSIPPI',-89.7,32.5],['ALABAMA',-86.8,32.7],['COLORADO',-105.5,39.0],['WYOMING',-107.5,43.0],['SOUTH DAKOTA',-100.0,44.5],['NORTH DAKOTA',-100.5,47.5],['MINNESOTA',-94.5,46.0],['WISCONSIN',-89.8,44.5],['MICHIGAN',-84.8,43.7],['OHIO',-82.8,40.2],['PENNSYLVANIA',-77.8,40.9],['GEORGIA',-83.5,32.6],['FLORIDA',-81.6,27.4],['SOUTH CAROLINA',-80.8,33.8],['NORTH CAROLINA',-79.6,35.6],['VIRGINIA',-79.2,37.5],['WEST VIRGINIA',-80.6,38.7],['KENTUCKY',-85.2,37.6],['INDIANA',-86.1,39.9],['ILLINOIS',-89.2,40.0],['MISSOURI',-92.6,38.5],['IOWA',-93.5,42.1],['NEBRASKA',-99.8,41.5],['MONTANA',-109.6,47.0],['IDAHO',-114.5,44.2],['UTAH',-111.7,39.2],['ARIZONA',-111.9,34.3],['NEVADA',-116.65,39.3],['CALIFORNIA',-119.7,36.8],['OREGON',-120.5,44.1],['WASHINGTON',-120.5,47.43],['ALASKA',-155.2,65.5]]).join('text').attr('class','state-label').attr('text-anchor','middle').text(d=>d[0]);
+  const states=world.append('g').selectAll('text').data([['TEXAS',-100,31],['NEW MEXICO',-104.5,34.8],['OKLAHOMA',-98,35.6],['LOUISIANA',-92.3,31.2],['ARKANSAS',-93.2,34.7],['KANSAS',-98.3,38.5],['TENNESSEE',-86.3,35.85],['MISSISSIPPI',-89.7,32.5],['ALABAMA',-86.8,32.7],['COLORADO',-105.5,39.0],['WYOMING',-107.5,43.0],['SOUTH DAKOTA',-100.0,44.5],['NORTH DAKOTA',-100.5,47.5],['MINNESOTA',-94.5,46.0],['WISCONSIN',-89.8,44.5],['MICHIGAN',-84.8,43.7],['OHIO',-82.8,40.2],['PENNSYLVANIA',-77.8,40.9],['GEORGIA',-83.5,32.6],['FLORIDA',-81.6,27.4],['SOUTH CAROLINA',-80.8,33.8],['NORTH CAROLINA',-79.6,35.6],['VIRGINIA',-79.2,37.5],['WEST VIRGINIA',-80.6,38.7],['KENTUCKY',-85.2,37.6],['INDIANA',-86.1,39.9],['ILLINOIS',-89.2,40.0],['MISSOURI',-92.6,38.5],['IOWA',-93.5,42.1],['NEBRASKA',-99.8,41.5],['MONTANA',-109.6,47.0],['IDAHO',-114.5,44.2],['UTAH',-111.7,39.2],['ARIZONA',-111.9,34.3],['NEVADA',-116.65,39.3],['CALIFORNIA',-119.7,36.8],['OREGON',-120.5,44.1],['WASHINGTON',-120.5,47.43],['ALASKA',-155.2,65.5],['HAWAII',-159.2,19.2]]).join('text').attr('class','state-label').attr('text-anchor','middle').text(d=>d[0]);
+  const outerFrame=world.insert('rect',':first-child').attr('fill','white').attr('stroke','#c6d6da').attr('rx',5).attr('pointer-events','none');
+  const outerLabel=world.append('text').attr('text-anchor','middle').attr('class','state-label').text('NW ISLANDS · INSET');
   const markers=world.append('g'),labels=world.append('g');
   const zoom=d3.zoom().scaleExtent([1,14]).on('zoom',event=>{
     scale=event.transform.k;
@@ -129,13 +156,13 @@
     closeFilters();render();
     const matches=selectedCounty.matches;
     const unit=countyUnit(selectedCounty.state,selectedCounty.id).toLowerCase();
-    $('selection-content').innerHTML=`<h2>${escape(selectedCounty.name)} ${countyUnit(selectedCounty.state,selectedCounty.id)}, ${escape(selectedCounty.state)}</h2><p>${matches.length} mapped ${matches.length===1?'base has':'bases have'} a 75 NM radius touching this ${unit}.</p><p class="provenance">Closest to farthest by distance to the nearest point in the ${unit}. Bases inside are 0 NM. ${countyEligibleIds.size} eligible mapped bases checked; mixed rotor/fixed-wing bases included, exclusively fixed-wing operations excluded.</p>${!['TX','AK'].includes(selectedCounty.state)?'<p class="provenance">Adjacent-state inventory is still being expanded. Results cover the bases currently on this map.</p>':''}${stateNotes[selectedCounty.state]?`<p class="provenance">${escape(stateNotes[selectedCounty.state])}</p>`:''}${matches.length?`<ol class="county-base-list">${matches.map(m=>{const b=basesById.get(m.id);return `<li data-base-id="${escape(b.id)}"><strong>${escape(b.name)}</strong><p class="county-distance">${m.distanceMeters===0?`0 NM · Inside ${unit}`:`${(m.distanceMeters/1852).toFixed(2)} NM to ${unit}`}</p><p>${escape(modeText(b))}</p>${socialDetail(b)}</li>`;}).join('')}</ol>`:`<p class="empty">No eligible mapped base radius touches this ${unit}.</p>`}<p class="provenance">Geographic overlap, not guaranteed service availability.</p>`;
+    $('selection-content').innerHTML=`<h2>${escape(selectedCounty.name)} ${countyUnit(selectedCounty.state,selectedCounty.id)}, ${escape(selectedCounty.state)}</h2><p>${matches.length} mapped ${matches.length===1?'base has':'bases have'} a 75 NM radius touching this ${unit}.</p><p class="provenance">Closest to farthest by distance to the nearest point in the ${unit}. Bases inside are 0 NM. ${countyEligibleIds.size} eligible mapped bases checked; mixed rotor/fixed-wing bases included, exclusively fixed-wing operations excluded.</p>${!['TX','AK','HI'].includes(selectedCounty.state)?'<p class="provenance">Adjacent-state inventory is still being expanded. Results cover the bases currently on this map.</p>':''}${stateNotes[selectedCounty.state]?`<p class="provenance">${escape(stateNotes[selectedCounty.state])}</p>`:''}${matches.length?`<ol class="county-base-list">${matches.map(m=>{const b=basesById.get(m.id);return `<li data-base-id="${escape(b.id)}"><strong>${escape(b.name)}</strong><p class="county-distance">${m.distanceMeters===0?`0 NM · Inside ${unit}`:`${(m.distanceMeters/1852).toFixed(2)} NM to ${unit}`}</p><p>${escape(modeText(b))}</p>${socialDetail(b)}</li>`;}).join('')}</ol>`:`<p class="empty">No eligible mapped base radius touches this ${unit}.</p>`}<p class="provenance">Geographic overlap, not guaranteed service availability.</p>`;
     $('selection').hidden=false;
     $('selection').scrollTop=0;
     positionCounty();
   }
   function select(b,focus=false){
-    if(focus&&$('state-view').value!=='all'&&(($('state-view').value==='AK')!==(b.lat>50))){
+    if(focus&&$('state-view').value!=='all'&&regionFor($('state-view').value)!==regionFor(members(b)[0].state)){
       $('state-view').value=members(b)[0].state;resize();
     }
     selected=b;selectedCounty=null;
@@ -154,7 +181,7 @@
     points=[...groups].map(([key,group])=>group.length<2?group[0]:{
       id:key==='san-antonio-international'?'sat-shared':`${key}-shared`,
       name:sharedNames[key]||group.map(base=>base.name).join(' + '),
-      operator:group[0].operator,lat:d3.mean(group,b=>b.lat),lng:d3.mean(group,b=>b.lng),members:group
+      operator:group[0].operator,state:group[0].state,lat:d3.mean(group,b=>b.lat),lng:d3.mean(group,b=>b.lng),members:group
     });
     if(selected&&!points.some(b=>b.id===selected.id))clearSelection();
     $('visible-count').textContent=`${visible.length} base records`;
@@ -164,11 +191,11 @@
     const nodes=markers.selectAll('.base-marker').data(points,b=>b.id).join(enter=>{
       const g=enter.append('g').attr('class','base-marker');
       g.append('circle').attr('class','pin').attr('r',b=>b.members?8:5).attr('stroke','white').attr('stroke-width',1.7).attr('fill',b=>operators[b.operator].color);
-      g.filter(b=>b.id==='sat-shared').append('path').attr('class','pin').attr('d',d3.arc().innerRadius(0).outerRadius(8).startAngle(Math.PI).endAngle(2*Math.PI)()).attr('fill',operators.airmed.color);
+      g.filter(b=>b.id==='sat-shared'||b.members&&b.state==='HI').append('path').attr('class','pin').attr('d',d3.arc().innerRadius(0).outerRadius(8).startAngle(Math.PI).endAngle(2*Math.PI)()).attr('fill',b=>b.state==='HI'?operators.reach.color:operators.airmed.color);
       const aircraft=g.append('g').attr('class','aircraft');
       aircraft.append('use').attr('class','aircraft-halo').attr('href',b=>`#glyph-${kind(b)}`);
       aircraft.append('use').attr('class','aircraft-shape').attr('href',b=>`#glyph-${kind(b)}`).attr('fill',b=>operators[b.operator].color).attr('stroke',b=>operators[b.operator].color);
-      aircraft.filter(b=>b.id==='sat-shared').append('use').attr('class','aircraft-shape').attr('href','#glyph-mixed').attr('clip-path','url(#glyph-right)').attr('fill',operators.airmed.color).attr('stroke',operators.airmed.color);
+      aircraft.filter(b=>b.id==='sat-shared'||b.members&&b.state==='HI').append('use').attr('class','aircraft-shape').attr('href','#glyph-mixed').attr('clip-path','url(#glyph-right)').attr('fill',b=>b.state==='HI'?operators.reach.color:operators.airmed.color).attr('stroke',b=>b.state==='HI'?operators.reach.color:operators.airmed.color);
       g.append('circle').attr('r',12).attr('fill','transparent');
       return g;
     }).attr('tabindex',0).attr('role','button').attr('data-id',b=>b.id).attr('data-aircraft',kind).attr('aria-label',b=>members(b).map(x=>`${x.name}, ${modeText(x)}`).join('; '));
@@ -177,9 +204,9 @@
       .on('click',(event,b)=>{event.stopPropagation();select(b);}).on('keydown',(event,b)=>{if(event.key==='Enter'||event.key===' '){event.preventDefault();select(b);}});
     labels.selectAll('text').data(points,b=>b.id).join('text').attr('class','base-label').text(b=>b.id==='sat-shared'?'SAT: AEL 148 + AirMed':b.name.replace('Air Evac Lifeteam ','AEL ')).style('display',$('labels').checked?null:'none');
     const region=$('state-view').value;
-    world.selectAll('.base-marker,.base-label,.county,.texas-outline,.radius,.state-label').attr('visibility',d=>{
-      const ak=Array.isArray(d)?d[0]==='ALASKA':d.geometry?akShapes.has(d):d.state==='AK'||d.lat>50;
-      return region==='all'||(region==='AK')===ak?null:'hidden';
+    world.selectAll('.base-marker,.base-label,.county,.texas-outline,.radius').attr('visibility',d=>{
+      const part=d.geometry?(akShapes.has(d)?'AK':hiParts.has(d)?'HI':'mainland'):regionFor(d.state);
+      return region==='all'||regionFor(region)===part?null:'hidden';
     });
     positionMarks();selectionStyle();preview();
   }
@@ -193,16 +220,23 @@
     const full=[[24,25],[width-24,height-55]];
     const stacked=width<height*1.15;
     const split=stacked?height*.32:width*.23;
-    const inset=stacked?[[24,15],[width-45,split-8]]:[[14,height*.17],[split-8,height*.78]];
+    const inset=stacked?[[10,16],[width*.49,split-6]]:[[14,height*.05],[split-8,height*.46]];
+    const hiBox=state==='HI'?[[24,25],[width-24,height-78]]:stacked?[[width*.51,16],[width-47,split-6]]:[[14,height*.49],[split-8,height*.87]];
     const mainArea=stacked?[[24,split+8],[width-24,height-70]]:[[split+8,25],[width-24,height-55]];
-    const view=state==='all'||state==='AK'?extent:{type:'FeatureCollection',features:texas.filter(f=>f.properties.state===state)};
+    const view=state==='all'||regionFor(state)!=='mainland'?extent:{type:'FeatureCollection',features:texas.filter(f=>f.properties.state===state)};
     mainland.fitExtent(state==='all'?mainArea:full,view);
     alaska.fitExtent(state==='AK'?full:inset,akExtent);
-    if(state==='AK')mainland.translate([-5*width,-5*height]);
-    else if(state!=='all')alaska.translate([-5*width,-5*height]);
-    states.text(d=>d[0]==='ALASKA'&&state==='all'?'ALASKA · INSET':d[0]);
+    hawaii.fitExtent(hiBox,hiExtent);
+    const [[left,top],[right,bottom]]=hiPath.bounds(hiExtent);
+    const nwBox=[[left+.65*(right-left),top],[right,top+.21*(bottom-top)]];
+    remote.fitExtent(nwBox,northwest);
+    outerFrame.attr('x',nwBox[0][0]-5).attr('y',top-5).attr('width',right-nwBox[0][0]+10).attr('height',nwBox[1][1]-top+23).attr('visibility',state==='HI'?null:'hidden');
+    outerLabel.attr('x',(nwBox[0][0]+right)/2).attr('y',nwBox[1][1]+13).style('font-size','10px').attr('visibility',state==='HI'?null:'hidden');
+    states.attr('visibility',d=>state==='all'||regionFor(state)===(d[0]==='ALASKA'?'AK':d[0]==='HAWAII'?'HI':'mainland')?null:'hidden');
+    states.text(d=>['ALASKA','HAWAII'].includes(d[0])&&state==='all'?d[0]+' · INSET':d[0]);
     countyLayer.attr('d',path);boundary.attr('d',path);
     states.attr('x',d=>projection([d[1],d[2]])[0]).attr('y',d=>projection([d[1],d[2]])[1]);
+    if(state==='all'&&stacked)states.filter(d=>d[0]==='HAWAII').attr('x',(left+right)/2).attr('y',bottom+14);
     svg.call(zoom.extent([[0,0],[width,height]]).translateExtent([[-width,-height],[width*2,height*2]]));
     svg.call(zoom.transform,d3.zoomIdentity);render();positionCounty();
   }

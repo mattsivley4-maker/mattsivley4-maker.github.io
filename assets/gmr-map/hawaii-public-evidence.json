@@ -1,0 +1,285 @@
+{
+  "state": "HI",
+  "checked": "2026-12-12",
+  "baseRecords": 9,
+  "mappedSites": 6,
+  "operators": {
+    "guardian": 5,
+    "reach": 4
+  },
+  "bases": [
+    {
+      "id": "gf-hi-34",
+      "operator": "guardian",
+      "name": "Guardian Flight 034 / Hawaii Life Flight - Honolulu (Oahu), HI",
+      "city": "Honolulu",
+      "state": "HI",
+      "lat": 21.3229328,
+      "lng": -157.9068074,
+      "mode": "Fixed-wing",
+      "locationNote": "Shared Lagoon Drive hangar reference at Daniel K. Inouye International Airport. Exact parking unverified.",
+      "siteGroup": "hi-phnl",
+      "county": "15003",
+      "airport": "PHNL",
+      "sources": [
+        "https://info.proservice.com/hubfs/AirMed/AMCN%20Base%20List%2009.21.2026%20-%20AMCN.pdf#page=3",
+        "https://www.hawaiilifeflight.com/locations/honolulu-%28fw%29",
+        "https://npiregistry.cms.hhs.gov/provider-view/1699667287",
+        "https://www.airmedcarenetwork.com/service-area",
+        "https://health.hawaii.gov/emsipsb/files/2026/04/EMSIPSB_EMSAC_04_17_2026.pdf#page=51",
+        "https://ourairports.com/airports/PHNL/",
+        "https://www.openstreetmap.org/way/560549996",
+        "https://www.hawaiilifeflight.com/contact/"
+      ]
+    },
+    {
+      "id": "reach-hi-87",
+      "operator": "reach",
+      "name": "REACH 87 / Hawaii Life Flight - Honolulu (Oahu), HI",
+      "city": "Honolulu",
+      "state": "HI",
+      "lat": 21.3229328,
+      "lng": -157.9068074,
+      "mode": "Rotor-wing",
+      "locationNote": "Shared Lagoon Drive hangar reference at Daniel K. Inouye International Airport. Exact parking unverified.",
+      "siteGroup": "hi-phnl",
+      "county": "15003",
+      "airport": "PHNL",
+      "sources": [
+        "https://info.proservice.com/hubfs/AirMed/AMCN%20Base%20List%2009.21.2026%20-%20AMCN.pdf#page=3",
+        "https://www.globalmedicalresponse.com/news/global-medical-response-to-open-first-dedicated-air-medical-base-on-o%CA%BBahu",
+        "https://npiregistry.cms.hhs.gov/provider-view/1275423246",
+        "https://www.airmedcarenetwork.com/service-area",
+        "https://health.hawaii.gov/emsipsb/files/2026/04/EMSIPSB_EMSAC_04_17_2026.pdf#page=51",
+        "https://ourairports.com/airports/PHNL/",
+        "https://www.openstreetmap.org/way/560549996",
+        "https://www.hawaiilifeflight.com/contact/"
+      ]
+    },
+    {
+      "id": "gf-hi-35",
+      "operator": "guardian",
+      "name": "Guardian Flight 035 / Hawaii Life Flight - Hilo (Hawaii), HI",
+      "city": "Hilo",
+      "state": "HI",
+      "lat": 19.7157391,
+      "lng": -155.0406816,
+      "mode": "Fixed-wing",
+      "locationNote": "Hilo International Airport apron near Kekuanaoa Street. Approximate aircraft position.",
+      "county": "15001",
+      "airport": "PHTO",
+      "sources": [
+        "https://info.proservice.com/hubfs/AirMed/AMCN%20Base%20List%2009.21.2026%20-%20AMCN.pdf#page=3",
+        "https://www.hawaiilifeflight.com/locations/hilo-%28fw%29",
+        "https://npiregistry.cms.hhs.gov/provider-view/1396637997",
+        "https://www.airmedcarenetwork.com/service-area",
+        "https://health.hawaii.gov/emsipsb/files/2026/04/EMSIPSB_EMSAC_04_17_2026.pdf#page=51",
+        "https://ourairports.com/airports/PHTO/",
+        "https://www.openstreetmap.org/way/1010502363",
+        "https://www.hawaiilifeflight.com/contact/"
+      ]
+    },
+    {
+      "id": "gf-hi-36",
+      "operator": "guardian",
+      "name": "Guardian Flight 036 / Hawaii Life Flight - Lihue (Kauai), HI",
+      "city": "Lihue",
+      "state": "HI",
+      "lat": 21.9778268,
+      "lng": -159.3487529,
+      "mode": "Fixed-wing",
+      "locationNote": "Approximate Lihue Airport facility near Mokulele Loop.",
+      "siteGroup": "hi-phli",
+      "county": "15007",
+      "airport": "PHLI",
+      "sources": [
+        "https://info.proservice.com/hubfs/AirMed/AMCN%20Base%20List%2009.21.2026%20-%20AMCN.pdf#page=3",
+        "https://www.hawaiilifeflight.com/locations/kaua-i-%28fw%29",
+        "https://npiregistry.cms.hhs.gov/provider-view/1780576231",
+        "https://www.airmedcarenetwork.com/service-area",
+        "https://health.hawaii.gov/emsipsb/files/2026/04/EMSIPSB_EMSAC_04_17_2026.pdf#page=51",
+        "https://ourairports.com/airports/PHLI/",
+        "https://www.openstreetmap.org/way/10569560",
+        "https://www.hawaiilifeflight.com/contact/"
+      ]
+    },
+    {
+      "id": "reach-hi-88",
+      "operator": "reach",
+      "name": "REACH 88 / Hawaii Life Flight - Lihue (Kauai), HI",
+      "city": "Lihue",
+      "state": "HI",
+      "lat": 21.9820491,
+      "lng": -159.3461886,
+      "mode": "Rotor-wing",
+      "locationNote": "Kauai helicopter service confirmed. The Lihue Airport heliport is a provisional reference. The registered office does not establish the launch pad.",
+      "siteGroup": "hi-phli",
+      "county": "15007",
+      "airport": "PHLI",
+      "sources": [
+        "https://info.proservice.com/hubfs/AirMed/AMCN%20Base%20List%2009.21.2026%20-%20AMCN.pdf#page=3",
+        "https://www.globalmedicalresponse.com/news/hawaii-life-flight-launches-kaua%CA%BBi%E2%80%99s-first-rotorwing-air-medical-service",
+        "https://npiregistry.cms.hhs.gov/provider-view/1851250021",
+        "https://www.airmedcarenetwork.com/service-area",
+        "https://health.hawaii.gov/emsipsb/files/2026/04/EMSIPSB_EMSAC_04_17_2026.pdf#page=51",
+        "https://ourairports.com/airports/PHLI/",
+        "https://www.openstreetmap.org/way/389982323",
+        "https://www.hawaiilifeflight.com/contact/"
+      ]
+    },
+    {
+      "id": "gf-hi-38",
+      "operator": "guardian",
+      "name": "Guardian Flight 038 / Hawaii Life Flight - Waimea (Hawaii), HI",
+      "city": "Waimea",
+      "state": "HI",
+      "lat": 19.9981047,
+      "lng": -155.6745979,
+      "mode": "Fixed-wing",
+      "locationNote": "Approximate Waimea-Kohala Airport hangar in Kamuela.",
+      "county": "15001",
+      "airport": "PHMU",
+      "sources": [
+        "https://info.proservice.com/hubfs/AirMed/AMCN%20Base%20List%2009.21.2026%20-%20AMCN.pdf#page=3",
+        "https://www.hawaiilifeflight.com/locations/waimea-%28fw%29",
+        "https://npiregistry.cms.hhs.gov/provider-view/1164314522",
+        "https://www.airmedcarenetwork.com/service-area",
+        "https://health.hawaii.gov/emsipsb/files/2026/04/EMSIPSB_EMSAC_04_17_2026.pdf#page=51",
+        "https://ourairports.com/airports/PHMU/",
+        "https://www.openstreetmap.org/way/143003759",
+        "https://www.hawaiilifeflight.com/contact/"
+      ]
+    },
+    {
+      "id": "gf-hi-54",
+      "operator": "guardian",
+      "name": "Guardian Flight 054 / Hawaii Life Flight - Kahului (Maui), HI",
+      "city": "Kahului",
+      "state": "HI",
+      "lat": 20.8889803,
+      "lng": -156.4339122,
+      "mode": "Fixed-wing",
+      "locationNote": "The Wailuku program identifies Kahului Airport as the aircraft base. Approximate apron position.",
+      "siteGroup": "hi-phog",
+      "county": "15009",
+      "airport": "PHOG",
+      "sources": [
+        "https://info.proservice.com/hubfs/AirMed/AMCN%20Base%20List%2009.21.2026%20-%20AMCN.pdf#page=3",
+        "https://www.hawaiilifeflight.com/locations/maui-%28fw%29",
+        "https://npiregistry.cms.hhs.gov/provider-view/1740172113",
+        "https://www.airmedcarenetwork.com/service-area",
+        "https://health.hawaii.gov/emsipsb/files/2026/04/EMSIPSB_EMSAC_04_17_2026.pdf#page=51",
+        "https://ourairports.com/airports/PHOG/",
+        "https://www.openstreetmap.org/way/1010057283",
+        "https://www.hawaiilifeflight.com/contact/"
+      ]
+    },
+    {
+      "id": "reach-hi-48",
+      "operator": "reach",
+      "name": "REACH 48 - Kahului (Maui), HI",
+      "city": "Kahului",
+      "state": "HI",
+      "lat": 20.888676,
+      "lng": -156.432614,
+      "mode": "Rotor-wing",
+      "locationNote": "Approximate Kahului Airport heliport near Lelepio Place. Duplicate listings count once.",
+      "siteGroup": "hi-phog",
+      "county": "15009",
+      "airport": "PHOG",
+      "sources": [
+        "https://info.proservice.com/hubfs/AirMed/AMCN%20Base%20List%2009.21.2026%20-%20AMCN.pdf#page=3",
+        "https://www.reachair.com/services/service-area",
+        "https://npiregistry.cms.hhs.gov/provider-view/1619792793",
+        "https://www.airmedcarenetwork.com/service-area",
+        "https://health.hawaii.gov/emsipsb/files/2026/04/EMSIPSB_EMSAC_04_17_2026.pdf#page=51",
+        "https://ourairports.com/airports/PHOG/",
+        "https://www.openstreetmap.org/way/1198923212"
+      ]
+    },
+    {
+      "id": "reach-hi-46",
+      "operator": "reach",
+      "name": "REACH 46 / Hawaii Life Flight - Kailua-Kona (Hawaii), HI",
+      "city": "Kailua-Kona",
+      "state": "HI",
+      "lat": 19.7234422,
+      "lng": -156.0396598,
+      "mode": "Rotor-wing",
+      "locationNote": "Approximate Kona International Airport south ramp near Paoo Street. Exact pad unverified. One rotor operation counted under REACH.",
+      "county": "15001",
+      "airport": "PHKO",
+      "sources": [
+        "https://info.proservice.com/hubfs/AirMed/AMCN%20Base%20List%2009.21.2026%20-%20AMCN.pdf#page=3",
+        "https://www.hawaiilifeflight.com/contact/",
+        "https://npiregistry.cms.hhs.gov/provider-view/1497616734",
+        "https://www.airmedcarenetwork.com/service-area",
+        "https://health.hawaii.gov/emsipsb/files/2026/04/EMSIPSB_EMSAC_04_17_2026.pdf#page=51",
+        "https://ourairports.com/airports/PHKO/",
+        "https://www.openstreetmap.org/way/1077835296"
+      ]
+    }
+  ],
+  "boundarySource": "https://tigerweb.geo.census.gov/arcgis/rest/services/Generalized_ACS2024/State_County/MapServer/11",
+  "limitations": [
+    "Airport references are approximate. The Lihue helicopter pad is unverified. Coverage shows geometric contact only.",
+    "The September public inventory supersedes inconsistent directory listings. It omits Molokai 037 and lists Kona once under REACH 46. Life Flight Network is a separate provider.",
+    "Mapped airport features \u00a9 OpenStreetMap contributors, https://www.openstreetmap.org/copyright."
+  ],
+  "helicopterCountyContacts": {
+    "Hawaii": [
+      {
+        "id": "reach-hi-46",
+        "distanceMeters": 0.0
+      },
+      {
+        "id": "reach-hi-48",
+        "distanceMeters": 90454.823
+      }
+    ],
+    "Honolulu": [
+      {
+        "id": "reach-hi-87",
+        "distanceMeters": 0.0
+      },
+      {
+        "id": "reach-hi-88",
+        "distanceMeters": 118964.702
+      },
+      {
+        "id": "reach-hi-48",
+        "distanceMeters": 134497.157
+      }
+    ],
+    "Kalawao": [
+      {
+        "id": "reach-hi-48",
+        "distanceMeters": 55561.248
+      },
+      {
+        "id": "reach-hi-87",
+        "distanceMeters": 93884.129
+      }
+    ],
+    "Kauai": [
+      {
+        "id": "reach-hi-88",
+        "distanceMeters": 0.0
+      }
+    ],
+    "Maui": [
+      {
+        "id": "reach-hi-48",
+        "distanceMeters": 0.0
+      },
+      {
+        "id": "reach-hi-87",
+        "distanceMeters": 66558.787
+      },
+      {
+        "id": "reach-hi-46",
+        "distanceMeters": 98971.889
+      }
+    ]
+  }
+}

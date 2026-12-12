@@ -1,5 +1,11 @@
 # Texas GMR Air Medical Map
 
+## Map-only Hawaii expansion — December 12, 2026
+
+Hawaii adds all five counties and nine operations at six airport markers. Honolulu, Kahului and Lihue group a Guardian Flight airplane and a REACH helicopter. Only helicopters contribute to county results. Kalawao County is separate from Maui County. The outlying Northwestern Hawaiian Islands use a separate display scale and remain part of Honolulu County for distance calculations.
+
+The Lihue helicopter uses a provisional airport heliport reference. Using the registered office instead gives the same contacts with Kauai and Honolulu counties. See [Hawaii public evidence](hawaii-public-evidence.json) for the location checks and limitations. The map now includes 40 reviewed states, 2,965 county equivalents, 371 operations and 357 markers.
+
 ## Map-only Alaska expansion — December 12, 2026
 
 Alaska adds 30 county equivalents and ten Guardian Flight operations at eight airport markers. Anchorage groups two fixed-wing operations. Kenai groups an airplane and a helicopter with distinct circle centers. The helicopter circle touches Anchorage, Bethel, Chugach, Kenai Peninsula, Lake and Peninsula, and Matanuska-Susitna. Only that helicopter contributes to area selections in Alaska.
