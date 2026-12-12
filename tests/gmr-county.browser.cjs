@@ -37,7 +37,7 @@ const root=path.resolve(__dirname,'..');
     for(const row of checkedRows){
       await page.locator(`[data-geoid="${row.id}"]`).dispatchEvent('click');
       assert.equal(await page.locator('.county-selected').getAttribute('data-geoid'),row.id);
-      assert.equal(await page.locator('#selection h2').innerText(),`${row.name} ${((row.state==='VA'&&Number(row.id.slice(2))>=500)||row.id==='29510')?'City':row.state==='LA'?'Parish':'County'}, ${row.state}`);
+      assert.equal(await page.locator('#selection h2').innerText(),`${row.name} ${((row.state==='VA'&&Number(row.id.slice(2))>=500)||row.id==='29510'||row.id==='32510')?'City':row.state==='LA'?'Parish':'County'}, ${row.state}`);
       assert.equal(await page.locator('.radius.active').count(),row.matches.length,row.name);
       assert.equal(await page.locator('.radius.county-muted').count(),bases.length-row.matches.length);
       const list=await page.locator('.county-base-list li').evaluateAll(items=>items.map(el=>el.dataset.baseId));
@@ -46,6 +46,15 @@ const root=path.resolve(__dirname,'..');
       assert.equal(await page.locator('.radius.active').evaluateAll(nodes=>nodes.filter(el=>/fixed/i.test(el.__data__.mode)&&!/rotor/i.test(el.__data__.mode)).length),0);
       if(!row.matches.length)assert((await page.locator('#selection').innerText()).includes('No eligible mapped base radius'));
     }
+    await page.locator('#state-view').selectOption('NV');
+    for(const [county,rotor] of [['32007','reach-nv-23'],['32015','reach-nv-90'],['32031','reach-nv-85']]){
+      await page.locator('[data-geoid="'+county+'"]').dispatchEvent('click');
+      assert((await page.locator('.county-base-list [data-base-id="'+rotor+'"]').innerText()).includes('0 NM'));
+    }
+    const carson=page.locator('[data-geoid="32510"]');
+    assert((await carson.getAttribute('aria-label')).startsWith('Carson City, NV'));
+    await carson.dispatchEvent('click');
+    assert.equal(await page.locator('#selection h2').innerText(),'Carson City, NV');
     await page.locator('#state-view').selectOption('AZ');
     for(const [county,include,exclude] of [['04027',['gf-az-218','gf-az-219'],['gf-az-47']],['04021',['mt-az-banner-4','mt-az-banner-5'],[]],['04012',['gf-az-229','gf-az-parker4'],[]]]){
       await page.locator('[data-geoid="'+county+'"]').dispatchEvent('click');

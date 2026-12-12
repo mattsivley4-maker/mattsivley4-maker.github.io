@@ -1,0 +1,232 @@
+{
+  "state": "NV",
+  "checked": "2026-12-11",
+  "baseRecords": 8,
+  "mappedSites": 6,
+  "operators": {
+    "guardian": 1,
+    "reach": 7
+  },
+  "bases": [
+    {
+      "id": "gf-nv-74",
+      "operator": "guardian",
+      "name": "Guardian Flight 74 - Las Vegas, NV",
+      "city": "Las Vegas",
+      "state": "NV",
+      "lat": 36.0967672,
+      "lng": -115.1665441,
+      "mode": "Fixed-wing",
+      "locationNote": "Approximate East Reno Avenue office reference near Harry Reid International Airport. Public street numbers differ. Aircraft parking and departure point are unverified.",
+      "county": "32003",
+      "sources": [
+        "https://info.proservice.com/hubfs/AirMed/AMCN%20Base%20List%2009.21.2026%20-%20AMCN.pdf",
+        "https://www.dpbh.nv.gov/contentassets/f3ba537e9e084012b9a2c8db6d89bba4/active-air-services-and-capabilities-3-27-2026.pdf",
+        "https://www.guardianflight.com/services/service-area",
+        "https://www.airmedcarenetwork.com/service-area",
+        "https://npiregistry.cms.hhs.gov/provider-view/1467163386",
+        "https://blepay.clarkcountynv.gov/bleligibility/BusinessLicenseDetails.asp?ID=2310775",
+        "https://www.southernnevadahealthdistrict.org/programs/emergency-medical-services-trauma-system/permitted-agencies/",
+        "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/102853/47210"
+      ]
+    },
+    {
+      "id": "reach-nv-64",
+      "operator": "reach",
+      "name": "REACH 64 - Reno, NV",
+      "city": "Reno",
+      "state": "NV",
+      "lat": 39.51435,
+      "lng": -119.76304,
+      "mode": "Fixed-wing",
+      "locationNote": "Approximate Reno\u2013Tahoe International Airport facility on South Rock Boulevard. Both airplanes share this reference. Exact parking is unverified.",
+      "siteGroup": "reno-tahoe",
+      "county": "32031",
+      "sources": [
+        "https://info.proservice.com/hubfs/AirMed/AMCN%20Base%20List%2009.21.2026%20-%20AMCN.pdf",
+        "https://www.dpbh.nv.gov/contentassets/f3ba537e9e084012b9a2c8db6d89bba4/active-air-services-and-capabilities-3-27-2026.pdf",
+        "https://www.reachair.com/services/service-area",
+        "https://www.airmedcarenetwork.com/service-area",
+        "https://npiregistry.cms.hhs.gov/provider-view/1801643580",
+        "https://ourairports.com/airports/KRNO/",
+        "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/99702/43863"
+      ]
+    },
+    {
+      "id": "reach-nv-84",
+      "operator": "reach",
+      "name": "REACH 84 - Reno, NV",
+      "city": "Reno",
+      "state": "NV",
+      "lat": 39.51435,
+      "lng": -119.76304,
+      "mode": "Fixed-wing",
+      "locationNote": "Approximate Reno\u2013Tahoe International Airport facility on South Rock Boulevard. Both airplanes share this reference. Exact parking is unverified.",
+      "siteGroup": "reno-tahoe",
+      "county": "32031",
+      "sources": [
+        "https://info.proservice.com/hubfs/AirMed/AMCN%20Base%20List%2009.21.2026%20-%20AMCN.pdf",
+        "https://www.dpbh.nv.gov/contentassets/f3ba537e9e084012b9a2c8db6d89bba4/active-air-services-and-capabilities-3-27-2026.pdf",
+        "https://www.reachair.com/services/service-area",
+        "https://www.airmedcarenetwork.com/service-area",
+        "https://npiregistry.cms.hhs.gov/provider-view/1801643580",
+        "https://ourairports.com/airports/KRNO/",
+        "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/99702/43863"
+      ]
+    },
+    {
+      "id": "reach-nv-85",
+      "operator": "reach",
+      "name": "REACH 85 - Reno, NV",
+      "city": "Reno",
+      "state": "NV",
+      "lat": 39.65996,
+      "lng": -119.87294,
+      "mode": "Rotor-wing",
+      "locationNote": "Approximate Reno\u2013Stead Airport apron near Texas Avenue. Public locations differ. The current operator directory identifies Stead. Routine pad unverified.",
+      "county": "32031",
+      "sources": [
+        "https://info.proservice.com/hubfs/AirMed/AMCN%20Base%20List%2009.21.2026%20-%20AMCN.pdf",
+        "https://www.dpbh.nv.gov/contentassets/f3ba537e9e084012b9a2c8db6d89bba4/active-air-services-and-capabilities-3-27-2026.pdf",
+        "https://www.reachair.com/services/service-area",
+        "https://npiregistry.cms.hhs.gov/provider-view/1184437212",
+        "https://www.airmedcarenetwork.com/service-area",
+        "https://ourairports.com/airports/K4SD/",
+        "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/99564/43783"
+      ]
+    },
+    {
+      "id": "reach-nv-90",
+      "operator": "reach",
+      "name": "REACH 90 - Battle Mountain, NV",
+      "city": "Battle Mountain",
+      "state": "NV",
+      "lat": 40.6410507,
+      "lng": -116.9408941,
+      "mode": "Rotor-wing",
+      "locationNote": "Approximate Battle Mountain EMS heliport reference. Exact routine staging is unverified.",
+      "county": "32015",
+      "sources": [
+        "https://info.proservice.com/hubfs/AirMed/AMCN%20Base%20List%2009.21.2026%20-%20AMCN.pdf",
+        "https://www.dpbh.nv.gov/contentassets/f3ba537e9e084012b9a2c8db6d89bba4/active-air-services-and-capabilities-3-27-2026.pdf",
+        "https://www.reachair.com/services/service-area",
+        "https://npiregistry.cms.hhs.gov/provider-view/1366360430",
+        "https://ourairports.com/airports/53NV/",
+        "https://www.battlemountainbugle.com/article/828%2Clander-ems-meets-reach-90-crew",
+        "https://www.openstreetmap.org/way/1236634049",
+        "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/98630/45918"
+      ]
+    },
+    {
+      "id": "reach-nv-63",
+      "operator": "reach",
+      "name": "REACH 63 - Ely, NV",
+      "city": "Ely",
+      "state": "NV",
+      "lat": 39.299113,
+      "lng": -114.8359018,
+      "mode": "Fixed-wing",
+      "locationNote": "Approximate Ely Airport (Yelland Field) apron near McGill Highway. An in-town directory address differs. Exact hangar unverified.",
+      "county": "32033",
+      "sources": [
+        "https://info.proservice.com/hubfs/AirMed/AMCN%20Base%20List%2009.21.2026%20-%20AMCN.pdf",
+        "https://www.dpbh.nv.gov/contentassets/f3ba537e9e084012b9a2c8db6d89bba4/active-air-services-and-capabilities-3-27-2026.pdf",
+        "https://www.reachair.com/services/service-area",
+        "https://www.airmedcarenetwork.com/service-area",
+        "https://ourairports.com/airports/KELY/",
+        "https://www.openstreetmap.org/way/679978028",
+        "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/99905/47451"
+      ]
+    },
+    {
+      "id": "reach-nv-23",
+      "operator": "reach",
+      "name": "REACH 23 - Elko, NV",
+      "city": "Elko",
+      "state": "NV",
+      "lat": 40.8333263,
+      "lng": -115.7895354,
+      "mode": "Rotor-wing",
+      "locationNote": "Approximate Elko Regional Airport reference near the Thomas Gallagher facility. Both operations share a map pin. Exact aircraft staging is unverified.",
+      "siteGroup": "elko-airport",
+      "county": "32007",
+      "sources": [
+        "https://info.proservice.com/hubfs/AirMed/AMCN%20Base%20List%2009.21.2026%20-%20AMCN.pdf",
+        "https://www.dpbh.nv.gov/contentassets/f3ba537e9e084012b9a2c8db6d89bba4/active-air-services-and-capabilities-3-27-2026.pdf",
+        "https://www.reachair.com/services/service-area",
+        "https://www.airmedcarenetwork.com/service-area",
+        "https://cms4files.revize.com/elko/10-26-2021%20City%20Council%20Agenda%20Packet2.pdf#page=115",
+        "https://www.serc.nv.gov/siteassets/serc.nv.gov/content/meetings/2026/Elko_NRT_1A_Hazmat_Material_Plan.pdf#page=50",
+        "https://ourairports.com/airports/KEKO/",
+        "https://www.openstreetmap.org/way/680089752",
+        "https://www.openstreetmap.org/way/680089751",
+        "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/98445/46756"
+      ]
+    },
+    {
+      "id": "reach-nv-58",
+      "operator": "reach",
+      "name": "REACH 58 - Elko, NV",
+      "city": "Elko",
+      "state": "NV",
+      "lat": 40.8333263,
+      "lng": -115.7895354,
+      "mode": "Fixed-wing",
+      "locationNote": "Approximate Elko Regional Airport reference near the Thomas Gallagher facility. Another fixed-wing listing points to Murray Way. Both operations share a map pin. Exact aircraft staging is unverified.",
+      "siteGroup": "elko-airport",
+      "county": "32007",
+      "sources": [
+        "https://info.proservice.com/hubfs/AirMed/AMCN%20Base%20List%2009.21.2026%20-%20AMCN.pdf",
+        "https://www.dpbh.nv.gov/contentassets/f3ba537e9e084012b9a2c8db6d89bba4/active-air-services-and-capabilities-3-27-2026.pdf",
+        "https://www.reachair.com/services/service-area",
+        "https://www.airmedcarenetwork.com/service-area",
+        "https://cms4files.revize.com/elko/10-26-2021%20City%20Council%20Agenda%20Packet2.pdf#page=115",
+        "https://www.serc.nv.gov/siteassets/serc.nv.gov/content/meetings/2026/Elko_NRT_1A_Hazmat_Material_Plan.pdf#page=50",
+        "https://ourairports.com/airports/KEKO/",
+        "https://www.openstreetmap.org/way/680089752",
+        "https://www.openstreetmap.org/way/680089751",
+        "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/98445/46756"
+      ]
+    }
+  ],
+  "geometry": {
+    "source": "https://tigerweb.geo.census.gov/arcgis/rest/services/Generalized_ACS2024/State_County/MapServer",
+    "countyCount": 17,
+    "radiusMeters": 138900,
+    "method": "WGS84 distance to the generalized boundaries of 16 counties and Carson City. Circles show geographic distance only."
+  },
+  "inventoryChecks": [
+    "https://www.airmedcarenetwork.com/service-area",
+    "https://info.proservice.com/hubfs/AirMed/AMCN%20Base%20List%2009.21.2026%20-%20AMCN.pdf",
+    "https://www.reachair.com/services/service-area",
+    "https://www.guardianflight.com/services/service-area",
+    "https://www.dpbh.nv.gov/contentassets/f3ba537e9e084012b9a2c8db6d89bba4/active-air-services-and-capabilities-3-27-2026.pdf",
+    "https://www.med-trans.net/services/service-area",
+    "https://www.lifeteam.net/services/service-area",
+    "https://airmed.com/about-us/our-bases"
+  ],
+  "unplottedUnresolved": [
+    {
+      "program": "Additional Guardian Flight listings at Elko, Reno and Ely",
+      "reason": "Public directories overlap with REACH locations. The public network inventory does not corroborate separate additional aircraft. No duplicate pins.",
+      "sources": [
+        "https://www.guardianflight.com/services/service-area",
+        "https://www.airmedcarenetwork.com/service-area",
+        "https://www.reachair.com/services/service-area",
+        "https://info.proservice.com/hubfs/AirMed/AMCN%20Base%20List%2009.21.2026%20-%20AMCN.pdf"
+      ]
+    },
+    {
+      "program": "REMSA Care Flight",
+      "reason": "REMSA announced its change to Air Methods and Life Flight Network. No current GMR assignment corroborated.",
+      "sources": [
+        "https://www.remsahealth.com/news/care-flight-a-service-of-remsa-health-announces-new-aviation-vendors-for-rotor-and-fixed-wing-services/"
+      ]
+    }
+  ],
+  "limitations": [
+    "The Las Vegas pin represents a publicly registered facility. Aircraft parking is unverified. Elko shares an airport reference despite different street listings. REACH 85 uses the operator\u2019s Reno\u2013Stead location.",
+    "Neighboring states are still being reviewed. Circles do not establish operational availability or membership eligibility.",
+    "Mapped features \u00a9 OpenStreetMap contributors, https://www.openstreetmap.org/copyright."
+  ]
+}
