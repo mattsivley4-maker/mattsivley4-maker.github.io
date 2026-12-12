@@ -1,0 +1,240 @@
+{
+  "state": "OR",
+  "checked": "2026-12-11",
+  "baseRecords": 8,
+  "mappedSites": 6,
+  "operators": {
+    "medtrans": 4,
+    "reach": 4
+  },
+  "bases": [
+    {
+      "id": "mt-or-227",
+      "operator": "medtrans",
+      "name": "AirLink CCT I / Med-Trans 227 - Bend, OR",
+      "city": "Bend",
+      "state": "OR",
+      "lat": 44.0942483,
+      "lng": -121.2027463,
+      "mode": "Rotor-wing",
+      "locationNote": "Provisional Bend Municipal Airport reference. AirLink announced a move from St. Charles Hospital. The directory still lists the hospital and the current helicopter pad is unverified.",
+      "siteGroup": "bend-airport",
+      "county": "41017",
+      "sources": [
+        "https://ktvz.com/news/top-stories/2026/05/27/st-charles-ends-decades-long-airlink-partnership-brings-in-new-air-transport-provider-life-flight/",
+        "https://bendairport.com/businesses",
+        "https://www.med-trans.net/services/service-area",
+        "https://www.airlinkcct.com/locations",
+        "https://www.airlinkcct.com/locations/airlink-1-%E2%80%93-bend-helicopter-st-charles-hospital",
+        "https://www.airmedcarenetwork.com/service-area",
+        "https://info.proservice.com/hubfs/AirMed/AMCN%20Base%20List%2009.21.2026%20-%20AMCN.pdf",
+        "https://ourairports.com/airports/KBDN/",
+        "https://www.openstreetmap.org/way/475565184",
+        "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/95225/42814"
+      ]
+    },
+    {
+      "id": "mt-or-228",
+      "operator": "medtrans",
+      "name": "AirLink CCT II / Med-Trans 228 - Bend, OR",
+      "city": "Bend",
+      "state": "OR",
+      "lat": 44.0942483,
+      "lng": -121.2027463,
+      "mode": "Fixed-wing",
+      "locationNote": "Approximate Bend Municipal Airport facility on Powell Butte Highway. Exact parking unverified.",
+      "siteGroup": "bend-airport",
+      "county": "41017",
+      "sources": [
+        "https://www.airlinkcct.com/locations",
+        "https://www.med-trans.net/services/service-area",
+        "https://npiregistry.cms.hhs.gov/provider-view/1538420005",
+        "https://bendairport.com/businesses",
+        "https://www.airmedcarenetwork.com/service-area",
+        "https://info.proservice.com/hubfs/AirMed/AMCN%20Base%20List%2009.21.2026%20-%20AMCN.pdf",
+        "https://ourairports.com/airports/KBDN/",
+        "https://www.openstreetmap.org/way/475565184",
+        "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/95225/42814"
+      ]
+    },
+    {
+      "id": "mt-or-247",
+      "operator": "medtrans",
+      "name": "AirLink III / Med-Trans 247 - Klamath Falls, OR",
+      "city": "Klamath Falls",
+      "state": "OR",
+      "lat": 42.1586034,
+      "lng": -121.7434295,
+      "mode": "Rotor-wing",
+      "locationNote": "Approximate Crater Lake\u2013Klamath Regional Airport facility near Rand Way. The helicopter shares this reference with the airplane.",
+      "siteGroup": "klamath-airport",
+      "county": "41035",
+      "sources": [
+        "https://npiregistry.cms.hhs.gov/provider-view/1780088823",
+        "https://www.siskiyou.news/2025/06/27/airlink-critical-care-transport-to-bring-emergency-helicopter-services-back-to-the-klamath-basin/",
+        "https://www.med-trans.net/services/service-area",
+        "https://www.airlinkcct.com/locations",
+        "https://www.reachair.com/services/service-area",
+        "https://www.airmedcarenetwork.com/service-area",
+        "https://info.proservice.com/hubfs/AirMed/AMCN%20Base%20List%2009.21.2026%20-%20AMCN.pdf",
+        "https://ourairports.com/airports/KLMT/",
+        "https://www.openstreetmap.org/way/450031291",
+        "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/97156/42421"
+      ]
+    },
+    {
+      "id": "mt-or-248",
+      "operator": "medtrans",
+      "name": "AirLink IV / Med-Trans 248 - Klamath Falls, OR",
+      "city": "Klamath Falls",
+      "state": "OR",
+      "lat": 42.1586034,
+      "lng": -121.7434295,
+      "mode": "Fixed-wing",
+      "locationNote": "Approximate Crater Lake\u2013Klamath Regional Airport facility near Rand Way. Network records identify IV as fixed-wing. Some operator labels differ.",
+      "siteGroup": "klamath-airport",
+      "county": "41035",
+      "sources": [
+        "https://npiregistry.cms.hhs.gov/provider-view/1255736872",
+        "https://www.siskiyou.news/2025/06/27/airlink-critical-care-transport-to-bring-emergency-helicopter-services-back-to-the-klamath-basin/",
+        "https://www.med-trans.net/services/service-area",
+        "https://www.airlinkcct.com/locations",
+        "https://www.reachair.com/services/service-area",
+        "https://www.airmedcarenetwork.com/service-area",
+        "https://info.proservice.com/hubfs/AirMed/AMCN%20Base%20List%2009.21.2026%20-%20AMCN.pdf",
+        "https://ourairports.com/airports/KLMT/",
+        "https://www.openstreetmap.org/way/450031291",
+        "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/97156/42421"
+      ]
+    },
+    {
+      "id": "reach-or-8",
+      "operator": "reach",
+      "name": "REACH 8 - Roseburg, OR",
+      "city": "Roseburg",
+      "state": "OR",
+      "lat": 43.2364942,
+      "lng": -123.3580693,
+      "mode": "Rotor-wing",
+      "locationNote": "Approximate Roseburg Regional Airport facility on NW Aviation Drive. Exact pad unverified.",
+      "county": "41019",
+      "sources": [
+        "https://www.reachair.com/services/service-area",
+        "https://www.rvfca.com/files/44e844462/4.15.2025%2BRVFCA%2BMinutes.pdf#page=2",
+        "https://www.cityofroseburg.org/storage/app/media/ADM/Business%20Registration/1-business-registration-master-web-version.pdf#page=52",
+        "https://www.airmedcarenetwork.com/service-area",
+        "https://info.proservice.com/hubfs/AirMed/AMCN%20Base%20List%2009.21.2026%20-%20AMCN.pdf",
+        "https://ourairports.com/airports/KRBG/",
+        "https://www.openstreetmap.org/way/1029016154",
+        "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/96088/41245"
+      ]
+    },
+    {
+      "id": "reach-or-19",
+      "operator": "reach",
+      "name": "REACH 19 / Cal-Ore - Brookings, OR",
+      "city": "Brookings",
+      "state": "OR",
+      "lat": 42.0759124,
+      "lng": -124.2900797,
+      "mode": "Rotor-wing",
+      "locationNote": "Approximate Brookings Airport facility near Parkview Drive. Exact pad unverified.",
+      "county": "41015",
+      "sources": [
+        "https://www.reachair.com/services/service-area",
+        "https://www.rvfca.com/files/44e844462/4.15.2025%2BRVFCA%2BMinutes.pdf#page=2",
+        "https://www.reachair.com/locations/reach-19-%28rw%29-%E2%80%93-brookings%2C-or",
+        "https://www.airmedcarenetwork.com/service-area",
+        "https://info.proservice.com/hubfs/AirMed/AMCN%20Base%20List%2009.21.2026%20-%20AMCN.pdf",
+        "https://ourairports.com/airports/KBOK/",
+        "https://www.openstreetmap.org/way/1028696478",
+        "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/97237/40566"
+      ]
+    },
+    {
+      "id": "reach-or-53",
+      "operator": "reach",
+      "name": "REACH 53 / Cal-Ore - North Bend, OR",
+      "city": "North Bend",
+      "state": "OR",
+      "lat": 43.4150847,
+      "lng": -124.2466574,
+      "mode": "Fixed-wing",
+      "locationNote": "Approximate Southwest Oregon Regional Airport hangar area. Exact parking unverified.",
+      "county": "41011",
+      "sources": [
+        "https://www.reachair.com/services/service-area",
+        "https://www.rvfca.com/files/44e844462/4.15.2025%2BRVFCA%2BMinutes.pdf#page=2",
+        "https://www.cooscountyairportdistrict.com/files/90874bb7d/02-26-26%2BMeeting%2BPacket.pdf#page=35",
+        "https://www.reachair.com/locations/reach-53-%28fw%29-%E2%80%93-north-bend%2C-or",
+        "https://www.airmedcarenetwork.com/service-area",
+        "https://info.proservice.com/hubfs/AirMed/AMCN%20Base%20List%2009.21.2026%20-%20AMCN.pdf",
+        "https://ourairports.com/airports/KOTH/",
+        "https://www.openstreetmap.org/way/107431080",
+        "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/95909/40598"
+      ]
+    },
+    {
+      "id": "reach-or-503",
+      "operator": "reach",
+      "name": "Medevac 503 / REACH - Hillsboro, OR",
+      "city": "Hillsboro",
+      "state": "OR",
+      "lat": 45.5483095,
+      "lng": -122.9496096,
+      "mode": "Rotor-wing",
+      "locationNote": "Approximate Hillsboro Airport apron near NE 30th Avenue. GMR announced service on November 17, 2026. Exact helicopter pad unverified.",
+      "county": "41067",
+      "sources": [
+        "https://www.globalmedicalresponse.com/news/new-hillsboro-medevac-503-helicopter-connects-air-and-ground-care-for-portland-area-patients",
+        "https://npiregistry.cms.hhs.gov/provider-view/1417875212",
+        "https://www.airmedandrescue.com/latest/news/reach-launches-new-air-ambulance-service-northwest-oregon",
+        "https://ourairports.com/airports/KHIO/",
+        "https://www.openstreetmap.org/way/471846994",
+        "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/93732/41542"
+      ]
+    }
+  ],
+  "geometry": {
+    "source": "https://tigerweb.geo.census.gov/arcgis/rest/services/Generalized_ACS2024/State_County/MapServer",
+    "countyCount": 36,
+    "radiusMeters": 138900,
+    "method": "WGS84 distance to generalized county boundaries. Circles show geographic distance only."
+  },
+  "inventoryChecks": [
+    "https://www.airmedcarenetwork.com/service-area",
+    "https://info.proservice.com/hubfs/AirMed/AMCN%20Base%20List%2009.21.2026%20-%20AMCN.pdf",
+    "https://www.reachair.com/services/service-area",
+    "https://www.guardianflight.com/services/service-area",
+    "https://www.med-trans.net/services/service-area",
+    "https://www.airlinkcct.com/locations",
+    "https://www.globalmedicalresponse.com/news/new-hillsboro-medevac-503-helicopter-connects-air-and-ground-care-for-portland-area-patients",
+    "https://www.lifeteam.net/services/service-area",
+    "https://airmed.com/about-us/our-bases"
+  ],
+  "unplottedUnresolved": [
+    {
+      "program": "Redmond",
+      "reason": "AirLink described possible operations in Redmond. A separate current home base is unconfirmed.",
+      "sources": [
+        "https://ktvz.com/news/top-stories/2026/05/27/st-charles-ends-decades-long-airlink-partnership-brings-in-new-air-transport-provider-life-flight/",
+        "https://www.airlinkcct.com/locations"
+      ]
+    },
+    {
+      "program": "Medford and Coos Bay",
+      "reason": "Land transport registrations do not establish a separate air base.",
+      "sources": [
+        "https://npiregistry.cms.hhs.gov/provider-view/1780589002",
+        "https://npiregistry.cms.hhs.gov/provider-view/1043889702",
+        "https://www.reachair.com/services/service-area",
+        "https://www.rvfca.com/files/44e844462/4.15.2025%2BRVFCA%2BMinutes.pdf#page=2"
+      ]
+    }
+  ],
+  "limitations": [
+    "Bend helicopter staging remains provisional during a reported change of location. Klamath Falls uses a shared Rand Way airport reference. Ground-only listings and duplicates are excluded.",
+    "Neighboring states remain under review. Locations do not establish exact aircraft parking, operational availability or membership eligibility.",
+    "Mapped features \u00a9 OpenStreetMap contributors, https://www.openstreetmap.org/copyright."
+  ]
+}

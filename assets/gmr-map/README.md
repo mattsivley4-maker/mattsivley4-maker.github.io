@@ -1,5 +1,11 @@
 # Texas GMR Air Medical Map
 
+## Map-only Oregon expansion — December 12, 2026
+
+Oregon adds all 36 counties and eight operations at six markers. AirLink shares airport markers in Bend and Klamath Falls. The Bend helicopter uses a provisional airport reference following an announced relocation. Both the airport and St. Charles Hospital circles touch the same 17 counties. Hillsboro includes Medevac 503. See [Oregon public evidence](oregon-public-evidence.json) for facility references and unresolved listings.
+
+The map includes 37 states and 2,891 county equivalents with 352 records at 343 markers. County selections exclude fixed-wing-only operations. The 75 NM rings measure geographic distance from approximate facilities.
+
 ## Map-only California expansion — December 11, 2026
 
 California adds 58 counties and 36 operations at 35 markers. REACH 5 and 50 share a Redding airport marker. Only the helicopter appears in county results. REACH 21 is in Alpine, California. The pending Alpine, Texas, location stays excluded. See [California public evidence](california-public-evidence.json) for facility references, conflicting addresses and unplotted listings.

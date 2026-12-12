@@ -46,7 +46,18 @@ const root=path.resolve(__dirname,'..');
       assert.equal(await page.locator('.radius.active').evaluateAll(nodes=>nodes.filter(el=>/fixed/i.test(el.__data__.mode)&&!/rotor/i.test(el.__data__.mode)).length),0);
       if(!row.matches.length)assert((await page.locator('#selection').innerText()).includes('No eligible mapped base radius'));
     }
+    await page.locator('#state-view').selectOption('OR');
+    for(const [county,rotor] of [['41017','mt-or-227'],['41035','mt-or-247'],['41015','reach-or-19'],['41019','reach-or-8'],['41067','reach-or-503']]){
+      await page.locator('[data-geoid="'+county+'"]').dispatchEvent('click');
+      assert((await page.locator('.county-base-list [data-base-id="'+rotor+'"]').innerText()).includes('0 NM'));
+      for(const airplane of ['mt-or-228','mt-or-248','reach-or-53']){
+        assert.equal(await page.locator('.county-base-list [data-base-id="'+airplane+'"]').count(),0);
+      }
+    }
     await page.locator('#state-view').selectOption('CA');
+    await page.locator('[data-geoid="06015"]').dispatchEvent('click');
+    const oregonOverlap=await page.locator('.county-base-list li').evaluateAll(items=>items.map(item=>item.dataset.baseId).filter(id=>id.includes('-or-')));
+    assert.deepEqual(oregonOverlap,['reach-or-19','reach-or-8']);
     for(const [county,rotor] of [['06089','reach-ca-5'],['06055','reach-ca-3'],['06073','reach-ca-21'],['06071','reach-ca-43'],['06107','reach-ca-82']]){
       await page.locator('[data-geoid="'+county+'"]').dispatchEvent('click');
       assert((await page.locator('.county-base-list [data-base-id="'+rotor+'"]').innerText()).includes('0 NM'));
