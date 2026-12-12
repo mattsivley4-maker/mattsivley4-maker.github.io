@@ -42,7 +42,9 @@ assert.equal(clean.bases.find(b=>b.id==='gf-id-233').mode,'Rotor-wing');
 assert.equal(clean.bases.find(b=>b.id==='gf-id-233').lat,42.874456775);
 assert.equal(clean.bases.find(b=>b.id==='gf-id-233').lng,-112.42230415);
 assert(clean.bases.find(b=>b.id==='gf-id-233').locationNote.includes('Approximate'));
-assert.equal(clean.reviewedStates.length,37);
+assert.equal(clean.reviewedStates.length,38);
+assert.equal(clean.counties.features.filter(feature=>feature.properties.geoid.startsWith('53')).length,39);
+assert.equal(clean.bases.filter(base=>base.state==='WA').length,0);
 assert.equal(clean.bases.filter(b=>b.state==='MT').length,0);
 assert.equal(clean.counties.features.filter(f=>f.properties.geoid.startsWith('30')).length,56);
 assert.equal(clean.reviewedStates.filter(s=>s.code==='MT').length,1);
@@ -383,9 +385,9 @@ assert(!/"(?:phone|roster|sources|confirmation|reviewItems|note)"\s*:/.test(JSON
       if(output)await page.screenshot({path:path.join(output,`map-only-tooltip-${width}.png`)});
       await page.locator('#search').fill('');
     }
-    for(const state of ['OR','CA','NV','AZ','UT','ID','MT','NE','IA','MO','IL','IN','KY','WV','VA','NC','SC','FL','GA','PA','OH','MI','WI','MN','ND','SD','WY','CO','AL','MS','TN','LA','KS','AR','NM','OK','TX','all']){
+    for(const state of ['WA','OR','CA','NV','AZ','UT','ID','MT','NE','IA','MO','IL','IN','KY','WV','VA','NC','SC','FL','GA','PA','OH','MI','WI','MN','ND','SD','WY','CO','AL','MS','TN','LA','KS','AR','NM','OK','TX','all']){
       await page.locator('#state-view').selectOption(state);
-      assert.equal(await page.locator('#state-note').isVisible(),['SD','ND','PA','GA','FL','SC','NC','VA','WV','KY','IN','IL','MO','IA','NE','MT','ID','UT','AZ','NV','CA','OR'].includes(state));
+      assert.equal(await page.locator('#state-note').isVisible(),['SD','ND','PA','GA','FL','SC','NC','VA','WV','KY','IN','IL','MO','IA','NE','MT','ID','UT','AZ','NV','CA','OR','WA'].includes(state));
       if(state==='MT')assert((await page.locator('#state-note').innerText()).includes('No current in-state'));
       if(state==='NE')assert((await page.locator('#state-note').innerText()).includes('Scottsbluff'));
       if(state==='IA')assert((await page.locator('#state-note').innerText()).includes('Keokuk'));

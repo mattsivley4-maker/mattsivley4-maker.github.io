@@ -1,5 +1,11 @@
 # Texas GMR Air Medical Map
 
+## Map-only Washington expansion — December 12, 2026
+
+The map now includes all 39 Washington counties. No current GMR air base in Washington was independently verified. The 75 NM circle for Medevac 503 in Hillsboro, Oregon touches nine Washington counties. See [Washington public evidence](washington-public-evidence.json) for the county distances and operator checks.
+
+The 38 reviewed states include 2,930 county equivalents, 352 operations and 343 markers. A circle touching a county does not establish service availability across the county.
+
 ## Map-only Oregon expansion — December 12, 2026
 
 Oregon adds all 36 counties and eight operations at six markers. AirLink shares airport markers in Bend and Klamath Falls. The Bend helicopter uses a provisional airport reference following an announced relocation. Both the airport and St. Charles Hospital circles touch the same 17 counties. Hillsboro includes Medevac 503. See [Oregon public evidence](oregon-public-evidence.json) for facility references and unresolved listings.

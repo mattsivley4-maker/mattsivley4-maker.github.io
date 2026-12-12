@@ -46,6 +46,15 @@ const root=path.resolve(__dirname,'..');
       assert.equal(await page.locator('.radius.active').evaluateAll(nodes=>nodes.filter(el=>/fixed/i.test(el.__data__.mode)&&!/rotor/i.test(el.__data__.mode)).length),0);
       if(!row.matches.length)assert((await page.locator('#selection').innerText()).includes('No eligible mapped base radius'));
     }
+    await page.locator('#state-view').selectOption('WA');
+    for(const id of ['53011','53015','53039','53041','53049','53059','53067','53069','53077']){
+      await page.locator('[data-geoid="'+id+'"]').dispatchEvent('click');
+      assert.equal(await page.locator('.county-base-list [data-base-id="reach-or-503"]').count(),1);
+      assert.equal(await page.locator('.radius.active').count(),1);
+    }
+    await page.locator('[data-geoid="53033"]').dispatchEvent('click');
+    assert.equal(await page.locator('.radius.active').count(),0);
+    assert.equal(await page.locator('.county-base-list li').count(),0);
     await page.locator('#state-view').selectOption('OR');
     for(const [county,rotor] of [['41017','mt-or-227'],['41035','mt-or-247'],['41015','reach-or-19'],['41019','reach-or-8'],['41067','reach-or-503']]){
       await page.locator('[data-geoid="'+county+'"]').dispatchEvent('click');

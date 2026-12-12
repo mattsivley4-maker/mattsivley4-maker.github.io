@@ -1,0 +1,80 @@
+{
+  "state": "WA",
+  "checked": "2026-12-12",
+  "baseRecords": 0,
+  "mappedSites": 0,
+  "operators": {},
+  "bases": [],
+  "geometry": {
+    "source": "https://tigerweb.geo.census.gov/arcgis/rest/services/Generalized_ACS2024/State_County/MapServer",
+    "countyCount": 39,
+    "radiusMeters": 138900,
+    "method": "Minimum WGS84 distance to each generalized county area, including contact at the boundary."
+  },
+  "inventoryChecks": [
+    "https://www.airmedcarenetwork.com/service-area",
+    "https://info.proservice.com/hubfs/AirMed/AMCN%20Base%20List%2009.21.2026%20-%20AMCN.pdf",
+    "https://www.reachair.com/services/service-area",
+    "https://www.guardianflight.com/services/service-area",
+    "https://www.med-trans.net/services/service-area",
+    "https://www.lifeteam.net/services/service-area",
+    "https://airmed.com/about-us/our-bases",
+    "https://www.uwmedicine.org/airliftnw/aviation-services-partners",
+    "https://doh.wa.gov/portals/1/Documents/Pubs/530129.pdf#page=12",
+    "https://www.globalmedicalresponse.com/news/new-hillsboro-medevac-503-helicopter-connects-air-and-ground-care-for-portland-area-patients",
+    "https://www.lifeflight.org/wp-content/uploads/life-flight-network-service-coverage-area-map-2025.pdf"
+  ],
+  "unplottedUnresolved": [],
+  "limitations": [
+    "No current GMR flight base in Washington was corroborated in the checked sources. Other providers operate in the state. The state service plan is historical context only.",
+    "Airlift Northwest identifies Air Methods and Aero Air as its aviation partners. Hillsboro is an Oregon base.",
+    "Circle overlap does not establish aircraft availability, membership eligibility, dispatch or coverage throughout a county."
+  ],
+  "rotorContacts": [
+    {
+      "county": "Clark",
+      "base": "Medevac 503 / REACH - Hillsboro, OR",
+      "distanceNM": 10.19
+    },
+    {
+      "county": "Cowlitz",
+      "base": "Medevac 503 / REACH - Hillsboro, OR",
+      "distanceNM": 19.41
+    },
+    {
+      "county": "Klickitat",
+      "base": "Medevac 503 / REACH - Hillsboro, OR",
+      "distanceNM": 58.12
+    },
+    {
+      "county": "Lewis",
+      "base": "Medevac 503 / REACH - Hillsboro, OR",
+      "distanceNM": 50.36
+    },
+    {
+      "county": "Pacific",
+      "base": "Medevac 503 / REACH - Hillsboro, OR",
+      "distanceNM": 52.99
+    },
+    {
+      "county": "Skamania",
+      "base": "Medevac 503 / REACH - Hillsboro, OR",
+      "distanceNM": 29.53
+    },
+    {
+      "county": "Thurston",
+      "base": "Medevac 503 / REACH - Hillsboro, OR",
+      "distanceNM": 72.97
+    },
+    {
+      "county": "Wahkiakum",
+      "base": "Medevac 503 / REACH - Hillsboro, OR",
+      "distanceNM": 38.39
+    },
+    {
+      "county": "Yakima",
+      "base": "Medevac 503 / REACH - Hillsboro, OR",
+      "distanceNM": 66.9
+    }
+  ]
+}
