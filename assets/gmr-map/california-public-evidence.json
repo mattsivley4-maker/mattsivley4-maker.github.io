@@ -1,0 +1,777 @@
+{
+  "state": "CA",
+  "checked": "2026-12-11",
+  "baseRecords": 36,
+  "mappedSites": 35,
+  "operators": {
+    "reach": 36
+  },
+  "bases": [
+    {
+      "id": "reach-ca-calore-1",
+      "operator": "reach",
+      "name": "Cal-Ore Life Flight 1 - Crescent City, CA",
+      "city": "Crescent City",
+      "state": "CA",
+      "lat": 41.7777596,
+      "lng": -124.2353399,
+      "mode": "Fixed-wing",
+      "locationNote": "Approximate Del Norte County Regional Airport apron. Exact aircraft staging is unverified.",
+      "county": "06015",
+      "sources": [
+        "https://info.proservice.com/hubfs/AirMed/AMCN%20Base%20List%2009.21.2026%20-%20AMCN.pdf",
+        "https://www.airmedcarenetwork.com/service-area",
+        "https://www.reachair.com/services/service-area",
+        "https://ciwqs.waterboards.ca.gov/ciwqs/readOnly/CiwqsReportServlet?placeID=S894168&reportName=facilityAtAGlance",
+        "https://www.openstreetmap.org/way/182938130",
+        "https://ourairports.com/airports/KCEC/"
+      ]
+    },
+    {
+      "id": "reach-ca-calore-2",
+      "operator": "reach",
+      "name": "Cal-Ore Life Flight 2 (Eureka) - McKinleyville, CA",
+      "city": "McKinleyville",
+      "state": "CA",
+      "lat": 40.971014,
+      "lng": -124.10658,
+      "mode": "Fixed-wing",
+      "locationNote": "Approximate California Redwood Coast\u2013Humboldt County Airport on Boeing Avenue. Eureka is the program name. Exact aircraft staging is unverified.",
+      "county": "06023",
+      "sources": [
+        "https://info.proservice.com/hubfs/AirMed/AMCN%20Base%20List%2009.21.2026%20-%20AMCN.pdf",
+        "https://www.airmedcarenetwork.com/service-area",
+        "https://www.reachair.com/services/service-area",
+        "https://ciwqs.waterboards.ca.gov/ciwqs/readOnly/CiwqsReportServlet?placeID=S894314&reportName=facilityAtAGlance",
+        "https://npiregistry.cms.hhs.gov/provider-view/1437054756",
+        "https://www.openstreetmap.org/way/462532220",
+        "https://ourairports.com/airports/KACV/"
+      ]
+    },
+    {
+      "id": "reach-ca-1",
+      "operator": "reach",
+      "name": "REACH 1 - Santa Rosa, CA",
+      "city": "Santa Rosa",
+      "state": "CA",
+      "lat": 38.506311,
+      "lng": -122.804564,
+      "mode": "Rotor-wing",
+      "locationNote": "Approximate Sonoma County Airport, Becker Boulevard facility. Exact aircraft staging is unverified.",
+      "county": "06097",
+      "sources": [
+        "https://info.proservice.com/hubfs/AirMed/AMCN%20Base%20List%2009.21.2026%20-%20AMCN.pdf",
+        "https://www.airmedcarenetwork.com/service-area",
+        "https://www.reachair.com/services/service-area",
+        "https://ciwqs.waterboards.ca.gov/ciwqs/readOnly/CiwqsReportServlet?placeID=S894173&reportName=facilityAtAGlance",
+        "https://ourairports.com/airports/KSTS/"
+      ]
+    },
+    {
+      "id": "reach-ca-2",
+      "operator": "reach",
+      "name": "REACH 2 - Stockton, CA",
+      "city": "Stockton",
+      "state": "CA",
+      "lat": 37.89392,
+      "lng": -121.2486461,
+      "mode": "Rotor-wing",
+      "locationNote": "Approximate Stockton Metropolitan Airport pad near Lindbergh Street. Exact aircraft staging is unverified.",
+      "county": "06077",
+      "sources": [
+        "https://info.proservice.com/hubfs/AirMed/AMCN%20Base%20List%2009.21.2026%20-%20AMCN.pdf",
+        "https://www.airmedcarenetwork.com/service-area",
+        "https://www.reachair.com/services/service-area",
+        "https://ciwqs.waterboards.ca.gov/ciwqs/readOnly/CiwqsReportServlet?placeID=S906854&reportName=facilityAtAGlance",
+        "https://www.openstreetmap.org/way/671169498",
+        "https://ourairports.com/airports/KSCK/"
+      ]
+    },
+    {
+      "id": "reach-ca-3",
+      "operator": "reach",
+      "name": "REACH 3 - Napa, CA",
+      "city": "Napa",
+      "state": "CA",
+      "lat": 38.219994,
+      "lng": -122.2754,
+      "mode": "Rotor-wing",
+      "locationNote": "Approximate Napa County Airport facility. State and operator records place REACH 3 in Napa. Exact aircraft staging is unverified.",
+      "county": "06055",
+      "sources": [
+        "https://info.proservice.com/hubfs/AirMed/AMCN%20Base%20List%2009.21.2026%20-%20AMCN.pdf",
+        "https://www.airmedcarenetwork.com/service-area",
+        "https://www.reachair.com/services/service-area",
+        "https://ciwqs.waterboards.ca.gov/ciwqs/readOnly/CiwqsReportServlet?placeID=S885941&reportName=facilityAtAGlance",
+        "https://ourairports.com/airports/KAPC/"
+      ]
+    },
+    {
+      "id": "reach-ca-5",
+      "operator": "reach",
+      "name": "REACH 5 - Redding, CA",
+      "city": "Redding",
+      "state": "CA",
+      "lat": 40.52106,
+      "lng": -122.297574,
+      "mode": "Rotor-wing",
+      "locationNote": "Approximate Redding Regional Airport north side. State and operator directories associate both aircraft with Old Oregon Trail. Other references place the helicopter downtown. Exact aircraft staging is unverified.",
+      "siteGroup": "redding-airport",
+      "county": "06089",
+      "sources": [
+        "https://info.proservice.com/hubfs/AirMed/AMCN%20Base%20List%2009.21.2026%20-%20AMCN.pdf",
+        "https://www.airmedcarenetwork.com/service-area",
+        "https://www.reachair.com/services/service-area",
+        "https://ciwqs.waterboards.ca.gov/ciwqs/readOnly/CiwqsReportServlet?placeID=S891977&reportName=facilityAtAGlance",
+        "https://redding.airportstudy.net/wp-content/uploads/sites/47/2025/04/Redding-Regional-Airport-Energy-Audit_20241031.pdf#page=5",
+        "https://ourairports.com/airports/KRDD/"
+      ]
+    },
+    {
+      "id": "reach-ca-6",
+      "operator": "reach",
+      "name": "REACH 6 - Lakeport, CA",
+      "city": "Lakeport",
+      "state": "CA",
+      "lat": 38.988575,
+      "lng": -122.894392,
+      "mode": "Rotor-wing",
+      "locationNote": "Approximate Lampson Field facility on Highland Springs Road. Exact aircraft staging is unverified.",
+      "county": "06033",
+      "sources": [
+        "https://info.proservice.com/hubfs/AirMed/AMCN%20Base%20List%2009.21.2026%20-%20AMCN.pdf",
+        "https://www.airmedcarenetwork.com/service-area",
+        "https://www.reachair.com/services/service-area",
+        "https://ciwqs.waterboards.ca.gov/ciwqs/readOnly/CiwqsReportServlet?placeID=S898643&reportName=facilityAtAGlance",
+        "https://ourairports.com/airports/K1O2/"
+      ]
+    },
+    {
+      "id": "reach-ca-7",
+      "operator": "reach",
+      "name": "REACH 7 - Olivehurst, CA",
+      "city": "Olivehurst",
+      "state": "CA",
+      "lat": 39.097336,
+      "lng": -121.56685,
+      "mode": "Rotor-wing",
+      "locationNote": "Approximate Yuba County Airport, also listed as Marysville. Exact aircraft staging is unverified.",
+      "county": "06115",
+      "sources": [
+        "https://info.proservice.com/hubfs/AirMed/AMCN%20Base%20List%2009.21.2026%20-%20AMCN.pdf",
+        "https://www.airmedcarenetwork.com/service-area",
+        "https://www.reachair.com/services/service-area",
+        "https://ciwqs.waterboards.ca.gov/ciwqs/readOnly/CiwqsReportServlet?placeID=S889699&reportName=facilityAtAGlance",
+        "https://www.openstreetmap.org/way/1024364402",
+        "https://ourairports.com/airports/KMYV/"
+      ]
+    },
+    {
+      "id": "reach-ca-9",
+      "operator": "reach",
+      "name": "REACH 9 - Imperial, CA",
+      "city": "Imperial",
+      "state": "CA",
+      "lat": 32.8349341,
+      "lng": -115.5722702,
+      "mode": "Rotor-wing",
+      "locationNote": "Approximate Imperial County Airport apron. Exact aircraft staging is unverified.",
+      "county": "06025",
+      "sources": [
+        "https://info.proservice.com/hubfs/AirMed/AMCN%20Base%20List%2009.21.2026%20-%20AMCN.pdf",
+        "https://www.airmedcarenetwork.com/service-area",
+        "https://www.reachair.com/services/service-area",
+        "https://ciwqs.waterboards.ca.gov/ciwqs/readOnly/CiwqsReportServlet?placeID=S888929&reportName=facilityAtAGlance",
+        "https://www.openstreetmap.org/way/1369197356",
+        "https://ourairports.com/airports/KIPL/"
+      ]
+    },
+    {
+      "id": "reach-ca-11",
+      "operator": "reach",
+      "name": "REACH 11 - Brawley, CA",
+      "city": "Brawley",
+      "state": "CA",
+      "lat": 32.991498,
+      "lng": -115.517378,
+      "mode": "Rotor-wing",
+      "locationNote": "Approximate Brawley Municipal Airport area near the North Eastern Avenue facility. Exact aircraft staging is unverified.",
+      "county": "06025",
+      "sources": [
+        "https://info.proservice.com/hubfs/AirMed/AMCN%20Base%20List%2009.21.2026%20-%20AMCN.pdf",
+        "https://www.airmedcarenetwork.com/service-area",
+        "https://www.reachair.com/services/service-area",
+        "https://ciwqs.waterboards.ca.gov/ciwqs/readOnly/CiwqsReportServlet?placeID=S900340&reportName=facilityAtAGlance",
+        "https://npiregistry.cms.hhs.gov/provider-view/1134169535",
+        "https://ourairports.com/airports/KBWC/"
+      ]
+    },
+    {
+      "id": "reach-ca-13",
+      "operator": "reach",
+      "name": "REACH 13 - Victorville, CA",
+      "city": "Victorville",
+      "state": "CA",
+      "lat": 34.590272,
+      "lng": -117.371591,
+      "mode": "Rotor-wing",
+      "locationNote": "Approximate Southern California Logistics Airport, Readiness Street facility. Exact aircraft staging is unverified.",
+      "county": "06071",
+      "sources": [
+        "https://info.proservice.com/hubfs/AirMed/AMCN%20Base%20List%2009.21.2026%20-%20AMCN.pdf",
+        "https://www.airmedcarenetwork.com/service-area",
+        "https://www.reachair.com/services/service-area",
+        "https://ciwqs.waterboards.ca.gov/ciwqs/readOnly/CiwqsReportServlet?placeID=S900366&reportName=facilityAtAGlance",
+        "https://ourairports.com/airports/KVCV/"
+      ]
+    },
+    {
+      "id": "reach-ca-16",
+      "operator": "reach",
+      "name": "REACH 16 - Oceanside, CA",
+      "city": "Oceanside",
+      "state": "CA",
+      "lat": 33.2116232,
+      "lng": -117.3541542,
+      "mode": "Rotor-wing",
+      "locationNote": "Approximate Oceanside Fire Department heliport on Jones Road. Exact aircraft staging is unverified.",
+      "county": "06073",
+      "sources": [
+        "https://info.proservice.com/hubfs/AirMed/AMCN%20Base%20List%2009.21.2026%20-%20AMCN.pdf",
+        "https://www.airmedcarenetwork.com/service-area",
+        "https://www.reachair.com/services/service-area",
+        "https://ciwqs.waterboards.ca.gov/ciwqs/readOnly/CiwqsReportServlet?placeID=S885417&reportName=facilityAtAGlance",
+        "https://www.openstreetmap.org/node/13182010005",
+        "https://ourairports.com/airports/CN30/"
+      ]
+    },
+    {
+      "id": "reach-ca-17",
+      "operator": "reach",
+      "name": "REACH 17 - Mather, CA",
+      "city": "Mather",
+      "state": "CA",
+      "lat": 38.555741,
+      "lng": -121.313708,
+      "mode": "Rotor-wing",
+      "locationNote": "Approximate Mather Airport, Missile Way facility. Exact aircraft staging is unverified.",
+      "county": "06067",
+      "sources": [
+        "https://info.proservice.com/hubfs/AirMed/AMCN%20Base%20List%2009.21.2026%20-%20AMCN.pdf",
+        "https://www.airmedcarenetwork.com/service-area",
+        "https://www.reachair.com/services/service-area",
+        "https://ciwqs.waterboards.ca.gov/ciwqs/readOnly/CiwqsReportServlet?placeID=S899625&reportName=facilityAtAGlance",
+        "https://ourairports.com/airports/KMHR/"
+      ]
+    },
+    {
+      "id": "reach-ca-18",
+      "operator": "reach",
+      "name": "REACH 18 - Willits, CA",
+      "city": "Willits",
+      "state": "CA",
+      "lat": 39.4526279,
+      "lng": -123.3736642,
+      "mode": "Rotor-wing",
+      "locationNote": "Approximate Willits Municipal Airport apron. Exact aircraft staging is unverified.",
+      "county": "06045",
+      "sources": [
+        "https://info.proservice.com/hubfs/AirMed/AMCN%20Base%20List%2009.21.2026%20-%20AMCN.pdf",
+        "https://www.airmedcarenetwork.com/service-area",
+        "https://www.reachair.com/services/service-area",
+        "https://ciwqs.waterboards.ca.gov/ciwqs/readOnly/CiwqsReportServlet?placeID=S898638&reportName=facilityAtAGlance",
+        "https://www.openstreetmap.org/way/30289752",
+        "https://ourairports.com/airports/KO28/"
+      ]
+    },
+    {
+      "id": "reach-ca-21",
+      "operator": "reach",
+      "name": "REACH 21 - Alpine, CA",
+      "city": "Alpine",
+      "state": "CA",
+      "lat": 32.844379,
+      "lng": -116.6971332,
+      "mode": "Rotor-wing",
+      "locationNote": "Approximate Viejas helipad near Willows Road. Exact aircraft staging is unverified.",
+      "county": "06073",
+      "sources": [
+        "https://info.proservice.com/hubfs/AirMed/AMCN%20Base%20List%2009.21.2026%20-%20AMCN.pdf",
+        "https://www.airmedcarenetwork.com/service-area",
+        "https://www.reachair.com/services/service-area",
+        "https://ciwqs.waterboards.ca.gov/ciwqs/readOnly/CiwqsReportServlet?placeID=S900320&reportName=facilityAtAGlance",
+        "https://www.openstreetmap.org/way/967632100"
+      ]
+    },
+    {
+      "id": "reach-ca-22",
+      "operator": "reach",
+      "name": "REACH 22 / UCLA - Burbank, CA",
+      "city": "Burbank",
+      "state": "CA",
+      "lat": 34.200742,
+      "lng": -118.363018,
+      "mode": "Rotor-wing",
+      "locationNote": "Approximate Hollywood Burbank Airport, Sherman Way facility serving UCLA. Exact aircraft staging is unverified.",
+      "county": "06037",
+      "sources": [
+        "https://info.proservice.com/hubfs/AirMed/AMCN%20Base%20List%2009.21.2026%20-%20AMCN.pdf",
+        "https://www.airmedcarenetwork.com/service-area",
+        "https://www.reachair.com/services/service-area",
+        "https://ciwqs.waterboards.ca.gov/ciwqs/readOnly/CiwqsReportServlet?placeID=S894175&reportName=facilityAtAGlance",
+        "https://ourairports.com/airports/KBUR/"
+      ]
+    },
+    {
+      "id": "reach-ca-31",
+      "operator": "reach",
+      "name": "REACH 31 / Air George - Madera, CA",
+      "city": "Madera",
+      "state": "CA",
+      "lat": 36.8825841,
+      "lng": -119.8001078,
+      "mode": "Rotor-wing",
+      "locationNote": "Approximate Valley Children\u2019s Hospital heliport. Several pads serve the campus. Exact aircraft staging is unverified.",
+      "county": "06039",
+      "sources": [
+        "https://info.proservice.com/hubfs/AirMed/AMCN%20Base%20List%2009.21.2026%20-%20AMCN.pdf",
+        "https://www.airmedcarenetwork.com/service-area",
+        "https://www.reachair.com/services/service-area",
+        "https://npiregistry.cms.hhs.gov/provider-view/1700802006",
+        "https://www.openstreetmap.org/way/579384573",
+        "https://ourairports.com/airports/9CL6/"
+      ]
+    },
+    {
+      "id": "reach-ca-32",
+      "operator": "reach",
+      "name": "REACH 32 / Contra Costa Fire - Concord, CA",
+      "city": "Concord",
+      "state": "CA",
+      "lat": 37.9979251,
+      "lng": -122.0577549,
+      "mode": "Rotor-wing",
+      "locationNote": "Approximate Buchanan Field, Marsh Drive helicopter facility. Exact aircraft staging is unverified.",
+      "county": "06013",
+      "sources": [
+        "https://info.proservice.com/hubfs/AirMed/AMCN%20Base%20List%2009.21.2026%20-%20AMCN.pdf",
+        "https://www.airmedcarenetwork.com/service-area",
+        "https://www.reachair.com/services/service-area",
+        "https://ciwqs.waterboards.ca.gov/ciwqs/readOnly/CiwqsReportServlet?placeID=S894172&reportName=facilityAtAGlance",
+        "https://www.openstreetmap.org/way/1034623969",
+        "https://ourairports.com/airports/KCCR/"
+      ]
+    },
+    {
+      "id": "reach-ca-33",
+      "operator": "reach",
+      "name": "REACH 33 - Gilroy, CA",
+      "city": "Gilroy",
+      "state": "CA",
+      "lat": 37.037394,
+      "lng": -121.573318,
+      "mode": "Rotor-wing",
+      "locationNote": "Approximate Cohansey Avenue facility near St. Louise Regional Hospital. Exact aircraft staging is unverified.",
+      "county": "06085",
+      "sources": [
+        "https://info.proservice.com/hubfs/AirMed/AMCN%20Base%20List%2009.21.2026%20-%20AMCN.pdf",
+        "https://www.airmedcarenetwork.com/service-area",
+        "https://www.reachair.com/services/service-area",
+        "https://ciwqs.waterboards.ca.gov/ciwqs/readOnly/CiwqsReportServlet?placeID=S885401&reportName=facilityAtAGlance",
+        "https://npiregistry.cms.hhs.gov/provider-view/1609796895",
+        "https://ourairports.com/airports/5CL2/"
+      ]
+    },
+    {
+      "id": "reach-ca-34",
+      "operator": "reach",
+      "name": "REACH 34 - Auburn, CA",
+      "city": "Auburn",
+      "state": "CA",
+      "lat": 38.9340662,
+      "lng": -121.0533715,
+      "mode": "Rotor-wing",
+      "locationNote": "Approximate Auburn heliport on Lincoln Way. Exact aircraft staging is unverified.",
+      "county": "06061",
+      "sources": [
+        "https://info.proservice.com/hubfs/AirMed/AMCN%20Base%20List%2009.21.2026%20-%20AMCN.pdf",
+        "https://www.airmedcarenetwork.com/service-area",
+        "https://www.reachair.com/services/service-area",
+        "https://ciwqs.waterboards.ca.gov/ciwqs/readOnly/CiwqsReportServlet?placeID=S899447&reportName=facilityAtAGlance",
+        "https://npiregistry.cms.hhs.gov/provider-view/1306766506",
+        "https://www.openstreetmap.org/way/1164512214",
+        "https://ourairports.com/airports/8CA2/"
+      ]
+    },
+    {
+      "id": "reach-ca-35",
+      "operator": "reach",
+      "name": "REACH 35 - Ukiah, CA",
+      "city": "Ukiah",
+      "state": "CA",
+      "lat": 39.1320095,
+      "lng": -123.20406,
+      "mode": "Rotor-wing",
+      "locationNote": "Approximate Ukiah Municipal Airport helicopter pads. Exact aircraft staging is unverified.",
+      "county": "06045",
+      "sources": [
+        "https://info.proservice.com/hubfs/AirMed/AMCN%20Base%20List%2009.21.2026%20-%20AMCN.pdf",
+        "https://www.airmedcarenetwork.com/service-area",
+        "https://www.reachair.com/services/service-area",
+        "https://ciwqs.waterboards.ca.gov/ciwqs/readOnly/CiwqsReportServlet?placeID=S889701&reportName=facilityAtAGlance",
+        "https://npiregistry.cms.hhs.gov/provider-view/1790603611",
+        "https://www.openstreetmap.org/way/701148005",
+        "https://ourairports.com/airports/KUKI/"
+      ]
+    },
+    {
+      "id": "reach-ca-36",
+      "operator": "reach",
+      "name": "REACH 36 - Salinas, CA",
+      "city": "Salinas",
+      "state": "CA",
+      "lat": 36.6659527,
+      "lng": -121.61013,
+      "mode": "Rotor-wing",
+      "locationNote": "Approximate Salinas Municipal Airport helicopter pad. Exact aircraft staging is unverified.",
+      "county": "06053",
+      "sources": [
+        "https://info.proservice.com/hubfs/AirMed/AMCN%20Base%20List%2009.21.2026%20-%20AMCN.pdf",
+        "https://www.airmedcarenetwork.com/service-area",
+        "https://www.reachair.com/services/service-area",
+        "https://ciwqs.waterboards.ca.gov/ciwqs/readOnly/CiwqsReportServlet?placeID=S885399&reportName=facilityAtAGlance",
+        "https://npiregistry.cms.hhs.gov/provider-view/1326968520",
+        "https://www.openstreetmap.org/node/1256316846",
+        "https://ourairports.com/airports/KSNS/"
+      ]
+    },
+    {
+      "id": "reach-ca-37",
+      "operator": "reach",
+      "name": "REACH 37 - South Lake Tahoe, CA",
+      "city": "South Lake Tahoe",
+      "state": "CA",
+      "lat": 38.8928471,
+      "lng": -119.997977,
+      "mode": "Rotor-wing",
+      "locationNote": "Approximate Lake Tahoe Airport apron near Lisa Maloff Way. Exact aircraft staging is unverified.",
+      "county": "06017",
+      "sources": [
+        "https://info.proservice.com/hubfs/AirMed/AMCN%20Base%20List%2009.21.2026%20-%20AMCN.pdf",
+        "https://www.airmedcarenetwork.com/service-area",
+        "https://www.reachair.com/services/service-area",
+        "https://ciwqs.waterboards.ca.gov/ciwqs/readOnly/CiwqsReportServlet?placeID=S894176&reportName=facilityAtAGlance",
+        "https://npiregistry.cms.hhs.gov/provider-view/1669392874",
+        "https://www.openstreetmap.org/way/221397268",
+        "https://ourairports.com/airports/KTVL/"
+      ]
+    },
+    {
+      "id": "reach-ca-38",
+      "operator": "reach",
+      "name": "REACH 38 - Santa Maria, CA",
+      "city": "Santa Maria",
+      "state": "CA",
+      "lat": 34.89069,
+      "lng": -120.4485,
+      "mode": "Rotor-wing",
+      "locationNote": "Approximate Santa Maria Public Airport, Mitchell Road facility. Exact aircraft staging is unverified.",
+      "county": "06083",
+      "sources": [
+        "https://info.proservice.com/hubfs/AirMed/AMCN%20Base%20List%2009.21.2026%20-%20AMCN.pdf",
+        "https://www.airmedcarenetwork.com/service-area",
+        "https://www.reachair.com/services/service-area",
+        "https://ciwqs.waterboards.ca.gov/ciwqs/readOnly/CiwqsReportServlet?placeID=S886323&reportName=facilityAtAGlance",
+        "https://ourairports.com/airports/KSMX/"
+      ]
+    },
+    {
+      "id": "reach-ca-39",
+      "operator": "reach",
+      "name": "REACH 39 / UCSF Benioff - Oakland, CA",
+      "city": "Oakland",
+      "state": "CA",
+      "lat": 37.727235,
+      "lng": -122.204895,
+      "mode": "Rotor-wing",
+      "locationNote": "Approximate Oakland airport, Earhart Road facility serving UCSF Benioff Children\u2019s Hospital. Exact aircraft staging is unverified.",
+      "county": "06001",
+      "sources": [
+        "https://info.proservice.com/hubfs/AirMed/AMCN%20Base%20List%2009.21.2026%20-%20AMCN.pdf",
+        "https://www.airmedcarenetwork.com/service-area",
+        "https://www.reachair.com/services/service-area",
+        "https://ciwqs.waterboards.ca.gov/ciwqs/readOnly/CiwqsReportServlet?placeID=S889033&reportName=facilityAtAGlance",
+        "https://npiregistry.cms.hhs.gov/provider-view/1437079647",
+        "https://ourairports.com/airports/KOAK/"
+      ]
+    },
+    {
+      "id": "reach-ca-41",
+      "operator": "reach",
+      "name": "REACH 41 - Modesto, CA",
+      "city": "Modesto",
+      "state": "CA",
+      "lat": 37.6692696,
+      "lng": -120.9726393,
+      "mode": "Rotor-wing",
+      "locationNote": "Approximate Memorial Medical Center heliport near Spanos Court. Exact aircraft staging is unverified.",
+      "county": "06099",
+      "sources": [
+        "https://info.proservice.com/hubfs/AirMed/AMCN%20Base%20List%2009.21.2026%20-%20AMCN.pdf",
+        "https://www.airmedcarenetwork.com/service-area",
+        "https://www.reachair.com/services/service-area",
+        "https://ciwqs.waterboards.ca.gov/ciwqs/readOnly/CiwqsReportServlet?placeID=S888930&reportName=facilityAtAGlance",
+        "https://npiregistry.cms.hhs.gov/provider-view/1285554402",
+        "https://www.openstreetmap.org/way/476638933",
+        "https://ourairports.com/airports/US-0223/"
+      ]
+    },
+    {
+      "id": "reach-ca-42",
+      "operator": "reach",
+      "name": "REACH 42 - Merced, CA",
+      "city": "Merced",
+      "state": "CA",
+      "lat": 37.2882147,
+      "lng": -120.5124365,
+      "mode": "Rotor-wing",
+      "locationNote": "Approximate Merced Regional Airport helicopter pad near Macready Drive. Exact aircraft staging is unverified.",
+      "county": "06047",
+      "sources": [
+        "https://info.proservice.com/hubfs/AirMed/AMCN%20Base%20List%2009.21.2026%20-%20AMCN.pdf",
+        "https://www.airmedcarenetwork.com/service-area",
+        "https://www.reachair.com/services/service-area",
+        "https://ciwqs.waterboards.ca.gov/ciwqs/readOnly/CiwqsReportServlet?placeID=S894171&reportName=facilityAtAGlance",
+        "https://npiregistry.cms.hhs.gov/provider-view/1265246912",
+        "https://www.openstreetmap.org/node/2111653836",
+        "https://ourairports.com/airports/KMCE/"
+      ]
+    },
+    {
+      "id": "reach-ca-50",
+      "operator": "reach",
+      "name": "REACH 50 - Redding, CA",
+      "city": "Redding",
+      "state": "CA",
+      "lat": 40.52106,
+      "lng": -122.297574,
+      "mode": "Fixed-wing",
+      "locationNote": "Approximate Redding Regional Airport north side. REACH 5 and 50 share an airport reference. Other listings mention Sacramento. Exact aircraft staging is unverified.",
+      "siteGroup": "redding-airport",
+      "county": "06089",
+      "sources": [
+        "https://info.proservice.com/hubfs/AirMed/AMCN%20Base%20List%2009.21.2026%20-%20AMCN.pdf",
+        "https://www.airmedcarenetwork.com/service-area",
+        "https://www.reachair.com/services/service-area",
+        "https://ciwqs.waterboards.ca.gov/ciwqs/readOnly/CiwqsReportServlet?placeID=S891977&reportName=facilityAtAGlance",
+        "https://redding.airportstudy.net/wp-content/uploads/sites/47/2025/04/Redding-Regional-Airport-Energy-Audit_20241031.pdf#page=5",
+        "https://www.openstreetmap.org/way/1558420405",
+        "https://ourairports.com/airports/KRDD/"
+      ]
+    },
+    {
+      "id": "reach-ca-61",
+      "operator": "reach",
+      "name": "REACH 61 - McClellan, CA",
+      "city": "McClellan",
+      "state": "CA",
+      "lat": 38.673594,
+      "lng": -121.393113,
+      "mode": "Fixed-wing",
+      "locationNote": "Approximate McClellan Airfield, Price Avenue facility. Exact aircraft staging is unverified.",
+      "county": "06067",
+      "sources": [
+        "https://info.proservice.com/hubfs/AirMed/AMCN%20Base%20List%2009.21.2026%20-%20AMCN.pdf",
+        "https://www.airmedcarenetwork.com/service-area",
+        "https://www.reachair.com/services/service-area",
+        "https://npiregistry.cms.hhs.gov/provider-view/1659291896",
+        "https://ourairports.com/airports/KMCC/"
+      ]
+    },
+    {
+      "id": "reach-ca-62",
+      "operator": "reach",
+      "name": "REACH 62 / Sierra Lifeflight - Bishop, CA",
+      "city": "Bishop",
+      "state": "CA",
+      "lat": 37.3703736,
+      "lng": -118.364714,
+      "mode": "Fixed-wing",
+      "locationNote": "Approximate Eastern Sierra Regional Airport apron. Sierra Lifeflight and Guardian listings refer to the same airport. Exact aircraft staging is unverified.",
+      "county": "06027",
+      "sources": [
+        "https://info.proservice.com/hubfs/AirMed/AMCN%20Base%20List%2009.21.2026%20-%20AMCN.pdf",
+        "https://www.airmedcarenetwork.com/service-area",
+        "https://www.reachair.com/services/service-area",
+        "https://www.openstreetmap.org/way/1368640642",
+        "https://ourairports.com/airports/KBIH/"
+      ]
+    },
+    {
+      "id": "reach-ca-82",
+      "operator": "reach",
+      "name": "REACH 82 - Porterville, CA",
+      "city": "Porterville",
+      "state": "CA",
+      "lat": 36.03021,
+      "lng": -119.06053,
+      "mode": "Rotor-wing",
+      "locationNote": "Approximate Porterville Municipal Airport pad area. Street listings differ from the operator map. Exact aircraft staging is unverified.",
+      "county": "06107",
+      "sources": [
+        "https://info.proservice.com/hubfs/AirMed/AMCN%20Base%20List%2009.21.2026%20-%20AMCN.pdf",
+        "https://www.airmedcarenetwork.com/service-area",
+        "https://www.reachair.com/services/service-area",
+        "https://ciwqs.waterboards.ca.gov/ciwqs/readOnly/CiwqsReportServlet?placeID=S911052&reportName=facilityAtAGlance",
+        "https://www.lianmedia.us/products/reach-airbus-h1125-reach-82-n62rx-porterville",
+        "https://ourairports.com/airports/KPTV/"
+      ]
+    },
+    {
+      "id": "reach-ca-81",
+      "operator": "reach",
+      "name": "REACH 81 - Bermuda Dunes, CA",
+      "city": "Bermuda Dunes",
+      "state": "CA",
+      "lat": 33.744755,
+      "lng": -116.270278,
+      "mode": "Rotor-wing",
+      "locationNote": "Approximate Bermuda Dunes Airport apron on Avenue 42. Exact aircraft staging is unverified.",
+      "county": "06065",
+      "sources": [
+        "https://info.proservice.com/hubfs/AirMed/AMCN%20Base%20List%2009.21.2026%20-%20AMCN.pdf",
+        "https://www.airmedcarenetwork.com/service-area",
+        "https://www.reachair.com/services/service-area",
+        "https://ciwqs.waterboards.ca.gov/ciwqs/readOnly/CiwqsReportServlet?placeID=S911060&reportName=facilityAtAGlance",
+        "https://ourairports.com/airports/KUDD/"
+      ]
+    },
+    {
+      "id": "reach-ca-43",
+      "operator": "reach",
+      "name": "REACH 43 - Apple Valley, CA",
+      "city": "Apple Valley",
+      "state": "CA",
+      "lat": 34.542134,
+      "lng": -117.268338,
+      "mode": "Rotor-wing",
+      "locationNote": "Approximate Kasota Road facility near St. Mary Medical Center. Older records place this unit in Victorville. Exact aircraft staging is unverified.",
+      "county": "06071",
+      "sources": [
+        "https://info.proservice.com/hubfs/AirMed/AMCN%20Base%20List%2009.21.2026%20-%20AMCN.pdf",
+        "https://www.airmedcarenetwork.com/service-area",
+        "https://www.reachair.com/services/service-area",
+        "https://ourairports.com/airports/79CA/"
+      ]
+    },
+    {
+      "id": "reach-ca-80",
+      "operator": "reach",
+      "name": "REACH 80 - Williams, CA",
+      "city": "Williams",
+      "state": "CA",
+      "lat": 39.160826,
+      "lng": -122.132317,
+      "mode": "Rotor-wing",
+      "locationNote": "Approximate Williams Gliderport facility near Husted Road. Exact aircraft staging is unverified.",
+      "county": "06011",
+      "sources": [
+        "https://info.proservice.com/hubfs/AirMed/AMCN%20Base%20List%2009.21.2026%20-%20AMCN.pdf",
+        "https://www.airmedcarenetwork.com/service-area",
+        "https://www.reachair.com/services/service-area",
+        "https://ciwqs.waterboards.ca.gov/ciwqs/readOnly/CiwqsReportServlet?placeID=S905713&reportName=facilityAtAGlance",
+        "https://www.williamssoaring.com/pdfs/Reach80v4.pdf",
+        "https://ourairports.com/airports/CN12/"
+      ]
+    },
+    {
+      "id": "reach-ca-67",
+      "operator": "reach",
+      "name": "REACH 67 - Murrieta, CA",
+      "city": "Murrieta",
+      "state": "CA",
+      "lat": 33.573817,
+      "lng": -117.131776,
+      "mode": "Fixed-wing",
+      "locationNote": "Approximate French Valley Airport facility on Sky Canyon Drive. Exact aircraft staging is unverified.",
+      "county": "06065",
+      "sources": [
+        "https://info.proservice.com/hubfs/AirMed/AMCN%20Base%20List%2009.21.2026%20-%20AMCN.pdf",
+        "https://www.airmedcarenetwork.com/service-area",
+        "https://www.reachair.com/services/service-area",
+        "https://ourairports.com/airports/KF70/"
+      ]
+    },
+    {
+      "id": "reach-ca-86",
+      "operator": "reach",
+      "name": "REACH 86 - Fort Hunter Liggett, CA",
+      "city": "Fort Hunter Liggett",
+      "state": "CA",
+      "lat": 35.9935,
+      "lng": -121.237,
+      "mode": "Rotor-wing",
+      "locationNote": "Approximate Tusi heliport reference at Fort Hunter Liggett. Exact aircraft staging is unverified.",
+      "county": "06053",
+      "sources": [
+        "https://info.proservice.com/hubfs/AirMed/AMCN%20Base%20List%2009.21.2026%20-%20AMCN.pdf",
+        "https://www.airmedcarenetwork.com/service-area",
+        "https://www.reachair.com/services/service-area",
+        "https://npiregistry.cms.hhs.gov/provider-view/1306773007",
+        "https://ourairports.com/airports/HGT/"
+      ]
+    }
+  ],
+  "geometry": {
+    "source": "https://tigerweb.geo.census.gov/arcgis/rest/services/Generalized_ACS2024/State_County/MapServer",
+    "countyCount": 58,
+    "radiusMeters": 138900,
+    "method": "WGS84 distance to generalized county boundaries. Circles show geographic distance only."
+  },
+  "inventoryChecks": [
+    "https://www.airmedcarenetwork.com/service-area",
+    "https://info.proservice.com/hubfs/AirMed/AMCN%20Base%20List%2009.21.2026%20-%20AMCN.pdf",
+    "https://www.reachair.com/services/service-area",
+    "https://www.guardianflight.com/services/service-area",
+    "https://ciwqs.waterboards.ca.gov/ciwqs/readOnly/PublicReportPartyAtGlanceServlet?paagrPartyID=S664971&reportID=2",
+    "https://www.med-trans.net/services/service-area",
+    "https://www.lifeteam.net/services/service-area",
+    "https://airmed.com/about-us/our-bases"
+  ],
+  "unplottedUnresolved": [
+    {
+      "program": "REACH 102",
+      "reason": "Operator lists Brawley. The state associates this address with 11. An older county response map mentions 102. Separate current aircraft and staging remain uncertain.",
+      "sources": [
+        "https://www.reachair.com/services/service-area",
+        "https://info.proservice.com/hubfs/AirMed/AMCN%20Base%20List%2009.21.2026%20-%20AMCN.pdf",
+        "https://ciwqs.waterboards.ca.gov/ciwqs/readOnly/CiwqsReportServlet?placeID=S900340&reportName=facilityAtAGlance",
+        "https://www.icphd.org/assets/Emergency-Medical-Services/EMS-Policies-Protocols-Procedures-Foms/New-Updates-6.28.24/4240-Air-Ambulance-Activation.pdf#page=8"
+      ]
+    },
+    {
+      "program": "Watsonville, Murrieta rotor, additional Concord and Blythe listings",
+      "reason": "Historic references do not establish additional current operations. Murrieta fixed-wing and Concord 32 are mapped.",
+      "sources": [
+        "https://ciwqs.waterboards.ca.gov/ciwqs/readOnly/PublicReportPartyAtGlanceServlet?paagrPartyID=S664971&reportID=2",
+        "https://www.reachair.com/services/service-area",
+        "https://info.proservice.com/hubfs/AirMed/AMCN%20Base%20List%2009.21.2026%20-%20AMCN.pdf"
+      ]
+    },
+    {
+      "program": "Camino and Fresno",
+      "reason": "Provider registrations alone do not establish active flight bases.",
+      "sources": [
+        "https://npiregistry.cms.hhs.gov/provider-view/1730080581",
+        "https://npiregistry.cms.hhs.gov/provider-view/1629388061",
+        "https://www.reachair.com/services/service-area",
+        "https://info.proservice.com/hubfs/AirMed/AMCN%20Base%20List%2009.21.2026%20-%20AMCN.pdf"
+      ]
+    }
+  ],
+  "limitations": [
+    "Redding uses a shared airport reference. Apple Valley uses the current operator facility instead of an older Victorville listing. Eureka uses the McKinleyville airport. Hospital partners are not counted twice.",
+    "Neighboring states are still under review. An airport, pad or facility position does not establish aircraft availability, a specific hangar or membership eligibility.",
+    "Mapped features \u00a9 OpenStreetMap contributors, https://www.openstreetmap.org/copyright."
+  ]
+}

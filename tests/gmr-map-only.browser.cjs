@@ -9,7 +9,12 @@ const readData=(file,key)=>{const context={window:{}};vm.runInNewContext(fs.read
 const full=readData('data.js','GMR_MAP_DATA'),clean=readData('map-only-data.js','GMR_MAP_ONLY_DATA');
 const social=new Map(readData('facebook-data.js','GMR_FACEBOOK_DATA').rows.map(r=>[r.id,r]));
 const fields=['id','operator','name','city','state','mode','lat','lng','circle','siteGroup','locationNote'];
-assert.equal(clean.bases.length,308);
+assert.equal(clean.bases.length,344);
+const california=clean.bases.filter(base=>base.state==='CA');
+assert.equal(california.length,36);
+assert.equal(california.filter(base=>base.mode==='Rotor-wing').length,30);
+assert.equal(clean.counties.features.filter(feature=>feature.properties.geoid.startsWith('06')).length,58);
+assert.equal(california.find(base=>base.id==='reach-ca-67').mode,'Fixed-wing');
 const nevada=clean.bases.filter(base=>base.state==='NV');
 assert.equal(nevada.length,8);
 assert.equal(nevada.filter(base=>base.mode==='Rotor-wing').length,3);
@@ -32,7 +37,7 @@ assert.equal(clean.bases.find(b=>b.id==='gf-id-233').mode,'Rotor-wing');
 assert.equal(clean.bases.find(b=>b.id==='gf-id-233').lat,42.874456775);
 assert.equal(clean.bases.find(b=>b.id==='gf-id-233').lng,-112.42230415);
 assert(clean.bases.find(b=>b.id==='gf-id-233').locationNote.includes('Approximate'));
-assert.equal(clean.reviewedStates.length,35);
+assert.equal(clean.reviewedStates.length,36);
 assert.equal(clean.bases.filter(b=>b.state==='MT').length,0);
 assert.equal(clean.counties.features.filter(f=>f.properties.geoid.startsWith('30')).length,56);
 assert.equal(clean.reviewedStates.filter(s=>s.code==='MT').length,1);
@@ -172,7 +177,7 @@ assert(clean.bases.find(b=>b.id==='gf-wy-204').lat>43.05);
 assert(!clean.bases.some(b=>b.state==='WY'&&/Basin|Powell|Rock Springs/.test(b.name)));
 assert.equal(clean.bases.filter(b=>b.state==='CO').length,12);
 assert.equal(clean.bases.filter(b=>b.state==='CO'&&b.mode==='Rotor-wing').length,9);
-assert.equal(clean.bases.filter(b=>b.operator==='reach').length,13);
+assert.equal(clean.bases.filter(b=>b.operator==='reach').length,49);
 assert.equal(clean.counties.features.filter(f=>f.properties.geoid.startsWith('08')).length,64);
 assert.equal(clean.bases.find(b=>b.id==='gf-co-071').mode,'Fixed-wing');
 assert.equal(clean.bases.find(b=>b.id==='mt-co-243').city,'Sterling');
@@ -208,8 +213,8 @@ assert.equal(clean.counties.features.filter(f=>f.properties.geoid.startsWith('05
 assert.equal(clean.bases.find(b=>b.id==='ael-22').city,'Clarksville');
 assert.equal(clean.counties.features.filter(f=>f.properties.geoid.startsWith('35')).length,33);
 assert(!clean.bases.some(b=>/GFL 007|GFL 032|GFL 066/.test(b.name)));
-const total=clean.bases.length,markerTotal=total-6,countyTotal=clean.counties.features.length;
-assert(!clean.bases.some(b=>b.id==='mt-alpine'||/Alpine/i.test(b.name)));
+const total=clean.bases.length,markerTotal=total-7,countyTotal=clean.counties.features.length;
+assert(!clean.bases.some(b=>b.id==='mt-alpine'||(b.state==='TX'&&/Alpine/i.test(b.name))));
 assert.equal(clean.radiusMeters,138900);
 assert.deepEqual(clean.counties.features.filter(f=>f.properties.geoid.startsWith('48')),full.counties.features);
 assert.equal(clean.counties.features.filter(f=>f.properties.geoid.startsWith('40')).length,77);
@@ -217,7 +222,7 @@ assert.deepEqual(clean.texas,full.texas);
 for(const b of clean.bases){
   assert(Object.keys(b).every(k=>fields.includes(k)));
   const original=full.bases.find(x=>x.id===b.id);
-  if(!['OK','NM','AR','KS','LA','TN','MS','AL','CO','WY','MN','WI','MI','OH','GA','FL','SC','NC','VA','WV','KY','IN','IL','MO','IA','NE','ID','UT','AZ','NV'].includes(b.state)){
+  if(!['OK','NM','AR','KS','LA','TN','MS','AL','CO','WY','MN','WI','MI','OH','GA','FL','SC','NC','VA','WV','KY','IN','IL','MO','IA','NE','ID','UT','AZ','NV','CA'].includes(b.state)){
     assert.equal(original.status,'Publicly supported');
     for(const [k,v] of Object.entries(b))assert.deepEqual(v,original[k]);
   }
@@ -237,7 +242,7 @@ assert(!/"(?:phone|roster|sources|confirmation|reviewItems|note)"\s*:/.test(JSON
     assert.equal(await page.locator('.base-marker').count(),markerTotal);
     assert.equal(await page.locator('.county').count(),countyTotal);
     assert.equal(await page.locator('.radius').count(),total);
-    for(const [group,aircraft,labels] of [['elko-airport','mixed',['REACH 23','REACH 58']],['reno-tahoe','fixed',['REACH 64','REACH 84']],['yuma-airport','mixed',['Flight 47','Flight 219']],['banner-casa-grande','rotor',['BannerAir 4','BannerAir 5']]]){
+    for(const [group,aircraft,labels] of [['redding-airport','mixed',['REACH 5 -','REACH 50 -']],['elko-airport','mixed',['REACH 23','REACH 58']],['reno-tahoe','fixed',['REACH 64','REACH 84']],['yuma-airport','mixed',['Flight 47','Flight 219']],['banner-casa-grande','rotor',['BannerAir 4','BannerAir 5']]]){
       const shared=page.locator('.base-marker[data-id="'+group+'-shared"]');
       assert.equal(await shared.getAttribute('data-aircraft'),aircraft);
       await shared.dispatchEvent('click');
@@ -257,6 +262,9 @@ assert(!/"(?:phone|roster|sources|confirmation|reviewItems|note)"\s*:/.test(JSON
     await page.locator('#reset').click();
     await page.waitForTimeout(350);
     await page.locator('#search').fill('Alpine');
+    assert.equal(await page.locator('.base-marker').count(),1);
+    assert.equal(await page.locator('.base-marker').getAttribute('data-id'),'reach-ca-21');
+    await page.locator('#search').fill('Alpine, TX');
     assert.equal(await page.locator('.base-marker').count(),0);
     assert.equal(await page.locator('.radius').count(),0);
     await page.locator('#search').fill('');
@@ -322,8 +330,8 @@ assert(!/"(?:phone|roster|sources|confirmation|reviewItems|note)"\s*:/.test(JSON
     await page.locator('#operators input[value="airmed"]').check();
     await page.locator('#search').fill('');
     await page.locator('#operators input[value="reach"]').uncheck();
-    assert.equal(await page.locator('.radius').count(),total-13);
-    assert.equal(await page.locator('.base-marker').count(),markerTotal-11);
+    assert.equal(await page.locator('.radius').count(),total-49);
+    assert.equal(await page.locator('.base-marker').count(),markerTotal-46);
     await page.locator('#operators input[value="reach"]').check();
     assert.equal(await page.locator('.radius').count(),total);
     await page.locator('#aircraft').selectOption('fixed');
@@ -370,9 +378,9 @@ assert(!/"(?:phone|roster|sources|confirmation|reviewItems|note)"\s*:/.test(JSON
       if(output)await page.screenshot({path:path.join(output,`map-only-tooltip-${width}.png`)});
       await page.locator('#search').fill('');
     }
-    for(const state of ['NV','AZ','UT','ID','MT','NE','IA','MO','IL','IN','KY','WV','VA','NC','SC','FL','GA','PA','OH','MI','WI','MN','ND','SD','WY','CO','AL','MS','TN','LA','KS','AR','NM','OK','TX','all']){
+    for(const state of ['CA','NV','AZ','UT','ID','MT','NE','IA','MO','IL','IN','KY','WV','VA','NC','SC','FL','GA','PA','OH','MI','WI','MN','ND','SD','WY','CO','AL','MS','TN','LA','KS','AR','NM','OK','TX','all']){
       await page.locator('#state-view').selectOption(state);
-      assert.equal(await page.locator('#state-note').isVisible(),['SD','ND','PA','GA','FL','SC','NC','VA','WV','KY','IN','IL','MO','IA','NE','MT','ID','UT','AZ','NV'].includes(state));
+      assert.equal(await page.locator('#state-note').isVisible(),['SD','ND','PA','GA','FL','SC','NC','VA','WV','KY','IN','IL','MO','IA','NE','MT','ID','UT','AZ','NV','CA'].includes(state));
       if(state==='MT')assert((await page.locator('#state-note').innerText()).includes('No current in-state'));
       if(state==='NE')assert((await page.locator('#state-note').innerText()).includes('Scottsbluff'));
       if(state==='IA')assert((await page.locator('#state-note').innerText()).includes('Keokuk'));
@@ -422,6 +430,6 @@ assert(!/"(?:phone|roster|sources|confirmation|reviewItems|note)"\s*:/.test(JSON
     const text=await page.locator('body').innerText();
     assert(!/roster|phone|internal|research snapshot|citation|owner.confirmed/i.test(text));
     assert.deepEqual(errors,[]);
-    console.log(JSON.stringify({passed:true,sites:total,markers:markerTotal,counties:countyTotal,alpineExcluded:true,noPrivateFields:true,geometryPreserved:true,allTooltips:true,filters:true,keyboard:true,viewports:[390,768,1440,1920]}));
+    console.log(JSON.stringify({passed:true,sites:total,markers:markerTotal,counties:countyTotal,texasAlpineExcluded:true,californiaAlpineIncluded:true,noPrivateFields:true,geometryPreserved:true,allTooltips:true,filters:true,keyboard:true,viewports:[390,768,1440,1920]}));
   }finally{await browser.close();}
 })().catch(e=>{console.error(e);process.exitCode=1;});

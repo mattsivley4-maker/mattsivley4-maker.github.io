@@ -1,5 +1,11 @@
 # Texas GMR Air Medical Map
 
+## Map-only California expansion — December 11, 2026
+
+California adds 58 counties and 36 operations at 35 markers. REACH 5 and 50 share a Redding airport marker. Only the helicopter appears in county results. REACH 21 is in Alpine, California. The pending Alpine, Texas, location stays excluded. See [California public evidence](california-public-evidence.json) for facility references, conflicting addresses and unplotted listings.
+
+The map now covers 36 states and 2,855 county equivalents with 344 records at 337 markers. The 75 NM rings use WGS84 distances of 138,900 meters from the mapped locations. Aircraft staging and service availability can vary.
+
 ## Map-only Nevada expansion — December 11, 2026
 
 Nevada adds 16 counties and Carson City. Eight operations share six pins. Elko combines a helicopter and an airplane. Reno–Tahoe combines two airplanes, with the Reno helicopter shown separately at Stead. The Las Vegas pin identifies an office near the airport. See [Nevada public evidence](nevada-public-evidence.json) for conflicting location records and the limits of the mapped positions.
