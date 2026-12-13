@@ -39,7 +39,7 @@ const root=path.resolve(__dirname,'..');
     for(const row of checkedRows){
       await page.locator(`[data-geoid="${row.id}"]`).dispatchEvent('click');
       assert.equal(await page.locator('.county-selected').getAttribute('data-geoid'),row.id);
-      assert.equal(await page.locator('#selection h2').innerText(),row.state==='AK'?akTitles[row.id]+', AK':`${row.name} ${((row.state==='VA'&&Number(row.id.slice(2))>=500)||row.id==='29510'||row.id==='32510'||row.id==='24510')?'City':row.state==='LA'?'Parish':'County'}, ${row.state}`);
+      assert.equal(await page.locator('#selection h2').innerText(),row.state==='AK'?akTitles[row.id]+', AK':`${row.name} ${((row.state==='VA'&&Number(row.id.slice(2))>=500)||row.id==='29510'||row.id==='32510'||row.id==='24510')?'City':row.state==='CT'?'Planning Region':row.state==='LA'?'Parish':'County'}, ${row.state}`);
       assert.equal(await page.locator('.radius.active').count(),row.matches.length,row.name);
       assert.equal(await page.locator('.radius.county-muted').count(),bases.length-row.matches.length);
       const list=await page.locator('.county-base-list li').evaluateAll(items=>items.map(el=>el.dataset.baseId));
