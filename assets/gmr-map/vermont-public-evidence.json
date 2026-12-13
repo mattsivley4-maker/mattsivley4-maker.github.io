@@ -1,0 +1,31 @@
+{
+  "state": "VT",
+  "checked": "2026-12-12",
+  "countyEquivalents": 14,
+  "baseRecords": 0,
+  "mappedSites": 0,
+  "bases": [],
+  "updatedEarlierAreas": [],
+  "finding": "No current Vermont GMR flight base was verified. The state EMS advisory report distinguishes the clinical staff in Burlington from the aviation operation under Dartmouth Health. The review found no basis to count that service as a GMR base.",
+  "helicopterCountyContacts": {
+    "Bennington County": [
+      {
+        "id": "mt-ny-hudson",
+        "distanceMeters": 133906.63
+      }
+    ]
+  },
+  "sources": [
+    "https://www.airmedcarenetwork.com/service-area",
+    "https://www.lifeteam.net/services/service-area",
+    "https://www.med-trans.net/services/service-area",
+    "https://www.guardianflight.com/services/service-area",
+    "https://www.reachair.com/services/service-area",
+    "https://airmed.com/about-us/our-bases",
+    "https://tigerweb.geo.census.gov/arcgis/rest/services/Generalized_ACS2024/State_County/MapServer/11",
+    "https://www.healthvermont.gov/sites/default/files/document/eprip-EMSAC-Final-Report-2025.pdf#page=8",
+    "https://www.uvmhealth.org/for-medical-professionals/transfer-a-patient/critical-care-transport-emergency-response",
+    "https://info.proservice.com/hubfs/AirMed/AMCN%20Base%20List%2009.21.2026%20-%20AMCN.pdf#page=5"
+  ],
+  "limitations": "The map covers participating operators. An empty result does not rule out other providers or visiting aircraft. Contacts reflect 75 NM from mapped points to generalized county boundaries."
+}

@@ -1,5 +1,9 @@
 # Texas GMR Air Medical Map
 
+## Map-only Vermont expansion — December 12, 2026
+
+No current Vermont GMR flight base was verified. The state EMS advisory report distinguishes the clinical staff in Burlington from the aviation operation under Dartmouth Health. The review found no basis to count that service as a GMR base. See [Vermont public evidence](vermont-public-evidence.json). The map includes 48 states and 3,117 county equivalents.
+
 ## Map-only Massachusetts expansion — December 12, 2026
 
 No current in-state GMR aircraft base was independently identified across Massachusetts. Boston MedFlight operates its own regional network. County results include intersecting circles from outside Massachusetts. See [Massachusetts public evidence](massachusetts-public-evidence.json). The map includes 47 states and 3,103 county equivalents.
