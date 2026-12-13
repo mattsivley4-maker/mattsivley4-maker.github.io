@@ -1,0 +1,120 @@
+{
+  "state": "MD",
+  "checked": "2026-12-12",
+  "countyEquivalents": 24,
+  "baseRecords": 0,
+  "mappedSites": 0,
+  "bases": [],
+  "finding": "Maryland adds 23 counties and Baltimore City. Neither the operator listings nor the public provider checks established an in-state GMR flight base. Maryland State Police operates a separate aviation service.",
+  "helicopterCountyContacts": {
+    "Anne Arundel County": [
+      {
+        "id": "mt-va-lifeevac1",
+        "distanceMeters": 132504.39
+      },
+      {
+        "id": "mt-va-lifeevac3",
+        "distanceMeters": 133487.847
+      }
+    ],
+    "Calvert County": [
+      {
+        "id": "mt-va-lifeevac3",
+        "distanceMeters": 92016.12
+      },
+      {
+        "id": "mt-va-lifeevac1",
+        "distanceMeters": 107581.463
+      }
+    ],
+    "Charles County": [
+      {
+        "id": "mt-va-lifeevac1",
+        "distanceMeters": 75213.62
+      },
+      {
+        "id": "mt-va-lifeevac3",
+        "distanceMeters": 81419.454
+      },
+      {
+        "id": "mt-va-lifeevac4",
+        "distanceMeters": 127497.442
+      }
+    ],
+    "Dorchester County": [
+      {
+        "id": "mt-va-lifeevac3",
+        "distanceMeters": 88361.371
+      },
+      {
+        "id": "mt-va-lifeevac1",
+        "distanceMeters": 123839.686
+      }
+    ],
+    "Prince George's County": [
+      {
+        "id": "mt-va-lifeevac1",
+        "distanceMeters": 106488.955
+      },
+      {
+        "id": "mt-va-lifeevac3",
+        "distanceMeters": 112528.358
+      }
+    ],
+    "St. Mary's County": [
+      {
+        "id": "mt-va-lifeevac3",
+        "distanceMeters": 68925.958
+      },
+      {
+        "id": "mt-va-lifeevac1",
+        "distanceMeters": 81100.787
+      },
+      {
+        "id": "mt-va-lifeevac4",
+        "distanceMeters": 126066.141
+      }
+    ],
+    "Somerset County": [
+      {
+        "id": "mt-va-lifeevac3",
+        "distanceMeters": 79054.592
+      },
+      {
+        "id": "mt-va-lifeevac1",
+        "distanceMeters": 124936.735
+      }
+    ],
+    "Talbot County": [
+      {
+        "id": "mt-va-lifeevac3",
+        "distanceMeters": 132576.946
+      }
+    ],
+    "Wicomico County": [
+      {
+        "id": "mt-va-lifeevac3",
+        "distanceMeters": 109200.992
+      }
+    ],
+    "Worcester County": [
+      {
+        "id": "mt-va-lifeevac3",
+        "distanceMeters": 112421.446
+      }
+    ]
+  },
+  "sources": [
+    "https://www.airmedcarenetwork.com/service-area",
+    "https://www.lifeteam.net/services/service-area",
+    "https://www.med-trans.net/services/service-area",
+    "https://www.guardianflight.com/services/service-area",
+    "https://www.reachair.com/services/service-area",
+    "https://airmed.com/about-us/our-bases",
+    "https://tigerweb.geo.census.gov/arcgis/rest/services/Generalized_ACS2024/State_County/MapServer/11",
+    "https://mdsp.maryland.gov/safety-prevention/aviation-command/helicopter-services/helicopter-sections",
+    "https://www.airmedjobs.com/states/maryland",
+    "https://www.medstarhealth.org/services/medstar-transport"
+  ],
+  "limitations": "The map covers participating operators. An empty result does not rule out other providers or visiting aircraft. Contacts reflect 75 NM from mapped points to generalized county boundaries."
+}

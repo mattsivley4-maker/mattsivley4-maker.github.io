@@ -100,6 +100,8 @@ def build():
         matches.sort(key=lambda m:(m['distanceMeters'], next(b['name'] for b in data['bases'] if b['id']==m['id'])))
         geoid = props.get('GEOID', props.get('geoid'))
         state = next(s['code'] for s in data.get('reviewedStates',[{'code':'TX','fips':'48'}]) if geoid.startswith(s['fips']))
+        if geoid == '24510':
+            name = 'Baltimore'
         if state == 'AK':
             name = re.sub(r' (City and Borough|Census Area|Municipality|Borough)$', '', name)
         rows.append({'id':geoid, 'state':state, 'name':name, 'matches':matches})
