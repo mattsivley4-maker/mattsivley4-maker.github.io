@@ -1,5 +1,9 @@
 # Texas GMR Air Medical Map
 
+## Map-only Rhode Island expansion — December 12, 2026
+
+No current Rhode Island GMR flight base was verified. The state EMS protocols describe regional helicopter providers. All five counties were tested for overlap independently of provider service areas. See [Rhode Island public evidence](rhode-island-public-evidence.json). The map includes 46 states and 3,089 county equivalents.
+
 ## Map-only Connecticut expansion — December 12, 2026
 
 All nine Connecticut planning regions are included. The former SkyHealth 2 location at Stratford remains in historical and registration records. A shutdown report and the current network listings do not support plotting an active Connecticut base. See [Connecticut public evidence](connecticut-public-evidence.json). The map includes 45 states and 3,084 county equivalents.

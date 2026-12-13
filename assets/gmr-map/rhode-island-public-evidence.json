@@ -1,0 +1,23 @@
+{
+  "state": "RI",
+  "checked": "2026-12-12",
+  "countyEquivalents": 5,
+  "baseRecords": 0,
+  "mappedSites": 0,
+  "bases": [],
+  "updatedEarlierAreas": [],
+  "finding": "No current Rhode Island GMR flight base was verified. The state EMS protocols describe regional helicopter providers. All five counties were tested for overlap independently of provider service areas.",
+  "helicopterCountyContacts": {},
+  "sources": [
+    "https://www.airmedcarenetwork.com/service-area",
+    "https://www.lifeteam.net/services/service-area",
+    "https://www.med-trans.net/services/service-area",
+    "https://www.guardianflight.com/services/service-area",
+    "https://www.reachair.com/services/service-area",
+    "https://airmed.com/about-us/our-bases",
+    "https://tigerweb.geo.census.gov/arcgis/rest/services/Generalized_ACS2024/State_County/MapServer/11",
+    "https://health.ri.gov/sites/g/files/xkgbur1006/files/2026-02/StatewideEmergencyMedicalServices.pdf#page=192",
+    "https://info.proservice.com/hubfs/AirMed/AMCN%20Base%20List%2009.21.2026%20-%20AMCN.pdf#page=1"
+  ],
+  "limitations": "The map covers participating operators. An empty result does not rule out other providers or visiting aircraft. Contacts reflect 75 NM from mapped points to generalized county boundaries."
+}
