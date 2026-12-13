@@ -1,5 +1,9 @@
 # Texas GMR Air Medical Map
 
+## Map-only Massachusetts expansion — December 12, 2026
+
+No current in-state GMR aircraft base was independently identified across Massachusetts. Boston MedFlight operates its own regional network. County results include intersecting circles from outside Massachusetts. See [Massachusetts public evidence](massachusetts-public-evidence.json). The map includes 47 states and 3,103 county equivalents.
+
 ## Map-only Rhode Island expansion — December 12, 2026
 
 No current Rhode Island GMR flight base was verified. The state EMS protocols describe regional helicopter providers. All five counties were tested for overlap independently of provider service areas. See [Rhode Island public evidence](rhode-island-public-evidence.json). The map includes 46 states and 3,089 county equivalents.
