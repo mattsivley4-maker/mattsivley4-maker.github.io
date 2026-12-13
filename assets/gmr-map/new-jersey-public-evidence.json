@@ -6,7 +6,146 @@
   "mappedSites": 0,
   "bases": [],
   "finding": "No current New Jersey GMR flight base was corroborated. A legacy MONOC page and Med-Trans registrations for Bayville, Millville and Woodbine remain online. MONOC ceased operations and MidAtlantic MedEvac is also historical.",
-  "helicopterCountyContacts": {},
+  "helicopterCountyContacts": {
+    "Bergen County": [
+      {
+        "id": "mt-ny-246",
+        "distanceMeters": 46857.534
+      },
+      {
+        "id": "mt-ny-hudson",
+        "distanceMeters": 61460.547
+      }
+    ],
+    "Burlington County": [
+      {
+        "id": "mt-ny-246",
+        "distanceMeters": 119694.658
+      }
+    ],
+    "Essex County": [
+      {
+        "id": "mt-ny-246",
+        "distanceMeters": 59486.974
+      },
+      {
+        "id": "mt-ny-hudson",
+        "distanceMeters": 87260.01
+      }
+    ],
+    "Hudson County": [
+      {
+        "id": "mt-ny-246",
+        "distanceMeters": 48802.085
+      },
+      {
+        "id": "mt-ny-hudson",
+        "distanceMeters": 89906.37
+      }
+    ],
+    "Hunterdon County": [
+      {
+        "id": "mt-ny-246",
+        "distanceMeters": 109782.151
+      },
+      {
+        "id": "mt-ny-hudson",
+        "distanceMeters": 123315.355
+      }
+    ],
+    "Mercer County": [
+      {
+        "id": "mt-ny-246",
+        "distanceMeters": 104079.069
+      }
+    ],
+    "Middlesex County": [
+      {
+        "id": "mt-ny-246",
+        "distanceMeters": 68805.737
+      },
+      {
+        "id": "mt-ny-hudson",
+        "distanceMeters": 116995.294
+      }
+    ],
+    "Monmouth County": [
+      {
+        "id": "mt-ny-246",
+        "distanceMeters": 57572.684
+      },
+      {
+        "id": "mt-ny-hudson",
+        "distanceMeters": 127996.44
+      }
+    ],
+    "Morris County": [
+      {
+        "id": "mt-ny-246",
+        "distanceMeters": 74557.179
+      },
+      {
+        "id": "mt-ny-hudson",
+        "distanceMeters": 77749.16
+      }
+    ],
+    "Ocean County": [
+      {
+        "id": "mt-ny-246",
+        "distanceMeters": 87828.714
+      }
+    ],
+    "Passaic County": [
+      {
+        "id": "mt-ny-246",
+        "distanceMeters": 60182.471
+      },
+      {
+        "id": "mt-ny-hudson",
+        "distanceMeters": 61422.468
+      }
+    ],
+    "Somerset County": [
+      {
+        "id": "mt-ny-246",
+        "distanceMeters": 83950.255
+      },
+      {
+        "id": "mt-ny-hudson",
+        "distanceMeters": 111973.332
+      }
+    ],
+    "Sussex County": [
+      {
+        "id": "mt-ny-hudson",
+        "distanceMeters": 62346.115
+      },
+      {
+        "id": "mt-ny-246",
+        "distanceMeters": 95738.092
+      }
+    ],
+    "Union County": [
+      {
+        "id": "mt-ny-246",
+        "distanceMeters": 61729.181
+      },
+      {
+        "id": "mt-ny-hudson",
+        "distanceMeters": 106077.256
+      }
+    ],
+    "Warren County": [
+      {
+        "id": "mt-ny-hudson",
+        "distanceMeters": 108079.457
+      },
+      {
+        "id": "mt-ny-246",
+        "distanceMeters": 116108.1
+      }
+    ]
+  },
   "sources": [
     "https://www.airmedcarenetwork.com/service-area",
     "https://www.lifeteam.net/services/service-area",

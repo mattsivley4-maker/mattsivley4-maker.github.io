@@ -1,0 +1,290 @@
+{
+  "state": "NY",
+  "checked": "2026-12-12",
+  "countyEquivalents": 62,
+  "baseRecords": 2,
+  "mappedSites": 2,
+  "bases": [
+    {
+      "id": "mt-ny-246",
+      "name": "SkyHealth / Med-Trans 246 - Farmingdale, NY",
+      "city": "Farmingdale",
+      "lat": 40.7347091,
+      "lng": -73.4127612,
+      "locationNote": "Approximate Republic Airport hangar area along New Highway. Exact pad unverified.",
+      "state": "NY",
+      "operator": "medtrans",
+      "mode": "Rotor-wing"
+    },
+    {
+      "id": "mt-ny-hudson",
+      "name": "Med-Trans - Wappingers Falls, NY (provisional)",
+      "city": "Wappingers Falls",
+      "lat": 41.6261687,
+      "lng": -73.8766401,
+      "locationNote": "Provisional Hudson Valley Regional Airport reference. Repeated SkyHealth flights and a local Med-Trans registration support activity. A dedicated aircraft and permanent base status are unverified.",
+      "state": "NY",
+      "operator": "medtrans",
+      "mode": "Rotor-wing"
+    }
+  ],
+  "updatedEarlierAreas": [
+    "42127",
+    "42069",
+    "42089",
+    "42017",
+    "42095",
+    "42103",
+    "42115",
+    "34003",
+    "34005",
+    "34013",
+    "34017",
+    "34019",
+    "34021",
+    "34023",
+    "34025",
+    "34027",
+    "34029",
+    "34031",
+    "34035",
+    "34037",
+    "34039",
+    "34041"
+  ],
+  "finding": "The public inventory identifies SkyHealth 246 in Farmingdale. Republic Airport and recent flights support the Farmingdale facility over conflicting Ronkonkoma coordinates. Med-Trans also has a Wappingers Falls air transport registration and local recruitment. Repeated SkyHealth activity at Hudson Valley Regional Airport supports a provisional operating site, with no separate base number or permanent aircraft assignment established.",
+  "helicopterCountyContacts": {
+    "Albany County": [
+      {
+        "id": "mt-ny-hudson",
+        "distanceMeters": 90634.989
+      }
+    ],
+    "Bronx County": [
+      {
+        "id": "mt-ny-246",
+        "distanceMeters": 32406.183
+      },
+      {
+        "id": "mt-ny-hudson",
+        "distanceMeters": 78758.82
+      }
+    ],
+    "Broome County": [
+      {
+        "id": "mt-ny-hudson",
+        "distanceMeters": 130012.944
+      }
+    ],
+    "Columbia County": [
+      {
+        "id": "mt-ny-hudson",
+        "distanceMeters": 44323.659
+      },
+      {
+        "id": "mt-ny-246",
+        "distanceMeters": 138409.565
+      }
+    ],
+    "Delaware County": [
+      {
+        "id": "mt-ny-hudson",
+        "distanceMeters": 76912.475
+      }
+    ],
+    "Dutchess County": [
+      {
+        "id": "mt-ny-hudson",
+        "distanceMeters": 0.0
+      },
+      {
+        "id": "mt-ny-246",
+        "distanceMeters": 88560.006
+      }
+    ],
+    "Greene County": [
+      {
+        "id": "mt-ny-hudson",
+        "distanceMeters": 54779.057
+      }
+    ],
+    "Kings County": [
+      {
+        "id": "mt-ny-246",
+        "distanceMeters": 37444.742
+      },
+      {
+        "id": "mt-ny-hudson",
+        "distanceMeters": 98701.951
+      }
+    ],
+    "Montgomery County": [
+      {
+        "id": "mt-ny-hudson",
+        "distanceMeters": 133028.997
+      }
+    ],
+    "Nassau County": [
+      {
+        "id": "mt-ny-246",
+        "distanceMeters": 1908.73
+      },
+      {
+        "id": "mt-ny-hudson",
+        "distanceMeters": 82899.306
+      }
+    ],
+    "New York County": [
+      {
+        "id": "mt-ny-246",
+        "distanceMeters": 42466.846
+      },
+      {
+        "id": "mt-ny-hudson",
+        "distanceMeters": 82762.253
+      }
+    ],
+    "Orange County": [
+      {
+        "id": "mt-ny-hudson",
+        "distanceMeters": 7549.779
+      },
+      {
+        "id": "mt-ny-246",
+        "distanceMeters": 80534.377
+      }
+    ],
+    "Otsego County": [
+      {
+        "id": "mt-ny-hudson",
+        "distanceMeters": 120692.13
+      }
+    ],
+    "Putnam County": [
+      {
+        "id": "mt-ny-hudson",
+        "distanceMeters": 14497.576
+      },
+      {
+        "id": "mt-ny-246",
+        "distanceMeters": 71039.295
+      }
+    ],
+    "Queens County": [
+      {
+        "id": "mt-ny-246",
+        "distanceMeters": 24300.234
+      },
+      {
+        "id": "mt-ny-hudson",
+        "distanceMeters": 91244.939
+      }
+    ],
+    "Rensselaer County": [
+      {
+        "id": "mt-ny-hudson",
+        "distanceMeters": 93404.392
+      }
+    ],
+    "Richmond County": [
+      {
+        "id": "mt-ny-246",
+        "distanceMeters": 56066.486
+      },
+      {
+        "id": "mt-ny-hudson",
+        "distanceMeters": 109934.356
+      }
+    ],
+    "Rockland County": [
+      {
+        "id": "mt-ny-hudson",
+        "distanceMeters": 34515.581
+      },
+      {
+        "id": "mt-ny-246",
+        "distanceMeters": 49954.118
+      }
+    ],
+    "Saratoga County": [
+      {
+        "id": "mt-ny-hudson",
+        "distanceMeters": 128159.211
+      }
+    ],
+    "Schenectady County": [
+      {
+        "id": "mt-ny-hudson",
+        "distanceMeters": 123313.941
+      }
+    ],
+    "Schoharie County": [
+      {
+        "id": "mt-ny-hudson",
+        "distanceMeters": 88334.166
+      }
+    ],
+    "Suffolk County": [
+      {
+        "id": "mt-ny-246",
+        "distanceMeters": 0.0
+      },
+      {
+        "id": "mt-ny-hudson",
+        "distanceMeters": 82303.119
+      }
+    ],
+    "Sullivan County": [
+      {
+        "id": "mt-ny-hudson",
+        "distanceMeters": 40822.994
+      },
+      {
+        "id": "mt-ny-246",
+        "distanceMeters": 123553.337
+      }
+    ],
+    "Ulster County": [
+      {
+        "id": "mt-ny-hudson",
+        "distanceMeters": 6205.74
+      },
+      {
+        "id": "mt-ny-246",
+        "distanceMeters": 105261.182
+      }
+    ],
+    "Westchester County": [
+      {
+        "id": "mt-ny-hudson",
+        "distanceMeters": 32275.613
+      },
+      {
+        "id": "mt-ny-246",
+        "distanceMeters": 32852.343
+      }
+    ]
+  },
+  "sources": [
+    "https://www.airmedcarenetwork.com/service-area",
+    "https://www.lifeteam.net/services/service-area",
+    "https://www.med-trans.net/services/service-area",
+    "https://www.guardianflight.com/services/service-area",
+    "https://www.reachair.com/services/service-area",
+    "https://airmed.com/about-us/our-bases",
+    "https://tigerweb.geo.census.gov/arcgis/rest/services/Generalized_ACS2024/State_County/MapServer/11",
+    "https://info.proservice.com/hubfs/AirMed/AMCN%20Base%20List%2009.21.2026%20-%20AMCN.pdf#page=5",
+    "https://republicairport.net/?page_id=143",
+    "https://npiregistry.cms.hhs.gov/provider-view/1194120246",
+    "https://npiregistry.cms.hhs.gov/provider-view/1326963646",
+    "https://www.linkedin.com/jobs/view/helicopter-pilot-haa-at-helicopter-jobs-4444292961",
+    "https://www.flightradar24.com/data/playback/42b4553d",
+    "https://www.flightradar24.com/data/playback/42a25cd5",
+    "https://www.flightradar24.com/data/playback/42c47515",
+    "https://www.flightradar24.com/data/playback/42cb8a4c",
+    "https://www.flightradar24.com/data/playback/42da15cf",
+    "https://www.openstreetmap.org/way/178513247",
+    "https://www.openstreetmap.org/way/942945353"
+  ],
+  "limitations": "The map covers participating operators. An empty result does not rule out other providers or visiting aircraft. Contacts reflect 75 NM from mapped points to generalized county boundaries."
+}

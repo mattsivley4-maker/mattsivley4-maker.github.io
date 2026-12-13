@@ -1,5 +1,9 @@
 # Texas GMR Air Medical Map
 
+## Map-only New York expansion — December 12, 2026
+
+The public inventory identifies SkyHealth 246 in Farmingdale. Republic Airport and recent flights support the Farmingdale facility over conflicting Ronkonkoma coordinates. Med-Trans also has a Wappingers Falls air transport registration and local recruitment. Repeated SkyHealth activity at Hudson Valley Regional Airport supports a provisional operating site, with no separate base number or permanent aircraft assignment established. See [New York public evidence](new-york-public-evidence.json). The map includes 44 states and 3,075 county equivalents.
+
 ## Map-only New Jersey expansion — December 12, 2026
 
 No current New Jersey GMR flight base was corroborated. A legacy MONOC page and Med-Trans registrations for Bayville, Millville and Woodbine remain online. MONOC ceased operations and MidAtlantic MedEvac is also historical. See [New Jersey public evidence](new-jersey-public-evidence.json). The map includes 43 states and 3,013 county equivalents.
