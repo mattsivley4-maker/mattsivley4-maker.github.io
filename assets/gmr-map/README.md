@@ -1,5 +1,9 @@
 # Texas GMR Air Medical Map
 
+## Map-only Delaware expansion — December 12, 2026
+
+All three Delaware counties were checked. No in-state GMR flight base was verified. ChristianaCare lists separate LifeNet services in Newark and Georgetown. See [Delaware public evidence](delaware-public-evidence.json). The map includes 42 states and 2,992 county equivalents.
+
 ## Map-only Maryland expansion — December 12, 2026
 
 Maryland adds 23 counties and Baltimore City. Neither the operator listings nor the public provider checks established an in-state GMR flight base. Maryland State Police operates a separate aviation service. See [Maryland public evidence](maryland-public-evidence.json). The map includes 41 states and 2,989 county equivalents.
