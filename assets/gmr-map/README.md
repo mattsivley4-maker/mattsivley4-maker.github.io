@@ -1,5 +1,11 @@
 # Texas GMR Air Medical Map
 
+## National Facebook links — December 13, 2026
+
+The interactive map reads [map-only-facebook.js](map-only-facebook.js) by base ID. [Download the national directory](map-only-facebook.csv). All 374 base records have a link. Co-located crews keep separate entries. The original Texas directory remains independent.
+
+Page names and indexed posts were checked against unit numbers, programs and locations. Shared program, regional, hospital and company pages are labeled explicitly. A page link does not verify operational status. Facebook may limit viewing or require sign-in. ShandsCair 3 still uses its former Perry location in its page title.
+
 ## Williston, North Dakota — December 13, 2026
 
 Guardian Flight 041 is a fixed-wing operation. The 75 NM ring uses the Williston Basin International Airport reference point because the exact hangar remains unverified. County selections continue to exclude fixed-wing-only bases. Watford City remains pending. See [North Dakota public evidence](north-dakota-public-evidence.json).

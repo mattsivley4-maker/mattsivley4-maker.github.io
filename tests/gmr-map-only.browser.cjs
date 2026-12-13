@@ -7,9 +7,20 @@ const {pathToFileURL}=require('node:url');
 const root=path.resolve(__dirname,'..');
 const readData=(file,key)=>{const context={window:{}};vm.runInNewContext(fs.readFileSync(path.join(root,'assets/gmr-map',file),'utf8'),context);return JSON.parse(JSON.stringify(context.window[key]));};
 const full=readData('data.js','GMR_MAP_DATA'),clean=readData('map-only-data.js','GMR_MAP_ONLY_DATA');
-const social=new Map(readData('facebook-data.js','GMR_FACEBOOK_DATA').rows.map(r=>[r.id,r]));
+const socialRows=readData('map-only-facebook.js','GMR_FACEBOOK_DATA').rows;
+const social=new Map(socialRows.map(r=>[r.id,r]));
+assert.equal(social.size,socialRows.length,'Duplicate Facebook record');
 const fields=['id','operator','name','city','state','mode','lat','lng','circle','siteGroup','locationNote'];
 assert.equal(clean.bases.length,374);
+assert.equal(social.size,clean.bases.length);
+for(const b of clean.bases){
+  const link=social.get(b.id);
+  assert(link && link.scope && link.url,b.name);
+  assert.match(link.url,/^https:\/\/www\.facebook\.com\/(?:[\w.-]+|p\/[\w.-]+|people\/[\w.-]+\/\d+)\/$/);
+}
+assert.equal(social.get('gf-nd-41').url,'https://www.facebook.com/GuardianFlightWilliston/');
+assert.equal(social.get('gf-nd-41').scope,'Base page');
+assert.equal(social.get('mt-fl-sc3').url,'https://www.facebook.com/ShandsCair3/');
 const hi=clean.bases.filter(b=>b.state==='HI');
 assert.equal(hi.length,9);
 assert.equal(hi.filter(b=>b.operator==='guardian'&&b.mode==='Fixed-wing').length,5);
@@ -318,10 +329,8 @@ assert(!/"(?:phone|roster|sources|confirmation|reviewItems|note)"\s*:/.test(JSON
       assert(tip.replace(/\s+/g,' ').includes(b.name.replace(/\s+/g,' ')),`${b.name}: ${tip}`);
       assert(tip.includes('Base identified in public sources.'));
       assert(!/phone|roster|internal|research|screenshot/i.test(tip));
-      if(social.has(b.id)){
-        assert.equal(await page.locator('#tooltip .social-link a').getAttribute('href'),social.get(b.id).url);
-        assert(tip.includes(social.get(b.id).scope));
-      }else assert.equal(await page.locator('#tooltip .social-link a').count(),0);
+      assert.equal(await page.locator('#tooltip .social-link a').getAttribute('href'),social.get(b.id).url);
+      assert(tip.includes(social.get(b.id).scope));
       const expected=b.mode.includes('Rotor')&&b.mode.includes('fixed')?'mixed':b.mode.includes('Rotor')?'rotor':b.mode.includes('Fixed')?'fixed':'unknown';
       assert.equal(await marker.getAttribute('data-aircraft'),expected);
       if(expected!=='unknown')assert(await marker.locator('.aircraft').isVisible());
@@ -330,7 +339,7 @@ assert(!/"(?:phone|roster|sources|confirmation|reviewItems|note)"\s*:/.test(JSON
       assert(await page.locator('#tooltip').isVisible());
       await page.keyboard.press('Enter');
       assert((await page.locator('#selection').innerText()).replace(/\s+/g,' ').includes(b.name.replace(/\s+/g,' ')));
-      if(social.has(b.id))assert.equal(await page.locator('#selection .social-link a').getAttribute('href'),social.get(b.id).url);
+      assert.equal(await page.locator('#selection .social-link a').getAttribute('href'),social.get(b.id).url);
       await page.keyboard.press('Escape');
       assert.equal(await page.locator('#selection').isVisible(),false);
     }
