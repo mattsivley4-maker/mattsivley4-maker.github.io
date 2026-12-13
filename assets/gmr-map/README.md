@@ -1,5 +1,11 @@
 # Texas GMR Air Medical Map
 
+## Williston, North Dakota — December 13, 2026
+
+Guardian Flight 041 is a fixed-wing operation. The 75 NM ring uses the Williston Basin International Airport reference point because the exact hangar remains unverified. County selections continue to exclude fixed-wing-only bases. Watford City remains pending. See [North Dakota public evidence](north-dakota-public-evidence.json).
+
+The map includes 374 records at 360 pins across the 50-state map with 3,143 county equivalents.
+
 ## Map-only Maine expansion — December 12, 2026
 
 Maine adds all 16 counties. No current in-state GMR air base was verified. LifeFlight of Maine describes its own aviation subsidiary as the operator of its aircraft. See [Maine public evidence](maine-public-evidence.json). The map includes 50 states and 3,143 county equivalents.

@@ -248,9 +248,9 @@ const root=path.resolve(__dirname,'..');
     assert((await page.locator('#selection h2').innerText()).includes('Itasca'));
     assert.deepEqual(await page.locator('.county-base-list li').evaluateAll(els=>els.map(e=>e.dataset.baseId)),['gf-mn-grand-rapids']);
     assert.equal(await page.locator('.radius.active').count(),1);
-    // ND must not imply the unresolved Williston launch site or future Watford base is mapped.
+    // Williston is fixed-wing only. Watford City has not opened yet.
     await page.locator('[data-geoid="38105"]').dispatchEvent('click');
-    assert((await page.locator('#selection').innerText()).includes('Williston fixed-wing launch location unresolved'));
+    assert((await page.locator('#selection').innerText()).includes('Guardian Flight 041 in Williston is fixed-wing only'));
     assert.equal(await page.locator('.county-base-list li').count(),0);
     assert.equal(await page.locator('.radius.active').count(),0);
     // SD is selectable, with incomplete neighboring inventory stated explicitly.

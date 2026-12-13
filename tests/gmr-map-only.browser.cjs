@@ -9,7 +9,7 @@ const readData=(file,key)=>{const context={window:{}};vm.runInNewContext(fs.read
 const full=readData('data.js','GMR_MAP_DATA'),clean=readData('map-only-data.js','GMR_MAP_ONLY_DATA');
 const social=new Map(readData('facebook-data.js','GMR_FACEBOOK_DATA').rows.map(r=>[r.id,r]));
 const fields=['id','operator','name','city','state','mode','lat','lng','circle','siteGroup','locationNote'];
-assert.equal(clean.bases.length,373);
+assert.equal(clean.bases.length,374);
 const hi=clean.bases.filter(b=>b.state==='HI');
 assert.equal(hi.length,9);
 assert.equal(hi.filter(b=>b.operator==='guardian'&&b.mode==='Fixed-wing').length,5);
@@ -201,7 +201,8 @@ assert.equal(clean.counties.features.filter(f=>f.properties.geoid.startsWith('27
 assert.equal(clean.bases.find(b=>b.id==='gf-mn-grand-rapids').mode,'Rotor-wing + fixed-wing');
 assert(!clean.bases.some(b=>b.state==='MN'&&b.city==='Roseau'));
 assert(clean.bases.find(b=>b.id==='gf-mn-grand-rapids').locationNote.includes('does not establish a shared hangar'));
-assert.equal(clean.bases.filter(b=>b.state==='ND').length,0);
+assert.deepEqual(clean.bases.filter(b=>b.state==='ND').map(b=>[b.id,b.mode,b.lat,b.lng]),[['gf-nd-41','Fixed-wing',48.2597836,-103.7505567]]);
+assert(clean.bases.find(b=>b.id==='gf-nd-41').locationNote.includes('airport reference point'));
 assert.equal(clean.counties.features.filter(f=>f.properties.geoid.startsWith('38')).length,53);
 assert.equal(clean.bases.filter(b=>b.state==='SD').length,0);
 assert.equal(clean.counties.features.filter(f=>f.properties.geoid.startsWith('46')).length,66);
@@ -260,7 +261,7 @@ assert.deepEqual(clean.texas,full.texas);
 for(const b of clean.bases){
   assert(Object.keys(b).every(k=>fields.includes(k)));
   const original=full.bases.find(x=>x.id===b.id);
-  if(!['OK','NM','AR','KS','LA','TN','MS','AL','CO','WY','MN','WI','MI','OH','GA','FL','SC','NC','VA','WV','KY','IN','IL','MO','IA','NE','ID','UT','AZ','NV','CA','OR','AK','NY','HI'].includes(b.state)){
+  if(!['OK','NM','AR','KS','LA','TN','MS','AL','CO','WY','MN','WI','MI','OH','GA','FL','SC','NC','VA','WV','KY','IN','IL','MO','IA','NE','ID','UT','AZ','NV','CA','OR','AK','NY','ND','HI'].includes(b.state)){
     assert.equal(original.status,'Publicly supported');
     for(const [k,v] of Object.entries(b))assert.deepEqual(v,original[k]);
   }
@@ -433,7 +434,7 @@ assert(!/"(?:phone|roster|sources|confirmation|reviewItems|note)"\s*:/.test(JSON
       if(state==='FL')assert((await page.locator('#state-note').innerText()).includes('Pierson hangar'));
       if(state==='GA')assert((await page.locator('#state-note').innerText()).includes('temporary-facility'));
       if(state==='PA')assert((await page.locator('#state-note').innerText()).includes('Legacy Mid-Atlantic listing is unverified'));
-      if(state==='ND')assert((await page.locator('#state-note').innerText()).includes('Williston fixed-wing launch location unresolved'));
+      if(state==='ND')assert((await page.locator('#state-note').innerText()).includes('Guardian Flight 041 in Williston is fixed-wing only'));
       if(state==='SD')assert((await page.locator('#state-note').innerText()).includes('No current in-state GMR bases verified'));
       assert.equal(await page.locator('.radius').count(),total);
       assert.equal(await page.locator('.county').count(),countyTotal);

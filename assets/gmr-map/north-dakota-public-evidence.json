@@ -1,10 +1,54 @@
 {
-  "checked": "2026-11-16",
+  "checked": "2026-12-13",
   "state": "ND",
   "publiclyListedPrograms": 1,
-  "mappedSites": 0,
-  "bases": [],
-  "finding": "GFL 041 is publicly identified as a Williston fixed-wing program, but a defensible aircraft launch location was not established. No new North Dakota base pin or circle is added. This is not a claim that the program is closed or that the state lacks air-medical service.",
+  "mappedSites": 1,
+  "bases": [
+    {
+      "id": "gf-nd-41",
+      "operator": "guardian",
+      "name": "Guardian Flight 041 - Williston, ND",
+      "city": "Williston",
+      "state": "ND",
+      "lat": 48.2597836,
+      "lng": -103.7505567,
+      "mode": "Fixed-wing",
+      "locationNote": "Approximate location at Williston Basin International Airport (XWA). The pin and 75 NM circle use the airport reference point. The exact hangar is unverified.",
+      "airport": "Williston Basin International Airport (KXWA)",
+      "county": "Williams",
+      "sources": [
+        {
+          "url": "https://www.globalmedicalresponse.com/news/guardian-flight-enhances-regional-emergency-response",
+          "purpose": "On November 17, 2026 GMR confirmed existing Williston fixed-wing operations and announced a January 2027 start for the separate Watford City helicopter."
+        },
+        {
+          "url": "https://www.guardianflight.com/locations/gfl-041-%28fw%29-%E2%80%93-williston,-nd",
+          "purpose": "Current operator identity and off-airport directory location."
+        },
+        {
+          "url": "https://prod-dphhs.mt.gov/assets/publichealth/EMSTS/EMS/LicensedMontanaEMSAgencies.pdf",
+          "purpose": "July 2026 licensing report identifies Guardian fixed-wing in Williston; it does not identify the aircraft launch facility."
+        },
+        {
+          "url": "https://www.airnav.com/airport/KXWA",
+          "purpose": "FAA airport reference point for Williston Basin International Airport. The plotted center is an airport-level estimate."
+        },
+        {
+          "url": "https://aeropattern.com/routes/billings-logan-intl/williston-basin-intl",
+          "purpose": "Repeated Guardian Flight arrivals from Billings support use of XWA. Arrivals alone cannot establish basing."
+        },
+        {
+          "url": "https://www.cityofwilliston.com/Final%20Packet%2008.11.2026.pdf?t=202608071639190#page=51",
+          "purpose": "August 11 airport proposal references GMR as a potential hangar tenant."
+        },
+        {
+          "url": "https://www.cityofwilliston.com/08.11.2026%20Minutes.pdf?t=202608170939060#page=1",
+          "purpose": "Commission removed item 10J1. The proposal does not verify a specific hangar."
+        }
+      ]
+    }
+  ],
+  "finding": "Guardian Flight 041 operates fixed-wing aircraft in Williston. Airport activity supports XWA as the approximate location. The former Sidney label does not represent an additional pin. The separate Watford City helicopter is pending.",
   "sources": [
     {
       "url": "https://www.guardianflight.com/services/service-area",
@@ -33,33 +77,6 @@
   ],
   "unresolved": [
     {
-      "program": "Guardian Flight / GFL 041, Williston",
-      "mapped": false,
-      "issue": "Program identity and fixed-wing classification are supported by current public operator, membership and state licensing records. The directory coordinate is off-airport in a residential area. Neither a current airport assignment nor hangar/aircraft parking coordinate was independently established. The old Sidney name is not treated as a separate base. No hospital, residential or guessed airport pin is used.",
-      "sources": [
-        {
-          "url": "https://www.guardianflight.com/locations/gfl-041-%28fw%29-%E2%80%93-williston,-nd",
-          "purpose": "Current operator identity and off-airport directory location."
-        },
-        {
-          "url": "https://info.proservice.com/hubfs/AirMed/AMCN%20Base%20List%2009.21.2026%20-%20AMCN.pdf",
-          "purpose": "Public program number, mode and Williston city; legacy Sidney name creates a location-reconciliation issue."
-        },
-        {
-          "url": "https://prod-dphhs.mt.gov/assets/publichealth/EMSTS/EMS/LicensedMontanaEMSAgencies.pdf",
-          "purpose": "July 2026 licensing report identifies Guardian fixed-wing in Williston; it does not identify the aircraft launch facility."
-        },
-        {
-          "url": "https://npiregistry.cms.hhs.gov/provider-view/1548789530",
-          "purpose": "Public Williston registration updated December 2024; registration is not proof of aircraft parking location."
-        },
-        {
-          "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=-103.643498269982%2C48.1553543%2C-103.631498269982%2C48.163354299999995&bboxSR=4326&imageSR=4326&size=900%2C700&format=jpg&f=image",
-          "purpose": "Public aerial imagery of operator coordinate: off-airport residential setting, not a fixed-wing launch site."
-        }
-      ]
-    },
-    {
       "program": "Legacy Guardian / GFL 039, Grand Forks",
       "mapped": false,
       "issue": "Airport tenant listing and current maintenance recruiting establish a Guardian presence, but not a current staffed patient-transport base. Not in the current operator service directory or public September 2026 base list. No active flight-base pin added; maintenance aircraft traffic alone is insufficient.",
@@ -82,8 +99,12 @@
   "exclusions": [
     {
       "program": "Guardian Flight, Watford City",
-      "reason": "Pending, not mapped as active. Operator recruiting explicitly describes a new base coming winter 2027. A recent NPI registration does not establish that flights have started.",
+      "reason": "Scheduled for January 2027. Await confirmation of active service before mapping.",
       "sources": [
+        {
+          "url": "https://www.globalmedicalresponse.com/news/guardian-flight-enhances-regional-emergency-response",
+          "purpose": "On November 17, 2026 GMR confirmed existing Williston fixed-wing operations and announced a January 2027 start for the separate Watford City helicopter."
+        },
         {
           "url": "https://careers.gmr.net/gmr/jobs/60408?lang=en-us",
           "purpose": "Operator flight-nurse posting states planned winter 2027 opening."
@@ -154,8 +175,8 @@
     "method": "Existing WGS84 geodesic base circles and county-edge distance comparisons."
   },
   "limitations": [
-    "Current fixed-wing program identity is distinct from a verified launch coordinate.",
-    "Neighboring-state inventories remain incomplete; county results cover only bases already mapped.",
+    "The precise aircraft parking location is unverified. The circle is measured from the XWA airport reference point.",
+    "County selections exclude fixed-wing-only operations.",
     "Generalized county boundaries are not cadastral surveys.",
     "75 NM geographic overlap is not guaranteed service availability.",
     "State EMS minutes were accessible through the web-reader cache; the direct PDF download returned 404. GMR recruiting pages were readable in search results but direct access returned 403."
