@@ -1,0 +1,24 @@
+{
+  "state": "NH",
+  "checked": "2026-12-12",
+  "countyEquivalents": 10,
+  "baseRecords": 0,
+  "mappedSites": 0,
+  "bases": [],
+  "updatedEarlierAreas": [],
+  "finding": "No current in-state GMR air base was corroborated. DHART and Boston MedFlight describe their own regional bases. No New Hampshire pin was added for either program.",
+  "helicopterCountyContacts": {},
+  "sources": [
+    "https://www.airmedcarenetwork.com/service-area",
+    "https://www.lifeteam.net/services/service-area",
+    "https://www.med-trans.net/services/service-area",
+    "https://www.guardianflight.com/services/service-area",
+    "https://www.reachair.com/services/service-area",
+    "https://airmed.com/about-us/our-bases",
+    "https://tigerweb.geo.census.gov/arcgis/rest/services/Generalized_ACS2024/State_County/MapServer/11",
+    "https://www.dartmouth-hitchcock.org/dhart",
+    "https://bostonmedflight.org/bases/",
+    "https://www.airmedjobs.com/states/new-hampshire"
+  ],
+  "limitations": "The map covers participating operators. An empty result does not rule out other providers or visiting aircraft. Contacts reflect 75 NM from mapped points to generalized county boundaries."
+}

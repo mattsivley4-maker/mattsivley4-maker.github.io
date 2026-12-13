@@ -53,7 +53,9 @@ assert.equal(clean.bases.find(b=>b.id==='gf-id-233').mode,'Rotor-wing');
 assert.equal(clean.bases.find(b=>b.id==='gf-id-233').lat,42.874456775);
 assert.equal(clean.bases.find(b=>b.id==='gf-id-233').lng,-112.42230415);
 assert(clean.bases.find(b=>b.id==='gf-id-233').locationNote.includes('Approximate'));
-assert.equal(clean.reviewedStates.length,48);
+assert.equal(clean.reviewedStates.length,49);
+assert.equal(clean.counties.features.filter(f=>f.properties.geoid.startsWith('33')).length,10);
+assert.equal(clean.bases.filter(b=>b.state==='NH').length,0);
 assert.equal(clean.counties.features.filter(f=>f.properties.geoid.startsWith('50')).length,14);
 assert.equal(clean.bases.filter(b=>b.state==='VT').length,0);
 assert.equal(clean.counties.features.filter(f=>f.properties.geoid.startsWith('25')).length,14);
@@ -412,9 +414,9 @@ assert(!/"(?:phone|roster|sources|confirmation|reviewItems|note)"\s*:/.test(JSON
       if(output)await page.screenshot({path:path.join(output,`map-only-tooltip-${width}.png`)});
       await page.locator('#search').fill('');
     }
-    for(const state of ['VT','MA','RI','CT','NY','NJ','DE','MD','HI','AK','WA','OR','CA','NV','AZ','UT','ID','MT','NE','IA','MO','IL','IN','KY','WV','VA','NC','SC','FL','GA','PA','OH','MI','WI','MN','ND','SD','WY','CO','AL','MS','TN','LA','KS','AR','NM','OK','TX','all']){
+    for(const state of ['NH','VT','MA','RI','CT','NY','NJ','DE','MD','HI','AK','WA','OR','CA','NV','AZ','UT','ID','MT','NE','IA','MO','IL','IN','KY','WV','VA','NC','SC','FL','GA','PA','OH','MI','WI','MN','ND','SD','WY','CO','AL','MS','TN','LA','KS','AR','NM','OK','TX','all']){
       await page.locator('#state-view').selectOption(state);
-      assert.equal(await page.locator('#state-note').isVisible(),['SD','ND','PA','GA','FL','SC','NC','VA','WV','KY','IN','IL','MO','IA','NE','MT','ID','UT','AZ','NV','CA','OR','WA','AK','MD','DE','NJ','NY','CT','RI','MA','VT','HI'].includes(state));
+      assert.equal(await page.locator('#state-note').isVisible(),['SD','ND','PA','GA','FL','SC','NC','VA','WV','KY','IN','IL','MO','IA','NE','MT','ID','UT','AZ','NV','CA','OR','WA','AK','MD','DE','NJ','NY','CT','RI','MA','VT','NH','HI'].includes(state));
       if(state==='MT')assert((await page.locator('#state-note').innerText()).includes('No current in-state'));
       if(state==='NE')assert((await page.locator('#state-note').innerText()).includes('Scottsbluff'));
       if(state==='IA')assert((await page.locator('#state-note').innerText()).includes('Keokuk'));

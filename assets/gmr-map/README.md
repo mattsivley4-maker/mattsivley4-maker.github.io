@@ -1,5 +1,9 @@
 # Texas GMR Air Medical Map
 
+## Map-only New Hampshire expansion — December 12, 2026
+
+No current in-state GMR air base was corroborated. DHART and Boston MedFlight describe their own regional bases. No New Hampshire pin was added for either program. See [New Hampshire public evidence](new-hampshire-public-evidence.json). The map includes 49 states and 3,127 county equivalents.
+
 ## Map-only Vermont expansion — December 12, 2026
 
 No current Vermont GMR flight base was verified. The state EMS advisory report distinguishes the clinical staff in Burlington from the aviation operation under Dartmouth Health. The review found no basis to count that service as a GMR base. See [Vermont public evidence](vermont-public-evidence.json). The map includes 48 states and 3,117 county equivalents.
