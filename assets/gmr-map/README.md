@@ -1,5 +1,9 @@
 # Texas GMR Air Medical Map
 
+## Map-only New Jersey expansion — December 12, 2026
+
+No current New Jersey GMR flight base was corroborated. A legacy MONOC page and Med-Trans registrations for Bayville, Millville and Woodbine remain online. MONOC ceased operations and MidAtlantic MedEvac is also historical. See [New Jersey public evidence](new-jersey-public-evidence.json). The map includes 43 states and 3,013 county equivalents.
+
 ## Map-only Delaware expansion — December 12, 2026
 
 All three Delaware counties were checked. No in-state GMR flight base was verified. ChristianaCare lists separate LifeNet services in Newark and Georgetown. See [Delaware public evidence](delaware-public-evidence.json). The map includes 42 states and 2,992 county equivalents.

@@ -1,0 +1,28 @@
+{
+  "state": "NJ",
+  "checked": "2026-12-12",
+  "countyEquivalents": 21,
+  "baseRecords": 0,
+  "mappedSites": 0,
+  "bases": [],
+  "finding": "No current New Jersey GMR flight base was corroborated. A legacy MONOC page and Med-Trans registrations for Bayville, Millville and Woodbine remain online. MONOC ceased operations and MidAtlantic MedEvac is also historical.",
+  "helicopterCountyContacts": {},
+  "sources": [
+    "https://www.airmedcarenetwork.com/service-area",
+    "https://www.lifeteam.net/services/service-area",
+    "https://www.med-trans.net/services/service-area",
+    "https://www.guardianflight.com/services/service-area",
+    "https://www.reachair.com/services/service-area",
+    "https://airmed.com/about-us/our-bases",
+    "https://tigerweb.geo.census.gov/arcgis/rest/services/Generalized_ACS2024/State_County/MapServer/11",
+    "https://www.nj.gov/health/ems/special-services/air-medical-services/",
+    "https://www.med-trans.net/locations/monoc",
+    "https://www.jems.com/major-incidents/new-jerseys-monoc-to-close-april-1/",
+    "https://www.helis.com/database/sqd/MidAtlantic-MedEvac/",
+    "https://www.jeffersonhealth.org/clinical-specialties/jeffstat",
+    "https://npiregistry.cms.hhs.gov/provider-view/1083969596",
+    "https://npiregistry.cms.hhs.gov/provider-view/1750779625",
+    "https://npiregistry.cms.hhs.gov/provider-view/1013305986"
+  ],
+  "limitations": "The map covers participating operators. An empty result does not rule out other providers or visiting aircraft. Contacts reflect 75 NM from mapped points to generalized county boundaries."
+}
