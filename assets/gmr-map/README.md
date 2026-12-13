@@ -1,5 +1,9 @@
 # Texas GMR Air Medical Map
 
+## Map-only Maine expansion — December 12, 2026
+
+Maine adds all 16 counties. No current in-state GMR air base was verified. LifeFlight of Maine describes its own aviation subsidiary as the operator of its aircraft. See [Maine public evidence](maine-public-evidence.json). The map includes 50 states and 3,143 county equivalents.
+
 ## Map-only New Hampshire expansion — December 12, 2026
 
 No current in-state GMR air base was corroborated. DHART and Boston MedFlight describe their own regional bases. No New Hampshire pin was added for either program. See [New Hampshire public evidence](new-hampshire-public-evidence.json). The map includes 49 states and 3,127 county equivalents.
